@@ -2,9 +2,9 @@
 
 Growth & Marketing Executive
 
-I lead **growth and developer marketing** in **deep tech**. I build the teams and ecosystems that get developers building, operators running the infrastructure and partners bringing it to market.
+I solve **growth, adoption and distribution** problems in **deep tech**. I build teams that extend their capabilities beyond headcount by activating ecosystems. That means getting developers building, operators running the infrastructure and partners bringing it to market.
 
-I took a cryptocurrency from testnet to #3 by market cap. I grew the validator network and brought infrastructure engineers and developers together to build on Cardano.
+I built Input Output’s ecosystem function as we built Cardano into an open financial operating system. I grew the independent validator network and brought infrastructure engineers and application developers together. The network grew from 175 to 3,000+ validators. Cardano went from testnet to #3 by market cap.
 
 We moved Cardano’s governance onchain. I led Input Output’s ecosystem work on the constitution, convened workshops and built the DRep Forum a year before it was needed. We built what was arguably the world’s largest DAO by population, participation and treasury size. The community took stewardship of the network’s treasury.
 
