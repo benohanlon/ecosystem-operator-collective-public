@@ -2,7 +2,7 @@
 
 Growth & Marketing Executive
 
-I solve **growth, adoption and distribution** problems for open and decentralised technology by building ecosystems and leading **developer marketing**.
+I lead **growth and developer marketing** in **deep tech**. I build the teams and ecosystems that get developers building, operators running the infrastructure and partners bringing it to market.
 
 I took a cryptocurrency from testnet to #3 by market cap. I grew the validator network and brought infrastructure engineers and developers together to build on Cardano.
 
@@ -14,7 +14,7 @@ I led the continuity campaign. The community approved about ₳195 million acros
 
 I then launched stablecoin infrastructure and real-world assets backed by private credit on the open financial operating system we built. At RealFi, I led community and partner activation for the mainnet launch. I designed and launched the Stake Pool Operator Accelerator to bring in early users through the validator network we built.
 
-Last updated: 26 November 2026 · [Web profile](https://benohanlon.md/) · [Résumé](https://my.visualcv.com/growth/)
+Last updated: 1 December 2026 · [Web profile](https://benohanlon.md/) · [Résumé](https://my.visualcv.com/growth/)
 
 ## Choose your own adventure
 
