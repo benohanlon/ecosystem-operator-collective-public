@@ -3,18 +3,57 @@
  * SPDX-License-Identifier: MIT
  */
 const prompt = document.getElementById('prompt');
-const promptText = prompt.textContent.trim();
+const basePrompt = Array.from(prompt.childNodes, node => node.cloneNode(true));
+let promptText = prompt.textContent.trim();
 const status = document.getElementById('copy-status');
+const reset = document.getElementById('reset-prompt');
 const launchers = [
   ['chatgpt', 'https://chatgpt.com/'],
   ['claude', 'https://claude.ai/new']
 ];
 
-for (const [id, destination] of launchers) {
-  const url = new URL(destination);
-  url.searchParams.set('q', promptText);
-  document.getElementById(id).href = url.href;
+function updateLaunchers() {
+  promptText = Array.from(prompt.children, block => block.textContent.trim()).join('\n\n');
+  for (const [id, destination] of launchers) {
+    const url = new URL(destination);
+    url.searchParams.set('q', promptText);
+    document.getElementById(id).href = url.href;
+  }
 }
+updateLaunchers();
+
+function restorePrompt() {
+  prompt.replaceChildren(...basePrompt.map(node => node.cloneNode(true)));
+  reset.hidden = true;
+  updateLaunchers();
+}
+
+for (const button of document.querySelectorAll('[data-ai-question]')) {
+  button.addEventListener('click', () => {
+    restorePrompt();
+    const question = document.createElement('p');
+    question.textContent = 'My question: ' + button.dataset.aiQuestion;
+    const source = document.createElement('p');
+    const link = document.createElement('a');
+    link.href = button.dataset.aiSource;
+    link.textContent = button.dataset.aiSource;
+    source.append('Start with this source: ', link);
+    prompt.append(question, source);
+    reset.hidden = false;
+    updateLaunchers();
+    status.textContent = 'Question added. Copy the prompt or open your AI.';
+    document.getElementById('prompt-heading').focus({ preventScroll: true });
+    prompt.closest('.profile-prompt').scrollIntoView({ block: 'start', behavior: 'instant' });
+  });
+  button.hidden = false;
+}
+for (const link of document.querySelectorAll('[data-question-fallback]')) link.hidden = true;
+const help = document.querySelector('[data-explore-help]');
+if (help) help.textContent = 'Choose a question to add it to the prompt above, then copy it or open your AI. You can ask your own question and change direction.';
+reset.addEventListener('click', () => {
+  restorePrompt();
+  status.textContent = 'Reset to the adventure prompt.';
+});
 
 async function copyWithStatus(text, output, message, fallback) {
   try {
@@ -39,10 +78,13 @@ document.querySelector('.agent-instructions-jump')?.addEventListener('click', ()
   document.getElementById('agent-instructions').open = true;
 });
 
-function openLinkedInterests() {
-  const section = document.querySelector('.work-interests');
-  const target = document.getElementById(location.hash.slice(1));
-  if (section && target && section.contains(target)) section.open = true;
+function openLinkedSection() {
+  let id;
+  try { id = decodeURIComponent(location.hash.slice(1)); }
+  catch { return; }
+  const target = document.getElementById(id);
+  const section = target?.closest('details');
+  if (section) section.open = true;
 }
-openLinkedInterests();
-window.addEventListener('hashchange', openLinkedInterests);
+openLinkedSection();
+window.addEventListener('hashchange', openLinkedSection);

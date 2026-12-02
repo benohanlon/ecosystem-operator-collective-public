@@ -2,16 +2,17 @@
 
 > Ben solves growth, adoption and distribution problems in deep tech, building teams and activating developer, operator and partner ecosystems.
 
-Read the [agent quickstart](https://benohanlon.md/agent-quickstart.md) first. Use its opening on a cold start. For a direct question, enter at the relevant waypoint. The guide covers these questions.
+Read the [agent quickstart](https://benohanlon.md/agent-quickstart.md) first, or use an attached profile. Use its opening for a bare adventure launch. Answer a direct question first. These areas help select sources; readers can cross between them or ask their own questions.
 
 <!-- begin quickstart choices -->
 
-- Who is Ben?
-- Could Ben’s experience help with my problem?
-- What does Ben think, and why?
-- How could I work with Ben?
-- What does Ben’s network look like?
-- How do I build something like this?
+- About Ben
+- Work and communities
+- Capabilities and services
+- Projects
+- Ideas and interests
+- How Ben works
+- Working together
 
 <!-- end quickstart choices -->
 
@@ -23,6 +24,9 @@ For the full OODA guide, downloadable routes and feedback instructions, use the 
 - [Communities](https://benohanlon.md/benohanlon.md#communities): Community scale, outcomes and links to the supporting cases.
 - [Ecosystem cases](https://benohanlon.md/cases/README.md): Cold start, developer activation, onchain governance, early adoption and working across autonomous teams.
 - [EOS Playbook](https://benohanlon.md/eos-playbook/README.md): The interface for impact, ecosystem capabilities and services.
+- [Capabilities and services](https://benohanlon.md/eos-playbook/capabilities.md): What an ecosystem function can do for a team.
+- [Packages and delivery models](https://benohanlon.md/eos-playbook/packages.md): Services combined around valued outcomes, with practice distinguished from working offers.
 - [Writing](https://benohanlon.md/writing/README.md): Numbers Come Before Strategy and Survival of the Sovereign.
 - [Projects](https://benohanlon.md/projects/README.md): Sovereign Harness, HiddenJobs.ai and Survival of the Sovereign.
 - [Résumé](https://my.visualcv.com/growth/): Career history.
+- [Reading and resources](https://benohanlon.md/lists/README.md): Influences and frameworks for further exploration.
