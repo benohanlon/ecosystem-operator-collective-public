@@ -54,7 +54,7 @@ for (const button of document.querySelectorAll('[data-ai-question]')) {
 }
 for (const link of document.querySelectorAll('[data-question-fallback]')) link.hidden = true;
 const help = document.querySelector('[data-explore-help]');
-if (help) help.textContent = 'Choose a question to prepare your prompt above. Then copy it into your AI or open a new chat. You can change direction whenever you like.';
+if (help) help.textContent = 'Choose a starting point to prepare your prompt above. Then copy it into your AI or open a new chat. You can change direction whenever you like.';
 reset.addEventListener('click', () => {
   restorePrompt();
   status.textContent = 'Reset to the adventure prompt.';

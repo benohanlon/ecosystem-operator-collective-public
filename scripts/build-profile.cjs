@@ -85,7 +85,7 @@ function firstQuestion(area) {
   return question;
 }
 const exploration = '<details class="profile-explore" id="explore">\n' +
-  '<summary><h2>Choose a question</h2></summary>\n' +
+  '<summary><h2>Choose a prompt</h2></summary>\n' +
   '<p data-explore-help>These questions link to their sources. You can also copy one into your AI with the profile, or ask your own.</p>\n' +
   '<div class="explore-grid">\n' + questionGroups.map(({ title, questions }) => {
     const id = 'explore-' + title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
