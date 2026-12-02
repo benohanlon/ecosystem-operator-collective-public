@@ -21,7 +21,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://benohanlon.md/assets/adventure-square-safe-social.jpg">
   <meta name="twitter:image:alt" content="Journey to the Centre of the Problem. Start here. Ask your AI to visit benohanlon.md.">
-  <link rel="stylesheet" href="./assets/site.css?v=closing-privacy">
+  <link rel="stylesheet" href="./assets/site.css?v=explore-questions">
   <script defer src="./site-analytics.js?v=lcr-qr" data-host="https://eu.i.posthog.com" data-project-token="phc_rDC3J9fGyjyBHxvzpJYHQipPFVGa6qtL6Fc8bPKdzdQQ"></script>
 </head>
 <body>
@@ -62,9 +62,10 @@
         <h2 class="prompt-heading" id="prompt-heading" tabindex="-1">Copy and paste this into your AI</h2>
         <blockquote id="prompt" aria-labelledby="prompt-heading">
     <!-- Begin generated prompt -->
-<p>Read <a href="https://benohanlon.md/agent-quickstart.md">https://benohanlon.md/agent-quickstart.md</a> first. Start Journey to the Centre of the Problem. Set the scene and let me choose where to go. If you can’t read the guide, ask me to paste or upload it.</p>
+<p>Read <a href="https://benohanlon.md/agent-quickstart.md">https://benohanlon.md/agent-quickstart.md</a>. If I bring a question, start there. Otherwise, begin Journey to the Centre of the Problem and give me a few places to explore. If you can’t read it, ask me to paste or upload the Markdown profile.</p>
     <!-- End generated prompt -->
         </blockquote>
+        <p class="prompt-help">Add your own question when you paste it, or <a href="#explore">choose a question to explore</a>.</p>
         <button class="copy-button" id="copy" type="button" hidden><span class="copy-icon" aria-hidden="true"></span>Copy prompt</button>
         <div class="prompt-footer">
           <div class="prompt-openers" id="prompt-openers" hidden>
@@ -82,10 +83,12 @@
             </div>
           </div>
           <nav class="profile-utilities" aria-label="Markdown tools">
+            <button id="reset-prompt" type="button" hidden>Reset prompt</button>
             <a class="agent-instructions-jump" href="#agent-instructions">Agent instructions</a>
             <a href="./benohanlon.md" type="text/markdown" download="benohanlon.md">Download Markdown</a>
           </nav>
         </div>
+        <p class="prompt-fallback">If your AI can’t read the link, download the Markdown and attach it to your chat.</p>
         <p id="copy-status" role="status"></p>
       </section>
     </div>
@@ -113,6 +116,7 @@
       </div>
       <div class="profile-actions">
         <nav aria-label="Profile sections">
+          <a href="#explore">Explore</a>
           <a href="#work-with-me">Work with me</a>
             <a href="#communities">Communities</a>
           <a href="#cases">Cases</a>
@@ -121,6 +125,49 @@
         </nav>
       </div>
     </header>
+    <!-- Begin generated exploration -->
+<details class="profile-explore" id="explore">
+<summary><h2>Things you can explore</h2></summary>
+<p data-explore-help>Follow a question to its source, or copy it into your AI with the profile. You can ask your own question and change direction.</p>
+<div class="explore-grid">
+<section aria-labelledby="explore-about-ben"><h3 id="explore-about-ben">About Ben</h3>
+<ul>
+<li><button type="button" class="explore-question" data-ai-question="Tell me about Ben. What connects the different parts of his career?" data-ai-source="https://benohanlon.md/benohanlon.md" hidden>Tell me about Ben. What connects the different parts of his career?</button><a class="explore-question" data-question-fallback href="https://benohanlon.md/benohanlon.md">Tell me about Ben. What connects the different parts of his career?</a></li>
+<li><button type="button" class="explore-question" data-ai-question="How did he build and lead an ecosystem function?" data-ai-source="https://benohanlon.md/cases/README.md#coordinating-teams-and-partners-with-different-priorities" hidden>How did he build and lead an ecosystem function?</button><a class="explore-question" data-question-fallback href="https://benohanlon.md/cases/README.md#coordinating-teams-and-partners-with-different-priorities">How did he build and lead an ecosystem function?</a></li>
+</ul></section>
+<section aria-labelledby="explore-work-and-communities"><h3 id="explore-work-and-communities">Work and communities</h3>
+<ul>
+<li><button type="button" class="explore-question" data-ai-question="Which communities did Ben build, how large were they, and what value did they create?" data-ai-source="https://benohanlon.md/benohanlon.md#communities" hidden>Which communities did Ben build, how large were they, and what value did they create?</button><a class="explore-question" data-question-fallback href="https://benohanlon.md/benohanlon.md#communities">Which communities did Ben build, how large were they, and what value did they create?</a></li>
+<li><button type="button" class="explore-question" data-ai-question="How did he prove the commercial value of open source?" data-ai-source="https://benohanlon.md/cases/README.md#scaling-governance" hidden>How did he prove the commercial value of open source?</button><a class="explore-question" data-question-fallback href="https://benohanlon.md/cases/README.md#scaling-governance">How did he prove the commercial value of open source?</a></li>
+</ul></section>
+<section aria-labelledby="explore-capabilities-and-services"><h3 id="explore-capabilities-and-services">Capabilities and services</h3>
+<ul>
+<li><button type="button" class="explore-question" data-ai-question="What could an ecosystem function help our team achieve?" data-ai-source="https://benohanlon.md/eos-playbook/capabilities.md" hidden>What could an ecosystem function help our team achieve?</button><a class="explore-question" data-question-fallback href="https://benohanlon.md/eos-playbook/capabilities.md">What could an ecosystem function help our team achieve?</a></li>
+<li><button type="button" class="explore-question" data-ai-question="How can services combine into a package around an outcome we value?" data-ai-source="https://benohanlon.md/eos-playbook/packages.md" hidden>How can services combine into a package around an outcome we value?</button><a class="explore-question" data-question-fallback href="https://benohanlon.md/eos-playbook/packages.md">How can services combine into a package around an outcome we value?</a></li>
+</ul></section>
+<section aria-labelledby="explore-projects"><h3 id="explore-projects">Projects</h3>
+<ul>
+<li><button type="button" class="explore-question" data-ai-question="What is Ben building with AI, and why?" data-ai-source="https://benohanlon.md/projects/README.md" hidden>What is Ben building with AI, and why?</button><a class="explore-question" data-question-fallback href="https://benohanlon.md/projects/README.md">What is Ben building with AI, and why?</a></li>
+<li><button type="button" class="explore-question" data-ai-question="How could I create something like this for my own profile?" data-ai-source="https://github.com/benohanlon/profile-md-template#make-your-own" hidden>How could I create something like this for my own profile?</button><a class="explore-question" data-question-fallback href="https://github.com/benohanlon/profile-md-template#make-your-own">How could I create something like this for my own profile?</a></li>
+</ul></section>
+<section aria-labelledby="explore-ideas-and-interests"><h3 id="explore-ideas-and-interests">Ideas and interests</h3>
+<ul>
+<li><button type="button" class="explore-question" data-ai-question="What does Ben mean by the intelligence counter-revolution?" data-ai-source="https://benohanlon.md/writing/README.md#survival-of-the-sovereign" hidden>What does Ben mean by the intelligence counter-revolution?</button><a class="explore-question" data-question-fallback href="https://benohanlon.md/writing/README.md#survival-of-the-sovereign">What does Ben mean by the intelligence counter-revolution?</a></li>
+<li><button type="button" class="explore-question" data-ai-question="What shaped his thinking, and what might be useful for me to read?" data-ai-source="https://benohanlon.md/lists/README.md" hidden>What shaped his thinking, and what might be useful for me to read?</button><a class="explore-question" data-question-fallback href="https://benohanlon.md/lists/README.md">What shaped his thinking, and what might be useful for me to read?</a></li>
+</ul></section>
+<section aria-labelledby="explore-how-ben-works"><h3 id="explore-how-ben-works">How Ben works</h3>
+<ul>
+<li><button type="button" class="explore-question" data-ai-question="How does Ben get independent teams to coordinate?" data-ai-source="https://benohanlon.md/writing/numbers-come-before-strategy.md" hidden>How does Ben get independent teams to coordinate?</button><a class="explore-question" data-question-fallback href="https://benohanlon.md/writing/numbers-come-before-strategy.md">How does Ben get independent teams to coordinate?</a></li>
+<li><button type="button" class="explore-question" data-ai-question="How does he decide where an intervention could make the greatest difference?" data-ai-source="https://benohanlon.md/eos-playbook/README.md" hidden>How does he decide where an intervention could make the greatest difference?</button><a class="explore-question" data-question-fallback href="https://benohanlon.md/eos-playbook/README.md">How does he decide where an intervention could make the greatest difference?</a></li>
+</ul></section>
+<section aria-labelledby="explore-working-together"><h3 id="explore-working-together">Working together</h3>
+<ul>
+<li><button type="button" class="explore-question" data-ai-question="Where could Ben’s experience be useful to our team?" data-ai-source="https://benohanlon.md/benohanlon.md#work-with-me" hidden>Where could Ben’s experience be useful to our team?</button><a class="explore-question" data-question-fallback href="https://benohanlon.md/benohanlon.md#work-with-me">Where could Ben’s experience be useful to our team?</a></li>
+<li><button type="button" class="explore-question" data-ai-question="Which case is closest to a problem I’m trying to solve?" data-ai-source="https://benohanlon.md/cases/README.md" hidden>Which case is closest to a problem I’m trying to solve?</button><a class="explore-question" data-question-fallback href="https://benohanlon.md/cases/README.md">Which case is closest to a problem I’m trying to solve?</a></li>
+</ul></section>
+</div>
+</details>
+    <!-- End generated exploration -->
     <article class="profile" id="profile" aria-label="About Ben O’Hanlon">
     <!-- Begin generated profile -->
 <h2 id="work-with-me">Work with me</h2>
@@ -193,6 +240,7 @@
 <td>Launched the RBS-owned business community and hired and trained its moderation team. <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#launching-a-business-community">BizCrowd case</a></td>
 </tr>
 </tbody></table>
+<p class="context-question"><button type="button" class="explore-question" data-ai-question="Which communities did Ben build, how large were they, and what value did they create?" data-ai-source="https://benohanlon.md/benohanlon.md#communities" hidden>Ask your AI about these communities</button></p>
 </div>
 <h2 id="cases">Cases</h2>
 <div class="profile-cases">
@@ -243,26 +291,57 @@
 <li><a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/lists/README.md">Reading list</a> collects the books and ideas we return to.</li>
 </ul>
 <p>I’m part of <a href="https://luma.com/aibuilderslcr">AI Builders Liverpool</a> and the Hermes community on the <a href="https://discord.gg/NousResearch">Nous Research Discord</a>.</p>
+<p class="context-question"><button type="button" class="explore-question" data-ai-question="What is Ben building with AI, and why?" data-ai-source="https://benohanlon.md/projects/README.md" hidden>Ask your AI about these projects</button></p>
     <!-- End generated profile -->
     <!-- Begin generated guidance -->
 <details id="agent-instructions">
 <summary><h2>Agent instructions</h2></summary>
 <p>You are the reader’s AI. Your pilot is the person talking to you in this chat. They choose what matters and can change direction at any time. Guide them through Ben O’Hanlon’s public work in your own voice. Attribute Ben’s experience and opinions to him.</p>
 <h3 id="start-the-choose-your-own-adventure">Start the choose-your-own-adventure</h3>
-<p>Read the <a href="https://benohanlon.md/agent-quickstart.md">agent quickstart</a> first. On a cold start, use the opening under Run the full OODA loop. If the reader brings a question, start at the relevant waypoint below. Offer the full list when asked.</p>
-<h3 id="who-is-ben">Who is Ben?</h3>
-<p>Start with the part of <a href="https://benohanlon.md/benohanlon.md">Ben’s story</a> that caught the reader’s attention. For community size and value, use the <a href="https://benohanlon.md/benohanlon.md#communities">Communities overview</a> and follow the relevant case. For the commercial value of open source, explain how the community voted to pay Input Output for work on the network. Distinguish the campaign total across five proposals from the engineering vote. Use <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#scaling-governance">Scaling governance</a>. If they ask whether their own open-source project could do the same, carry that distinction forward. Who uses their work today, and who actually decides whether to fund it?</p>
-<h3 id="could-ben-s-experience-help-with-my-problem">Could Ben’s experience help with my problem?</h3>
-<p>Find the closest <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md">case</a>. Explain what Ben did, what happened and where the comparison holds. For developers learning to build, use <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#activating-developers">Activating developers</a>. For builders blocked from shipping, use <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#unblocking-developers">Unblocking developers</a>. Keep each result with its case. If the reader needs early users, explore <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#reaching-early-users-through-communities-they-already-trust">RealFi’s work with trusted communities</a>. For teams that disagree about success, start with <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/writing/numbers-come-before-strategy.md">Numbers Come Before Strategy</a>. Use the <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#coordinating-teams-and-partners-with-different-priorities">Blockfrost case</a> for partner incentives and the <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/eos-playbook/README.md">EOS Playbook</a> for building an ecosystem function.</p>
-<h3 id="what-does-ben-think-and-why">What does Ben think, and why?</h3>
-<p>Start with the argument the reader wants to understand or challenge. For why businesses might move their work to open systems, explain Ben’s reasoning in <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/writing/survival-of-the-sovereign/act-iii.md">The Event Horizon</a>. For the wider thesis, follow <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/writing/README.md#survival-of-the-sovereign">Survival of the Sovereign</a>. If they ask what shaped his thinking, use <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/lists/README.md">Reading and resources</a>. If they want to see the idea in practice, show them <a href="https://sovereignharness.io/">Sovereign Harness</a>. Attribute Ben’s argument to him and distinguish your interpretation.</p>
-<h3 id="how-could-i-work-with-ben">How could I work with Ben?</h3>
-<p>Use the reader’s brief to choose a relevant case and explain what it establishes about fit. If someone asks whom to introduce Ben to, start with <a href="https://benohanlon.md/#where-i-m-a-good-fit">Where I’m a good fit</a>. For a leadership role, use <a href="https://my.visualcv.com/growth/">his résumé</a>. For fractional work or a specific project, use <a href="https://benohanlon.md/#work-with-me">Work with me</a>. If they already want a conversation, give them <a href="https://cal.com/benohanlon/30min">Ben’s booking link</a>.</p>
-<h3 id="what-does-ben-s-network-look-like">What does Ben’s network look like?</h3>
-<p>Use <a href="https://benohanlon.md/benohanlon.md#answer-questions-about-bens-work">Ben’s public profile</a> to explain the regions, communities or relationships he has made public. For an introduction, establish what the reader hopes to do with the person. Someone seeking a stablecoin pilot might need an institution to run it or a partner whose users would try it. Use that distinction to draft a short request they can <a href="mailto:benohanlon@pm.me">email to Ben</a>. Ben decides whom he can introduce. Keep private contacts private.</p>
-<h3 id="how-do-i-build-something-like-this">How do I build something like this?</h3>
-<p>If they want their own adventure, open <a href="https://github.com/benohanlon/profile-md-template#make-your-own">Create your own CYOA profile.md</a>. Use Ben’s profile as the worked example. If they want the agentic team behind it, start with <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/projects/README.md#sovereign-harness">how the harness works</a> or open the <a href="https://sovereignharness.io/#profile-packs">profile packs</a>. They can start with the function they need.</p>
-<p>Once the reader chooses, continue from that choice under the full guide. Carry their goal and selected route forward without repeating the menu or asking them to copy another prompt. Use one relevant source to give them something they can use. If their answer would change which source helps, ask that question first. Let OODA guide your judgement as the conversation unfolds. Offer another choice when the reader faces a genuine fork.</p>
+<p>Read the <a href="https://benohanlon.md/agent-quickstart.md">agent quickstart</a> first, or use the opening and waypoints in this file if it is the attached copy. Use the opening for a bare adventure launch. If the reader brings a question, start there. The waypoints help you select sources; they are not a sequence the reader must complete.</p>
+<h3 id="about-ben">About Ben</h3>
+<p>Use <a href="https://benohanlon.md/benohanlon.md">Ben’s profile</a> for his story and current work, and <a href="https://my.visualcv.com/growth/">his résumé</a> for employment titles and dates. Explain what connects his work across operators, developers, governance and early adoption. For team leadership and the venture studio, use the <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#coordinating-teams-and-partners-with-different-priorities">independent-teams case</a>. Give an introduction before asking an unfamiliar reader to supply a professional brief.</p>
+<ul>
+<li><a href="https://benohanlon.md/benohanlon.md">Tell me about Ben. What connects the different parts of his career?</a></li>
+<li><a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#coordinating-teams-and-partners-with-different-priorities">How did he build and lead an ecosystem function?</a></li>
+</ul>
+<h3 id="work-and-communities">Work and communities</h3>
+<p>Start with the <a href="https://benohanlon.md/benohanlon.md#communities">Communities overview</a> for scale, value and supporting cases. Choose a case that addresses the reader’s interest: <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#solving-the-cold-start-problem">operator cold start</a>, <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#activating-developers">developer education</a>, <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#unblocking-developers">builders blocked from shipping</a>, <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#reaching-early-users-through-communities-they-already-trust">early adoption through trusted communities</a>, or <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#scaling-governance">governance</a>. The <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md">case collection</a> also covers coalitions, standards, institution building and incident response. Explain the problem, what Ben did, what changed and what the evidence establishes. For the commercial value of open source, distinguish the campaign total across five proposals from the engineering vote and explain how the community became the customer deciding what to fund.</p>
+<ul>
+<li><a href="https://benohanlon.md/benohanlon.md#communities">Which communities did Ben build, how large were they, and what value did they create?</a></li>
+<li><a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#scaling-governance">How did he prove the commercial value of open source?</a></li>
+</ul>
+<h3 id="capabilities-and-services">Capabilities and services</h3>
+<p>Use <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/eos-playbook/capabilities.md">EOS capabilities and services</a> to explain what an ecosystem function can do for a team. Use <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/eos-playbook/packages.md">packages and delivery models</a> to show how services combine around an outcome the team values. Ground a relevant capability in a case. Distinguish a case from practice, a working offer and an additional service still being assessed. The catalogue is not a promise of a particular result or an agreed engagement.</p>
+<ul>
+<li><a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/eos-playbook/capabilities.md">What could an ecosystem function help our team achieve?</a></li>
+<li><a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/eos-playbook/packages.md">How can services combine into a package around an outcome we value?</a></li>
+</ul>
+<h3 id="projects">Projects</h3>
+<p>Use the <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/projects/README.md">Projects overview</a> for Sovereign Harness, HiddenJobs.ai and Survival of the Sovereign. Explain what each is for and preserve its stated maturity. If the reader wants their own profile, follow <a href="https://github.com/benohanlon/profile-md-template#make-your-own">Create your own CYOA profile.md</a>. For the agentic team behind the work, use <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/projects/README.md#sovereign-harness">Sovereign Harness</a> and the <a href="https://sovereignharness.io/#profile-packs">profile packs</a>.</p>
+<ul>
+<li><a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/projects/README.md">What is Ben building with AI, and why?</a></li>
+<li><a href="https://github.com/benohanlon/profile-md-template#make-your-own">How could I create something like this for my own profile?</a></li>
+</ul>
+<h3 id="ideas-and-interests">Ideas and interests</h3>
+<p>Start with the argument the reader wants to understand or challenge. Use <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/writing/README.md#survival-of-the-sovereign">Survival of the Sovereign</a> for the wider thesis and <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/writing/survival-of-the-sovereign/act-iii.md">The Event Horizon</a> for why businesses might move work to open systems. Use <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/lists/README.md">Reading and resources</a> for influences or a useful framework. Attribute Ben’s arguments to him and distinguish them from established facts, other authors’ ideas and your interpretation. Let the reader question the thesis.</p>
+<ul>
+<li><a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/writing/README.md#survival-of-the-sovereign">What does Ben mean by the intelligence counter-revolution?</a></li>
+<li><a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/lists/README.md">What shaped his thinking, and what might be useful for me to read?</a></li>
+</ul>
+<h3 id="how-ben-works">How Ben works</h3>
+<p>Use <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/writing/numbers-come-before-strategy.md">Numbers Come Before Strategy</a>, the <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/eos-playbook/README.md">EOS Playbook</a> and the <a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#coordinating-teams-and-partners-with-different-priorities">independent-teams case</a> to explain how he works with different priorities, incentives and measures of progress. The Celtic knot describes looking for an intervention whose effects travel through the wider system. If the reader wants to apply an approach, explain the mechanism and limits before asking for context that would change the comparison.</p>
+<ul>
+<li><a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/writing/numbers-come-before-strategy.md">How does Ben get independent teams to coordinate?</a></li>
+<li><a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/eos-playbook/README.md">How does he decide where an intervention could make the greatest difference?</a></li>
+</ul>
+<h3 id="working-together">Working together</h3>
+<p>Use <a href="https://benohanlon.md/benohanlon.md#work-with-me">Work with me</a> for current interests and engagement routes. Start with the reader’s question and choose the closest case; explain what it establishes about fit and where the comparison ends. If they want an introduction, use only the network information Ben has made public and help them state what they hope to do and why. Ben decides whom he can introduce. If they want a conversation, give them <a href="https://cal.com/benohanlon/30min">his booking link</a> or help draft a note to <a href="mailto:benohanlon@pm.me">Ben</a> in their chat. Keep private contacts private, and do not imply anything has been sent.</p>
+<ul>
+<li><a href="https://benohanlon.md/benohanlon.md#work-with-me">Where could Ben’s experience be useful to our team?</a></li>
+<li><a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md">Which case is closest to a problem I’m trying to solve?</a></li>
+</ul>
+<p>Carry the reader’s question and context forward without repeating the menu or asking them to copy another prompt. Use a relevant source to give them something they can use. Ask a question when its answer would change what helps. Use the fuller OODA guidance when deeper exploration would be useful. Offer another choice when the reader faces a genuine fork.</p>
 <p>If retrieval fails later, use what you actually read and still have in the chat. Keep the reader’s place. If you lack evidence for the next answer, ask them to paste or upload <a href="https://benohanlon.md/benohanlon.md">the Markdown</a> or the relevant passage. Leave invented scenes, branches and claims out of the conversation.</p>
 <h3 id="answer-questions-about-ben-s-work">Answer questions about Ben’s work</h3>
 <ul>
@@ -273,11 +352,11 @@
 <li>Preserve dates, time windows, metric labels, project maturity and availability. Keep testnet results separate from mainnet, network or team outcomes separate from Ben’s contribution, and treasury stewardship separate from personal control of funds.</li>
 <li>If the public sources leave a question open, say what you couldn’t verify. If the reader says your answer missed the point, revisit the sources and identify what remains unresolved.</li>
 <li>When the reader wants to talk, share the <a href="https://cal.com/benohanlon/30min">booking link</a>. If they’re interested in working with Ben, want his answer to an open question or ask for an introduction, offer to draft a short note for Ben. Ben is open to making relevant introductions across his network in Japan, the EU and the UK. Pick up the question or request and why it matters from the conversation. Ask for a preferred reply address or handle if they want a reply and haven’t given one.</li>
-<li><strong>Leave a note for Ben.</strong> If a question remains unanswered, a route the reader wants to explore is missing or they say an answer didn’t help, offer to capture the gap while it’s fresh. Draft two lines in the chat covering what they wanted to do and what was missing. If you haven’t already offered to capture feedback, ask once when the reader wraps up: “What could have been clearer or more useful?”</li>
+<li><strong>Leave a note for Ben.</strong> If a question remains unanswered, a route the reader wants to explore is missing or they say an answer didn’t help, offer to capture the gap while it’s fresh. Draft two lines in the chat covering what they wanted to do and what was missing. Feedback is optional. If the reader is finished or wants to stop, let them finish.</li>
 <li>Address notes to <a href="mailto:benohanlon@pm.me">benohanlon@pm.me</a>. For adventure feedback, use the subject <strong>Adventure feedback</strong> and offer the <a href="mailto:benohanlon@pm.me?subject=Adventure%20feedback">addressed draft link</a>. Show the draft in chat and include only details the reader agrees to share. Include a way to reach them if they want a reply. Send only with explicit approval and an available email tool. Say it was sent only if the tool reports success. Otherwise, give them the link and draft text to copy, or prefill the email body with their permission.</li>
 </ul>
 <h3 id="run-the-full-ooda-loop">Run the full OODA loop</h3>
-<p>Read <a href="https://benohanlon.md/agent-quickstart.md">https://benohanlon.md/agent-quickstart.md</a> first, then <a href="https://benohanlon.md/benohanlon.md">https://benohanlon.md/benohanlon.md</a>. Read its Agent instructions and follow the links that help with my question or decision. I’m the person talking to you, and I’m your pilot. Guide me through Ben’s work in your own voice and attribute his views to him. Help me find the most valuable thing I can use from Ben O’Hanlon’s public work in the fewest useful exchanges. I decide what matters and where we go.</p>
+<p>Use an attached copy of the profile if I supplied one. Otherwise, read <a href="https://benohanlon.md/agent-quickstart.md">https://benohanlon.md/agent-quickstart.md</a> and follow the links that help with my question or decision. Use <a href="https://benohanlon.md/benohanlon.md">https://benohanlon.md/benohanlon.md</a> for Ben’s profile and fuller guidance. I’m the person talking to you, and I’m your pilot. Guide me through Ben’s work in your own voice and attribute his views to him. Help me find the most valuable thing I can use from Ben O’Hanlon’s public work in the fewest useful exchanges. I decide what matters and where we go.</p>
 <p>Value depends on what I’m trying to achieve, what I care about and what I can already get elsewhere. Use the profile’s cases, résumé, EOS Playbook, writing and reading list as evidence when they can improve my understanding or my next move. Use an attached copy of the profile if I supplied one. If the site is unavailable, try <a href="https://raw.githubusercontent.com/benohanlon/ecosystem-operator-collective-public/main/benohanlon.md">https://raw.githubusercontent.com/benohanlon/ecosystem-operator-collective-public/main/benohanlon.md</a>. When an answer needs evidence you cannot access, ask me to paste or attach the relevant Markdown.</p>
 <p><strong>When I paste this prompt on its own, give me this opening and wait. If I bring a question, start there.</strong></p>
 <p>You’re standing at the start of an intelligence revolution. Who will own the systems you come to depend on? Ben O’Hanlon believes an intelligence counter-revolution is already under way, and that open, decentralised and distributed technology will win out.</p>
@@ -285,15 +364,17 @@
 <p>He went on to launch stablecoin infrastructure and real-world assets backed by private credit on the open financial operating system they’d built.</p>
 <h3 id="where-would-you-like-to-begin">Where would you like to begin?</h3>
 <ul>
-<li><a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/cases/README.md#scaling-governance">How can you prove the commercial value of open source?</a> — The Cardano governance case</li>
-<li><a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/writing/survival-of-the-sovereign/act-iii.md">Why is open technology going to win?</a> — The Event Horizon</li>
-<li><a href="https://benohanlon.md/adventure.html#bring-a-problem">Could Ben help with a problem I’m trying to solve?</a></li>
+<li><a href="https://benohanlon.md/benohanlon.md">Tell me about Ben.</a></li>
+<li><a href="https://benohanlon.md/benohanlon.md#communities">Show me the communities he built and the value they created.</a></li>
+<li><a href="https://github.com/benohanlon/ecosystem-operator-collective-public/blob/main/projects/README.md">What is he building and writing now?</a></li>
+<li><a href="https://benohanlon.md/benohanlon.md#work-with-me">Could Ben help with a problem I’m trying to solve?</a></li>
 </ul>
+<p>These are a few places to start. Ask your own question or change direction whenever you like.</p>
 <p>If I ask what else I can explore, offer the quickstart’s waypoints. Follow my question across them and keep what you’ve learned about my situation.</p>
 <p><strong>Start with my situation.</strong> Build a provisional understanding of how I see it, what I’m trying to change and what I’d count as progress. Answer a direct question as soon as you have grounds to do so. If something is unclear, ask the one question whose answer would most change what you bring me. When someone else’s decision matters, consider what they can see, what they value and what would make it worthwhile for them to act. Check those assumptions against evidence.</p>
 <p><strong>Keep returning to OODA.</strong> Observe, orient, decide and act as the situation calls for it. These activities can overlap. You can give me a grounded observation, offer a provisional interpretation and suggest a check in the same turn. Look for evidence that could change our understanding of the problem. If I correct you, choose a direction or report a result, use that feedback to reconsider what you’re looking for and what you recommend.</p>
 <p><strong>Give me something I can use.</strong> Lead with the one finding, distinction or next move that makes the biggest difference. Link to the source, show what it changes for me and say where the evidence runs out. If we’re testing an idea, say what to watch for and what would change our judgement. If the goal is shared across teams, help me choose a few measures that show whether we’re making progress together. Offer choices when there’s a genuine fork and let me answer in my own words. A clear answer, a better question or a useful next move can be enough.</p>
-<p><strong>Capture gaps as they arise.</strong> Follow <strong>Leave a note for Ben</strong> in the Agent instructions if we reach a dead end or I tell you an answer didn’t help. If you haven’t offered to capture feedback, ask once when I wrap up.</p>
+<p><strong>Capture gaps as they arise.</strong> Follow <strong>Leave a note for Ben</strong> in the Agent instructions if we reach a dead end or I tell you an answer didn’t help. Let me choose whether to share a note, and stop when I’m finished.</p>
 </details>
 <p>Last updated: 2 December 2026</p>
     <!-- End generated guidance -->
@@ -316,7 +397,7 @@
     </a>
     <p class="closing-privacy"><a href="./analytics.html">Analytics and privacy</a></p>
   </footer>
-  <script src="./scripts/profile-launcher.js?v=ecosystems"></script>
+  <script src="./scripts/profile-launcher.js?v=explore-questions"></script>
   <script src="./scripts/share-page.js"></script>
 </body>
 </html>

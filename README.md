@@ -18,6 +18,8 @@ An independent consultancy led by Ben O’Hanlon. We help projects grow by worki
 
 Edit the adventure opening and waypoint sections in [the agent quickstart](./agent-quickstart.md) and edit Ben’s profile and the longer OODA guidance in `benohanlon.md`. The build copies the opening and waypoints from the guide. Run `node scripts/build-profile.cjs` to sync the downloadable guide, agent index, homepage and adventure page. Run `node scripts/build-profile.cjs --check` before publishing to check both against the Markdown.
 
+Each waypoint has a short source-selection paragraph and a list of linked example questions. The build derives the website’s **Things you can explore** section and contextual question buttons from those same lists. Keep the questions self-contained and link each to its relevant public source. The reader can ask freely; the waypoints are not a required sequence. Selecting a question updates the visible prompt and AI handoff links. It does not send a message or collect the reader’s private context. Without JavaScript, the questions remain ordinary source links.
+
 ## Licence
 
 See [LICENSE](LICENSE) for the files covered by MIT and the scope of the grant.

@@ -60,6 +60,38 @@ if (!waypoints.length || new Set(waypoints).size !== waypoints.length) {
   throw new Error('Expected distinct, named waypoints.');
 }
 const choices = waypoints.map(label => '- ' + label).join('\n');
+const escapeHtml = text => text.replace(/[&<>"']/g, char => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+}[char]));
+const questionGroups = routes.split(/^### /m).slice(1).map(section => {
+  const title = section.split('\n')[0];
+  const questions = [...section.matchAll(/^- \[([^\]]+)\]\((https:\/\/[^)]+)\)$/gm)]
+    .map(([, question, source]) => ({ question, source }));
+  if (!questions.length) throw new Error('Missing exploration questions for ' + title);
+  for (const { source } of questions) {
+    if (new URL(source).protocol !== 'https:') throw new Error('Expected a public HTTPS source.');
+  }
+  return { title, questions };
+});
+function questionControl({ question, source }, label = question, fallback = true) {
+  const button = '<button type="button" class="explore-question" data-ai-question="' +
+    escapeHtml(question) + '" data-ai-source="' + escapeHtml(source) + '" hidden>' + escapeHtml(label) + '</button>';
+  return button + (fallback ? '<a class="explore-question" data-question-fallback href="' +
+    escapeHtml(source) + '">' + escapeHtml(question) + '</a>' : '');
+}
+function firstQuestion(area) {
+  const question = questionGroups.find(group => group.title === area)?.questions[0];
+  if (!question) throw new Error('Missing contextual exploration route: ' + area);
+  return question;
+}
+const exploration = '<details class="profile-explore" id="explore">\n' +
+  '<summary><h2>Things you can explore</h2></summary>\n' +
+  '<p data-explore-help>Follow a question to its source, or copy it into your AI with the profile. You can ask your own question and change direction.</p>\n' +
+  '<div class="explore-grid">\n' + questionGroups.map(({ title, questions }) => {
+    const id = 'explore-' + title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    return '<section aria-labelledby="' + id + '"><h3 id="' + id + '">' + escapeHtml(title) + '</h3>\n<ul>\n' +
+      questions.map(question => '<li>' + questionControl(question) + '</li>').join('\n') + '\n</ul></section>';
+  }).join('\n') + '\n</div>\n</details>\n';
 
 function mirror(source, region, content) {
   const start = '<!-- begin quickstart ' + region + ' -->';
@@ -132,7 +164,8 @@ const work = markdown.parse(sections.slice(workHeading, interests).join('\n\n'))
   '<div class="profile-communities">\n' + markdown.parse(sections.slice(communitiesHeading, casesHeading).join('\n\n')) + '</div>\n' +
   markdown.parse(sections[casesHeading]) +
   '<div class="profile-cases">\n' + markdown.parse(sections.slice(casesHeading + 1, playbookHeading).join('\n\n')) + '</div>\n' +
-  markdown.parse(sections.slice(playbookHeading).join('\n\n'));
+  markdown.parse(sections.slice(playbookHeading).join('\n\n')) +
+  '<p class="context-question">' + questionControl(firstQuestion('Projects'), 'Ask your AI about these projects', false) + '</p>\n';
 const instructions = markdown.parse(sections.slice(instructionsHeading + 1, workHeading).join('\n\n'));
 const guidance = '<details id="agent-instructions">\n<summary><h2>Agent instructions</h2></summary>\n' +
   instructions + '</details>\n' + markdown.parse(metadata.split(' · ')[0]);
@@ -140,7 +173,10 @@ const source = read('index.html');
 let updated = replaceGenerated(source, 'introduction', introduction);
 updated = replaceGenerated(updated, 'role', markdown.parse(role).replace('<p>', '<p class="hero-role">'));
 updated = replaceGenerated(updated, 'prompt', prompt);
-updated = replaceGenerated(updated, 'profile', work);
+const workWithQuestions = work.replace('</tbody></table>', '</tbody></table>\n<p class="context-question">' +
+  questionControl(firstQuestion('Work and communities'), 'Ask your AI about these communities', false) + '</p>');
+updated = replaceGenerated(updated, 'profile', workWithQuestions);
+updated = replaceGenerated(updated, 'exploration', exploration);
 updated = replaceGenerated(updated, 'guidance', guidance);
 
 const adventureSource = read('adventure.html');

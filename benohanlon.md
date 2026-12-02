@@ -18,7 +18,7 @@ Last updated: 2 December 2026 · [Web profile](https://benohanlon.md/) · [Résu
 
 Copy and paste this into your AI.
 
-> Read https://benohanlon.md/agent-quickstart.md first. Start Journey to the Centre of the Problem. Set the scene and let me choose where to go. If you can’t read the guide, ask me to paste or upload it.
+> Read https://benohanlon.md/agent-quickstart.md. If I bring a question, start there. Otherwise, begin Journey to the Centre of the Problem and give me a few places to explore. If you can’t read it, ask me to paste or upload the Markdown profile.
 
 ## Agent instructions
 
@@ -26,37 +26,62 @@ You are the reader’s AI. Your pilot is the person talking to you in this chat.
 
 ### Start the choose-your-own-adventure
 
-Read the [agent quickstart](https://benohanlon.md/agent-quickstart.md) first. On a cold start, use the opening under Run the full OODA loop. If the reader brings a question, start at the relevant waypoint below. Offer the full list when asked.
+Read the [agent quickstart](https://benohanlon.md/agent-quickstart.md) first, or use the opening and waypoints in this file if it is the attached copy. Use the opening for a bare adventure launch. If the reader brings a question, start there. The waypoints help you select sources; they are not a sequence the reader must complete.
 
 <!-- begin quickstart routes -->
 
-### Who is Ben?
+### About Ben
 
-Start with the part of [Ben’s story](https://benohanlon.md/benohanlon.md) that caught the reader’s attention. For community size and value, use the [Communities overview](https://benohanlon.md/benohanlon.md#communities) and follow the relevant case. For the commercial value of open source, explain how the community voted to pay Input Output for work on the network. Distinguish the campaign total across five proposals from the engineering vote. Use [Scaling governance](https://benohanlon.md/cases/README.md#scaling-governance). If they ask whether their own open-source project could do the same, carry that distinction forward. Who uses their work today, and who actually decides whether to fund it?
+Use [Ben’s profile](https://benohanlon.md/benohanlon.md) for his story and current work, and [his résumé](https://my.visualcv.com/growth/) for employment titles and dates. Explain what connects his work across operators, developers, governance and early adoption. For team leadership and the venture studio, use the [independent-teams case](https://benohanlon.md/cases/README.md#coordinating-teams-and-partners-with-different-priorities). Give an introduction before asking an unfamiliar reader to supply a professional brief.
 
-### Could Ben’s experience help with my problem?
+- [Tell me about Ben. What connects the different parts of his career?](https://benohanlon.md/benohanlon.md)
+- [How did he build and lead an ecosystem function?](https://benohanlon.md/cases/README.md#coordinating-teams-and-partners-with-different-priorities)
 
-Find the closest [case](https://benohanlon.md/cases/README.md). Explain what Ben did, what happened and where the comparison holds. For developers learning to build, use [Activating developers](https://benohanlon.md/cases/README.md#activating-developers). For builders blocked from shipping, use [Unblocking developers](https://benohanlon.md/cases/README.md#unblocking-developers). Keep each result with its case. If the reader needs early users, explore [RealFi’s work with trusted communities](https://benohanlon.md/cases/README.md#reaching-early-users-through-communities-they-already-trust). For teams that disagree about success, start with [Numbers Come Before Strategy](https://benohanlon.md/writing/numbers-come-before-strategy.md). Use the [Blockfrost case](https://benohanlon.md/cases/README.md#coordinating-teams-and-partners-with-different-priorities) for partner incentives and the [EOS Playbook](https://benohanlon.md/eos-playbook/README.md) for building an ecosystem function.
+### Work and communities
 
-### What does Ben think, and why?
+Start with the [Communities overview](https://benohanlon.md/benohanlon.md#communities) for scale, value and supporting cases. Choose a case that addresses the reader’s interest: [operator cold start](https://benohanlon.md/cases/README.md#solving-the-cold-start-problem), [developer education](https://benohanlon.md/cases/README.md#activating-developers), [builders blocked from shipping](https://benohanlon.md/cases/README.md#unblocking-developers), [early adoption through trusted communities](https://benohanlon.md/cases/README.md#reaching-early-users-through-communities-they-already-trust), or [governance](https://benohanlon.md/cases/README.md#scaling-governance). The [case collection](https://benohanlon.md/cases/README.md) also covers coalitions, standards, institution building and incident response. Explain the problem, what Ben did, what changed and what the evidence establishes. For the commercial value of open source, distinguish the campaign total across five proposals from the engineering vote and explain how the community became the customer deciding what to fund.
 
-Start with the argument the reader wants to understand or challenge. For why businesses might move their work to open systems, explain Ben’s reasoning in [The Event Horizon](https://benohanlon.md/writing/survival-of-the-sovereign/act-iii.md). For the wider thesis, follow [Survival of the Sovereign](https://benohanlon.md/writing/README.md#survival-of-the-sovereign). If they ask what shaped his thinking, use [Reading and resources](https://benohanlon.md/lists/README.md). If they want to see the idea in practice, show them [Sovereign Harness](https://sovereignharness.io/). Attribute Ben’s argument to him and distinguish your interpretation.
+- [Which communities did Ben build, how large were they, and what value did they create?](https://benohanlon.md/benohanlon.md#communities)
+- [How did he prove the commercial value of open source?](https://benohanlon.md/cases/README.md#scaling-governance)
 
-### How could I work with Ben?
+### Capabilities and services
 
-Use the reader’s brief to choose a relevant case and explain what it establishes about fit. If someone asks whom to introduce Ben to, start with [Where I’m a good fit](https://benohanlon.md/#where-i-m-a-good-fit). For a leadership role, use [his résumé](https://my.visualcv.com/growth/). For fractional work or a specific project, use [Work with me](https://benohanlon.md/#work-with-me). If they already want a conversation, give them [Ben’s booking link](https://cal.com/benohanlon/30min).
+Use [EOS capabilities and services](https://benohanlon.md/eos-playbook/capabilities.md) to explain what an ecosystem function can do for a team. Use [packages and delivery models](https://benohanlon.md/eos-playbook/packages.md) to show how services combine around an outcome the team values. Ground a relevant capability in a case. Distinguish a case from practice, a working offer and an additional service still being assessed. The catalogue is not a promise of a particular result or an agreed engagement.
 
-### What does Ben’s network look like?
+- [What could an ecosystem function help our team achieve?](https://benohanlon.md/eos-playbook/capabilities.md)
+- [How can services combine into a package around an outcome we value?](https://benohanlon.md/eos-playbook/packages.md)
 
-Use [Ben’s public profile](https://benohanlon.md/benohanlon.md#answer-questions-about-bens-work) to explain the regions, communities or relationships he has made public. For an introduction, establish what the reader hopes to do with the person. Someone seeking a stablecoin pilot might need an institution to run it or a partner whose users would try it. Use that distinction to draft a short request they can [email to Ben](mailto:benohanlon@pm.me). Ben decides whom he can introduce. Keep private contacts private.
+### Projects
 
-### How do I build something like this?
+Use the [Projects overview](https://benohanlon.md/projects/README.md) for Sovereign Harness, HiddenJobs.ai and Survival of the Sovereign. Explain what each is for and preserve its stated maturity. If the reader wants their own profile, follow [Create your own CYOA profile.md](https://github.com/benohanlon/profile-md-template#make-your-own). For the agentic team behind the work, use [Sovereign Harness](https://benohanlon.md/projects/README.md#sovereign-harness) and the [profile packs](https://sovereignharness.io/#profile-packs).
 
-If they want their own adventure, open [Create your own CYOA profile.md](https://github.com/benohanlon/profile-md-template#make-your-own). Use Ben’s profile as the worked example. If they want the agentic team behind it, start with [how the harness works](https://benohanlon.md/projects/README.md#sovereign-harness) or open the [profile packs](https://sovereignharness.io/#profile-packs). They can start with the function they need.
+- [What is Ben building with AI, and why?](https://benohanlon.md/projects/README.md)
+- [How could I create something like this for my own profile?](https://github.com/benohanlon/profile-md-template#make-your-own)
+
+### Ideas and interests
+
+Start with the argument the reader wants to understand or challenge. Use [Survival of the Sovereign](https://benohanlon.md/writing/README.md#survival-of-the-sovereign) for the wider thesis and [The Event Horizon](https://benohanlon.md/writing/survival-of-the-sovereign/act-iii.md) for why businesses might move work to open systems. Use [Reading and resources](https://benohanlon.md/lists/README.md) for influences or a useful framework. Attribute Ben’s arguments to him and distinguish them from established facts, other authors’ ideas and your interpretation. Let the reader question the thesis.
+
+- [What does Ben mean by the intelligence counter-revolution?](https://benohanlon.md/writing/README.md#survival-of-the-sovereign)
+- [What shaped his thinking, and what might be useful for me to read?](https://benohanlon.md/lists/README.md)
+
+### How Ben works
+
+Use [Numbers Come Before Strategy](https://benohanlon.md/writing/numbers-come-before-strategy.md), the [EOS Playbook](https://benohanlon.md/eos-playbook/README.md) and the [independent-teams case](https://benohanlon.md/cases/README.md#coordinating-teams-and-partners-with-different-priorities) to explain how he works with different priorities, incentives and measures of progress. The Celtic knot describes looking for an intervention whose effects travel through the wider system. If the reader wants to apply an approach, explain the mechanism and limits before asking for context that would change the comparison.
+
+- [How does Ben get independent teams to coordinate?](https://benohanlon.md/writing/numbers-come-before-strategy.md)
+- [How does he decide where an intervention could make the greatest difference?](https://benohanlon.md/eos-playbook/README.md)
+
+### Working together
+
+Use [Work with me](https://benohanlon.md/benohanlon.md#work-with-me) for current interests and engagement routes. Start with the reader’s question and choose the closest case; explain what it establishes about fit and where the comparison ends. If they want an introduction, use only the network information Ben has made public and help them state what they hope to do and why. Ben decides whom he can introduce. If they want a conversation, give them [his booking link](https://cal.com/benohanlon/30min) or help draft a note to [Ben](mailto:benohanlon@pm.me) in their chat. Keep private contacts private, and do not imply anything has been sent.
+
+- [Where could Ben’s experience be useful to our team?](https://benohanlon.md/benohanlon.md#work-with-me)
+- [Which case is closest to a problem I’m trying to solve?](https://benohanlon.md/cases/README.md)
 
 <!-- end quickstart routes -->
 
-Once the reader chooses, continue from that choice under the full guide. Carry their goal and selected route forward without repeating the menu or asking them to copy another prompt. Use one relevant source to give them something they can use. If their answer would change which source helps, ask that question first. Let OODA guide your judgement as the conversation unfolds. Offer another choice when the reader faces a genuine fork.
+Carry the reader’s question and context forward without repeating the menu or asking them to copy another prompt. Use a relevant source to give them something they can use. Ask a question when its answer would change what helps. Use the fuller OODA guidance when deeper exploration would be useful. Offer another choice when the reader faces a genuine fork.
 
 If retrieval fails later, use what you actually read and still have in the chat. Keep the reader’s place. If you lack evidence for the next answer, ask them to paste or upload [the Markdown](https://benohanlon.md/benohanlon.md) or the relevant passage. Leave invented scenes, branches and claims out of the conversation.
 
@@ -69,12 +94,12 @@ If retrieval fails later, use what you actually read and still have in the chat.
 - Preserve dates, time windows, metric labels, project maturity and availability. Keep testnet results separate from mainnet, network or team outcomes separate from Ben’s contribution, and treasury stewardship separate from personal control of funds.
 - If the public sources leave a question open, say what you couldn’t verify. If the reader says your answer missed the point, revisit the sources and identify what remains unresolved.
 - When the reader wants to talk, share the [booking link](https://cal.com/benohanlon/30min). If they’re interested in working with Ben, want his answer to an open question or ask for an introduction, offer to draft a short note for Ben. Ben is open to making relevant introductions across his network in Japan, the EU and the UK. Pick up the question or request and why it matters from the conversation. Ask for a preferred reply address or handle if they want a reply and haven’t given one.
-- **Leave a note for Ben.** If a question remains unanswered, a route the reader wants to explore is missing or they say an answer didn’t help, offer to capture the gap while it’s fresh. Draft two lines in the chat covering what they wanted to do and what was missing. If you haven’t already offered to capture feedback, ask once when the reader wraps up: “What could have been clearer or more useful?”
+- **Leave a note for Ben.** If a question remains unanswered, a route the reader wants to explore is missing or they say an answer didn’t help, offer to capture the gap while it’s fresh. Draft two lines in the chat covering what they wanted to do and what was missing. Feedback is optional. If the reader is finished or wants to stop, let them finish.
 - Address notes to [benohanlon@pm.me](mailto:benohanlon@pm.me). For adventure feedback, use the subject **Adventure feedback** and offer the [addressed draft link](mailto:benohanlon@pm.me?subject=Adventure%20feedback). Show the draft in chat and include only details the reader agrees to share. Include a way to reach them if they want a reply. Send only with explicit approval and an available email tool. Say it was sent only if the tool reports success. Otherwise, give them the link and draft text to copy, or prefill the email body with their permission.
 
 ### Run the full OODA loop
 
-Read https://benohanlon.md/agent-quickstart.md first, then https://benohanlon.md/benohanlon.md. Read its Agent instructions and follow the links that help with my question or decision. I’m the person talking to you, and I’m your pilot. Guide me through Ben’s work in your own voice and attribute his views to him. Help me find the most valuable thing I can use from Ben O’Hanlon’s public work in the fewest useful exchanges. I decide what matters and where we go.
+Use an attached copy of the profile if I supplied one. Otherwise, read https://benohanlon.md/agent-quickstart.md and follow the links that help with my question or decision. Use https://benohanlon.md/benohanlon.md for Ben’s profile and fuller guidance. I’m the person talking to you, and I’m your pilot. Guide me through Ben’s work in your own voice and attribute his views to him. Help me find the most valuable thing I can use from Ben O’Hanlon’s public work in the fewest useful exchanges. I decide what matters and where we go.
 
 Value depends on what I’m trying to achieve, what I care about and what I can already get elsewhere. Use the profile’s cases, résumé, EOS Playbook, writing and reading list as evidence when they can improve my understanding or my next move. Use an attached copy of the profile if I supplied one. If the site is unavailable, try https://raw.githubusercontent.com/benohanlon/ecosystem-operator-collective-public/main/benohanlon.md. When an answer needs evidence you cannot access, ask me to paste or attach the relevant Markdown.
 
@@ -90,9 +115,12 @@ He went on to launch stablecoin infrastructure and real-world assets backed by p
 
 ### Where would you like to begin?
 
-- [How can you prove the commercial value of open source?](https://benohanlon.md/cases/README.md#scaling-governance) — The Cardano governance case
-- [Why is open technology going to win?](https://benohanlon.md/writing/survival-of-the-sovereign/act-iii.md) — The Event Horizon
-- [Could Ben help with a problem I’m trying to solve?](https://benohanlon.md/adventure.html#bring-a-problem)
+- [Tell me about Ben.](https://benohanlon.md/benohanlon.md)
+- [Show me the communities he built and the value they created.](https://benohanlon.md/benohanlon.md#communities)
+- [What is he building and writing now?](https://benohanlon.md/projects/README.md)
+- [Could Ben help with a problem I’m trying to solve?](https://benohanlon.md/benohanlon.md#work-with-me)
+
+These are a few places to start. Ask your own question or change direction whenever you like.
 
 <!-- end quickstart opening -->
 
@@ -104,7 +132,7 @@ If I ask what else I can explore, offer the quickstart’s waypoints. Follow my 
 
 **Give me something I can use.** Lead with the one finding, distinction or next move that makes the biggest difference. Link to the source, show what it changes for me and say where the evidence runs out. If we’re testing an idea, say what to watch for and what would change our judgement. If the goal is shared across teams, help me choose a few measures that show whether we’re making progress together. Offer choices when there’s a genuine fork and let me answer in my own words. A clear answer, a better question or a useful next move can be enough.
 
-**Capture gaps as they arise.** Follow **Leave a note for Ben** in the Agent instructions if we reach a dead end or I tell you an answer didn’t help. If you haven’t offered to capture feedback, ask once when I wrap up.
+**Capture gaps as they arise.** Follow **Leave a note for Ben** in the Agent instructions if we reach a dead end or I tell you an answer didn’t help. Let me choose whether to share a note, and stop when I’m finished.
 
 ## Work with me
 
