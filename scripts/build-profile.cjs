@@ -85,8 +85,8 @@ function firstQuestion(area) {
   return question;
 }
 const exploration = '<details class="profile-explore" id="explore">\n' +
-  '<summary><h2>Things you can explore</h2></summary>\n' +
-  '<p data-explore-help>Follow a question to its source, or copy it into your AI with the profile. You can ask your own question and change direction.</p>\n' +
+  '<summary><h2>Choose a question</h2></summary>\n' +
+  '<p data-explore-help>These questions link to their sources. You can also copy one into your AI with the profile, or ask your own.</p>\n' +
   '<div class="explore-grid">\n' + questionGroups.map(({ title, questions }) => {
     const id = 'explore-' + title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
     return '<section aria-labelledby="' + id + '"><h3 id="' + id + '">' + escapeHtml(title) + '</h3>\n<ul>\n' +
@@ -157,15 +157,17 @@ const oodaPrompt = markdown.parse(longPrompt);
 const contact = markdown.parse(sections.slice(contactStart + 1, communitiesHeading).join('\n\n'));
 const interests = sections.indexOf('### Where I’m a good fit');
 if (interests <= workHeading || interests >= contactStart) throw new Error('Missing work interests under Work with me.');
-const work = markdown.parse(sections.slice(workHeading, interests).join('\n\n')) +
+const workOffer = markdown.parse(sections.slice(workHeading, interests).join('\n\n')) +
   '<details class="work-interests" id="where-i-d-like-to-work"><summary><span id="ecosystems-i-d-like-to-work-in"></span>' + markdown.parse(sections[interests]).trim() + '</summary>\n' +
   markdown.parse(sections.slice(interests + 1, contactStart).join('\n\n')) + '</details>\n' +
-  '<div id="contact-me" class="profile-contact">\n<span id="contact"></span>\n' + contact + '</div>\n' +
-  '<div class="profile-communities">\n' + markdown.parse(sections.slice(communitiesHeading, casesHeading).join('\n\n')) + '</div>\n' +
+  '<div id="contact-me" class="profile-contact">\n<span id="contact"></span>\n' + contact + '</div>\n';
+// Web readers see the evidence before the engagement/contact section.
+// The downloaded profile retains its existing section order and anchors.
+const work = '<div class="profile-communities">\n' + markdown.parse(sections.slice(communitiesHeading, casesHeading).join('\n\n')) + '</div>\n' +
   markdown.parse(sections[casesHeading]) +
   '<div class="profile-cases">\n' + markdown.parse(sections.slice(casesHeading + 1, playbookHeading).join('\n\n')) + '</div>\n' +
   markdown.parse(sections.slice(playbookHeading).join('\n\n')) +
-  '<p class="context-question">' + questionControl(firstQuestion('Projects'), 'Ask your AI about these projects', false) + '</p>\n';
+  '<p class="context-question">' + questionControl(firstQuestion('Projects'), 'Use a question about these projects', false) + '</p>\n' + workOffer;
 const instructions = markdown.parse(sections.slice(instructionsHeading + 1, workHeading).join('\n\n'));
 const guidance = '<details id="agent-instructions">\n<summary><h2>Agent instructions</h2></summary>\n' +
   instructions + '</details>\n' + markdown.parse(metadata.split(' · ')[0]);
@@ -174,7 +176,7 @@ let updated = replaceGenerated(source, 'introduction', introduction);
 updated = replaceGenerated(updated, 'role', markdown.parse(role).replace('<p>', '<p class="hero-role">'));
 updated = replaceGenerated(updated, 'prompt', prompt);
 const workWithQuestions = work.replace('</tbody></table>', '</tbody></table>\n<p class="context-question">' +
-  questionControl(firstQuestion('Work and communities'), 'Ask your AI about these communities', false) + '</p>');
+  questionControl(firstQuestion('Work and communities'), 'Use a question about these communities', false) + '</p>');
 updated = replaceGenerated(updated, 'profile', workWithQuestions);
 updated = replaceGenerated(updated, 'exploration', exploration);
 updated = replaceGenerated(updated, 'guidance', guidance);

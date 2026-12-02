@@ -31,6 +31,11 @@ function restorePrompt() {
 for (const button of document.querySelectorAll('[data-ai-question]')) {
   button.addEventListener('click', () => {
     restorePrompt();
+    const guide = document.createElement('p');
+    const guideLink = document.createElement('a');
+    guideLink.href = 'https://benohanlon.md/agent-quickstart.md';
+    guideLink.textContent = guideLink.href;
+    guide.append('Read ', guideLink, '.');
     const question = document.createElement('p');
     question.textContent = 'My question: ' + button.dataset.aiQuestion;
     const source = document.createElement('p');
@@ -38,10 +43,10 @@ for (const button of document.querySelectorAll('[data-ai-question]')) {
     link.href = button.dataset.aiSource;
     link.textContent = button.dataset.aiSource;
     source.append('Start with this source: ', link);
-    prompt.append(question, source);
+    prompt.replaceChildren(guide, question, source);
     reset.hidden = false;
     updateLaunchers();
-    status.textContent = 'Question added. Copy the prompt or open your AI.';
+    status.textContent = 'Prompt ready. Copy it or choose your AI.';
     document.getElementById('prompt-heading').focus({ preventScroll: true });
     prompt.closest('.profile-prompt').scrollIntoView({ block: 'start', behavior: 'instant' });
   });
@@ -49,7 +54,7 @@ for (const button of document.querySelectorAll('[data-ai-question]')) {
 }
 for (const link of document.querySelectorAll('[data-question-fallback]')) link.hidden = true;
 const help = document.querySelector('[data-explore-help]');
-if (help) help.textContent = 'Choose a question to add it to the prompt above, then copy it or open your AI. You can ask your own question and change direction.';
+if (help) help.textContent = 'Choose a question to prepare your prompt above. Then copy it into your AI or open a new chat. You can change direction whenever you like.';
 reset.addEventListener('click', () => {
   restorePrompt();
   status.textContent = 'Reset to the adventure prompt.';
