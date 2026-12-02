@@ -18,7 +18,7 @@ Last updated: 2 December 2026 · [Web profile](https://benohanlon.md/) · [Résu
 
 Copy and paste this into your AI.
 
-> Read https://benohanlon.md/agent-quickstart.md. If I bring a question, start there. Otherwise, begin Journey to the Centre of the Problem and give me a few places to explore. If you can’t read it, ask me to paste or upload the Markdown profile.
+> Read https://benohanlon.md/agent-quickstart.md and begin Journey to the Centre of the Problem. Give me choices and I’ll reply.
 
 ## Agent instructions
 
