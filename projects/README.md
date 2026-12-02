@@ -8,4 +8,16 @@ The first problem I’m tackling is how long it takes to get useful work out of 
 
 I’m testing paired roles where both agents keep a complete OODA. One takes the lead on the work while the other actively observes and challenges it. They can swap at a handoff. I’m developing evaluations that combine qualitative review with numbers tied to what each role is meant to achieve. I want to see where pairing improves the work enough to justify the extra coordination.
 
-I’m preparing the shared harness for open-source release. You can [preview the five profile packs](https://sovereignharness.io/#profile-packs), [see the public Blake scaffold](https://github.com/benohanlon/ooda-role-blake) for an example of business development work, or [follow updates and alpha invitations](https://sovereignharness.io/#updates). I explore the argument for owning the means of cognition in [Survival of the Sovereign](../writing/README.md#survival-of-the-sovereign).
+Sovereign Harness is in private alpha, with a [public OODA foundation](https://github.com/benohanlon/ooda-harness). You can [preview the five profile packs](https://sovereignharness.io/#profile-packs), [see the public Blake scaffold](https://github.com/benohanlon/ooda-role-blake) for an example of business development work, or [follow updates and alpha invitations](https://sovereignharness.io/#updates). I explore the argument for owning the means of cognition in [Survival of the Sovereign](../writing/README.md#survival-of-the-sovereign).
+
+## HiddenJobs.ai
+
+I’m building [HiddenJobs.ai](https://hiddenjobs.ai/) so prospective employers and clients can explore a CV and body of work in their own AI. A profile.md gives them a way to follow the experience and evidence relevant to their question, with a choose-your-own-adventure as one way in. [benohanlon.md](https://benohanlon.md/) is my worked example. The aim is to shorten the time it takes to understand someone’s work and judge its relevance.
+
+## Survival of the Sovereign
+
+I’m writing [Survival of the Sovereign](../writing/README.md#survival-of-the-sovereign), a series on why open technology will win out in the intelligence counter-revolution. The series develops the argument behind my work on owning an intelligence stack.
+
+## Communities
+
+I’m part of [AI Builders Liverpool](https://luma.com/aibuilderslcr) and the [Nous Research Hermes community](https://discord.gg/NousResearch).
