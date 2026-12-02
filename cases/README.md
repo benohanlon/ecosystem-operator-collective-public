@@ -20,11 +20,13 @@ RealFi built its accelerator around Cardano stake pool operators. They already r
 
 PetLoverStake wrote a walkthrough that explained to its own community how to delegate and try the testnet. It could explain RealFi in terms familiar to the people it already helped. RealFi gained feedback from testers and bug reporters. After the Cardano mainnet launch, its Head of Product credited that work and the operators who brought their delegators with helping the launch go smoothly.
 
-In a short July 2026 comparison, RealFi reported that delegation grew for 84% of participating operators and 17% of similarly sized pools it selected outside the programme. The comparison was observational and illustrates what operators stood to gain.
+The accelerator registered 100+ validators and onboarded 91 operators. At least 1 in 7 active Cardano wallets took part in the testnet, which recorded 40K+ completed quest actions after anti-Sybil screening. By 1 September, 1,901 of 3,690 activated wallets had completed the full swap, stake, unstake and claim journey. RealFi launched on Cardano mainnet on 1 October and reached $5M+ in TVL after launch.
+
+From 13 to 29 July 2026, 84% of 43 participating pools grew their delegator base, compared with 17% of 129 similarly sized pools outside the programme. The comparison was observational and illustrates what operators stood to gain.
 
 *Ben O’Hanlon designed and launched the accelerator.*
 
-[SPO Accelerator](https://community.realfi.co/) · [PetLoverStake’s walkthrough](https://petloverstake.com/) · [July comparison](https://realfi.co/blog/realfi-office-hours-recap-july-2026) · [Launch retrospective](https://realfi.co/blog/realfi-office-hours-recap-september-2026)
+[Ben’s résumé](https://my.visualcv.com/growth/) · [Recruitment thread](https://x.com/benohanlon/status/2069429283051667907) · [SPO Accelerator](https://community.realfi.co/) · [PetLoverStake’s walkthrough](https://petloverstake.com/) · [July comparison](https://realfi.co/blog/realfi-office-hours-recap-july-2026) · [Launch retrospective](https://realfi.co/blog/realfi-office-hours-recap-september-2026)
 
 <a name="activating-developers-through-education-and-engagement"></a>
 
@@ -38,7 +40,11 @@ In spring 2021, Input Output’s education team invited developers to learn and 
 
 After smart contracts went live in September, the Cardano Summit gave Pioneers a chance to show what they could build. Engineers from Input Output and partner companies mentored teams on problems other builders faced. The teams submitted 16 projects, including a wallet testing tool and a toolkit for testing Cardano integrations. Four developers from the first two cohorts later contributed to Plutus Community Docs. Input Output helped gather those guides into Plutus Community Docs, giving the next developers a place to start.
 
-[Plutus Pioneer Program](https://www.iog.io/news/everything-you-need-to-know-about-our-new-plutus-pioneer-program) · [Alonzo launch](https://www.iog.io/news/today-will-feel-like-a-destination-yet-a-new-exciting-journey-begins) · [Cardano Summit Capstone results](https://www.iog.io/news/building-on-the-cardano-summit) · [Plutus Community Docs](https://www.iog.io/news/plutus-community-docs-a-new-documentation-site-for-devs-by-devs)
+Across its cohorts, Plutus Pioneers educated 22K developers. The technical Discord reached 11K members and the developer digest 18K subscribers. The wider Cardano builder ecosystem went on to reach 2K+ active projects.
+
+Ben led developer marketing and activation, using office hours, surveys, ecosystem mapping and direct relationships to identify where builders needed support. He featured builders on Cardano360 and co-created Essential Cardano so application teams could share their work and reach their own users and communities.
+
+[Ben’s résumé](https://my.visualcv.com/growth/) · [Cardano360](https://www.youtube.com/watch?v=baS9efSa2F8&t=1259s) · [Essential Cardano](https://github.com/IntersectMBO/essential-cardano) · [Plutus Pioneer Program](https://www.iog.io/news/everything-you-need-to-know-about-our-new-plutus-pioneer-program) · [Alonzo launch](https://www.iog.io/news/today-will-feel-like-a-destination-yet-a-new-exciting-journey-begins) · [Cardano Summit Capstone results](https://www.iog.io/news/building-on-the-cardano-summit) · [Plutus Community Docs](https://www.iog.io/news/plutus-community-docs-a-new-documentation-site-for-devs-by-devs)
 
 ## Unblocking developers
 
@@ -62,11 +68,13 @@ Banking the unbanked gave prospective operators a chance to do some good in the 
 
 People still needed to get a pool running. Stake Pool School showed them how. Regular office hours and newsletters helped them keep up as the network changed. Ben designed and ran Input Output’s delegation programme. In the first round, 100 of 299 applicants were selected for temporary delegation of 3.2 million ada per pool. CO2-Pool confirmed receiving the delegation and described how it intended to use that window to attract its own delegators. To win that delegation, operators explained Cardano to people who already trusted them. The people who ran the network helped spread the vision that brought them in.
 
-In March 2021, stake pools took over production of every new block on Cardano. By September 2022, more than 3,000 pools were operating. Ada reached #3 by market cap in September 2021, a separate milestone in Cardano’s growth.
+The network grew from 175 testnet validators to 3K+ operational stake pools by September 2022. Community pools had taken over production of every new block on Cardano in March 2021. Ada reached #3 by market cap in September 2021, a separate milestone in Cardano’s growth.
+
+Stake Pool School drew 1.7K sign-ups. Ben ran monthly operator calls and built an operator digest that reached 1.5K subscribers. When operators said good work was going unseen, he introduced peer nominations into the delegation programme. In that round, 520 pools took part and 84% nominated another pool.
 
 *Ben O’Hanlon was responsible for Input Output’s delegation programme.*
 
-[2017 whiteboard video](https://www.youtube.com/watch?v=qSqSBz0WNHg) · [IOHK and Emurgo on the mission](https://www.iog.io/news/an-open-letter-to-the-cardano-community-from-iohk-and-emurgo) · [Stake Pool School](https://forum.cardano.org/t/stake-pool-school-calls-for-contribution/44296) · [First-round results](https://www.iog.io/news/our-new-delegation-strategy-announcing-the-pools-we-are-supporting) · [CO2-Pool’s account](https://forum.cardano.org/t/introducing-co2-pool-co2p-support-blockchain-decentralization-and-climate-activists/42162/4) · [Delegation programme](https://www.iog.io/news/iogs-third-round-of-ada-delegation-gives-voice-to-cardano-stake-pool-operators) · [Block production and pool count](https://www.iog.io/news/cardano-5-years-on) · [CoinMarketCap’s September 2021 snapshot](https://coinmarketcap.com/historical/20210905/)
+[Ben’s résumé](https://my.visualcv.com/growth/) · [2017 whiteboard video](https://www.youtube.com/watch?v=qSqSBz0WNHg) · [IOHK and Emurgo on the mission](https://www.iog.io/news/an-open-letter-to-the-cardano-community-from-iohk-and-emurgo) · [Stake Pool School](https://forum.cardano.org/t/stake-pool-school-calls-for-contribution/44296) · [First-round results](https://www.iog.io/news/our-new-delegation-strategy-announcing-the-pools-we-are-supporting) · [CO2-Pool’s account](https://forum.cardano.org/t/introducing-co2-pool-co2p-support-blockchain-decentralization-and-climate-activists/42162/4) · [Delegation programme](https://www.iog.io/news/iogs-third-round-of-ada-delegation-gives-voice-to-cardano-stake-pool-operators) · [Block production and pool count](https://www.iog.io/news/cardano-5-years-on) · [CoinMarketCap’s September 2021 snapshot](https://coinmarketcap.com/historical/20210905/)
 
 ## Getting a new network ready through an existing ecosystem
 
@@ -98,7 +106,7 @@ NFTCDN illustrates how a member could make its case. It explained its costs and 
 
 *Ecosystem strategy & orchestration*
 
-As Input Output became a venture studio, product teams had their own leadership, priorities and measures of progress. Ben built and led a shared ecosystem function so a venture could draw on expertise and partner relationships when those capabilities served a problem it needed to solve.
+As Input Output became a venture studio, product teams had their own leadership, priorities and measures of progress. Ben built and led a shared ecosystem function so a venture could draw on expertise and partner relationships when those capabilities served a problem it needed to solve. He hired and managed a team of 5–10 across community marketing, social media, developer marketing and partnerships, alongside agencies and contractors, and built product marketing capability within the team.
 
 Blockfrost wanted its Cardano API to rely less on central infrastructure. Independent stake pool operators wanted to earn from equipment and bandwidth they already paid for. IO’s ecosystem team brought operator relationships. Blockfrost supplied the software and routed developer traffic to participating operators. More than 100 operators took part and demonstrated that the model could serve real Cardano traffic. Blockfrost closed IceBreakers in October 2026 when the funding model for the next stage failed to gain approval.
 
@@ -116,9 +124,13 @@ With the Plomin upgrade in January 2025, Cardano moved to full on-chain governan
 
 Ben built the DRep Forum ahead of the first full funding round and later used it in the continuity campaign he led for Input Output. A May briefing he co-authored with Esther Eze set out arguments on both sides and made clear which votes advanced a proposed budget and which could release funds. Representatives could understand the decision in front of them, and the organisation seeking funds could hear concerns and explain what it would deliver.
 
-In August 2025, the community approved the ₳96.8 million withdrawal for Input Output Engineering’s 2025 core development proposal with 73.93% support. The organisation that had helped build the network had to make its case to the people governing it, who now decided whether to fund its work. Across five proposals that year, Input Output secured about ₳195 million in approved treasury withdrawals, including ₳123.7 million for core engineering and research.
+The wider governance community had 1K+ active voters. Forum participants represented over 70% of voting power. Separately, Ben tracked over 95% of active voting power to guide engagement and ran governance outreach across five regions of Japan. He led Input Output’s ecosystem work on the constitution and convened workshops as the community took stewardship of a treasury later valued at $1.3B.
 
-[Plomin and full community governance](https://intersectmbo.org/news/chang-upgrade-completed-plomin-hard-fork-achieved) · [DRep Forum notes](https://forum.cardano.org/t/meeting-notes-drep-forum-drep-collective/142112) · [May dispatch](https://drepforum.substack.com/p/drep-double-espresso-dispatch-6f9) · [On-chain engineering vote](https://adastat.net/governances/8ad3d454f3496a35cb0d07b0fd32f687f66338b7d60e787fc0a22939e5d8833e01) · [Input Output’s 2025 treasury allocations](https://app.cgov.io/treasury/input-output)
+In August 2025, the community approved Input Output Engineering’s 2025 core development withdrawal with 73.93% support. That proposal was worth approximately $93M at the common valuation date below. The organisation that had helped build the network had to make its case to the people governing it, who now decided whether to fund its work. Across five proposals that year, Input Output won approval for approximately $190M, including $119M for core engineering and research. This was the commercial value of open source in practice: the community had become the customer deciding whether to pay for further work.
+
+USD figures use ADA’s market price on 17 August 2025. The proposals were denominated in ADA.
+
+[Ben’s résumé](https://my.visualcv.com/growth/) · [17 August 2025 market snapshot](https://coinmarketcap.com/historical/20250817/) · [Input Output’s funding summary](https://www.iog.io/cardano) · [Plomin and full community governance](https://intersectmbo.org/news/chang-upgrade-completed-plomin-hard-fork-achieved) · [DRep Forum notes](https://forum.cardano.org/t/meeting-notes-drep-forum-drep-collective/142112) · [May dispatch](https://drepforum.substack.com/p/drep-double-espresso-dispatch-6f9) · [On-chain engineering vote](https://adastat.net/governances/8ad3d454f3496a35cb0d07b0fd32f687f66338b7d60e787fc0a22939e5d8833e01) · [Input Output’s 2025 treasury allocations](https://app.cgov.io/treasury/input-output)
 
 ## Giving developers a way to shape shared standards
 
@@ -131,3 +143,37 @@ Ben’s May forum posts explain where editorial authority ended. Editors checked
 CIP-31 is an example of what the process later enabled. Reference inputs, introduced with Vasil, let applications read information stored in a transaction output without spending and recreating it. That made it easier for applications such as price oracles to share on-chain data.
 
 [May 2020 forum discussion](https://forum.cardano.org/t/early-announcement-cardano-improvement-proposals-cips/32769) · [CIP-0001](https://cips.cardano.org/cip/CIP-0001) · [CIP-31](https://cips.cardano.org/cip/CIP-0031) · [Vasil upgrade](https://www.iog.io/news/vasil-what-to-expect)
+
+## Coordinating a network incident
+
+*Network operations & incident response*
+
+A Cardano network split required independent operators to coordinate a response. Ben had built those relationships through regular operator calls, delegation and work on the Mary, Alonzo and Vasil upgrades. He coordinated across 250+ independent validators. Within 24 hours, operators representing roughly 45% of the network’s 21B staked ADA shifted to the healthy chain.
+
+[Ben’s résumé](https://my.visualcv.com/growth/)
+
+## Building a member-based organisation
+
+*Institution building*
+
+As Cardano moved towards community-run governance, it needed an organisation through which members could coordinate the network’s development. Ben worked with teams across Cardano to stand up Intersect, the member-based organisation established for that purpose, and joined its Ecosystem Working Group as a founding member.
+
+[Ben’s résumé](https://my.visualcv.com/growth/)
+
+## Building technical community and early distribution
+
+*Komodo · Community marketing & social media*
+
+Komodo’s cross-chain wallet and decentralised exchange needed a technical community and early distribution. Privacy and self-custody gave people in its cypherpunk community a reason to get involved. Ben led a team of five, publishing weekly digests, running Reddit AMAs and distributing product updates through social channels and industry publications. The work included BarterDEX and AtomicDEX, alongside programmes for developers building third-party applications on Komodo.
+
+Email grew from 2.4K to 12K subscribers and Discord from 2.6K to 6.6K members.
+
+[Ben’s résumé](https://my.visualcv.com/growth/) · [Technical digest](https://medium.com/komodoplatform/a-stack-of-technical-community-notes-b787da1218c0) · [AMA recap](https://medium.com/komodoplatform/ama-on-blockchain-with-komodo-platform-75ff536c5f1e)
+
+## Launching a business community
+
+*BizCrowd · Community operations*
+
+Ben launched BizCrowd, an online B2B community owned by the Royal Bank of Scotland, while at VisionsLive. He hired and trained its moderation team. Membership grew from 15K to 35K in two years.
+
+[Ben’s résumé](https://my.visualcv.com/growth/)

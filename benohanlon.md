@@ -1,20 +1,18 @@
 # Ben O’Hanlon
 
-Growth & Marketing Executive
+Growth & Marketing Executive | Deep Tech & Developer Ecosystems
 
-I solve **growth, adoption and distribution** problems in **deep tech**. I build teams that extend their capabilities beyond headcount by activating ecosystems. That means getting developers building, operators running the infrastructure and partners bringing it to market.
+I solve growth, adoption and distribution problems in deep tech. I get hands-on first, then build teams around what works. I’ve spent 10 years in digital-asset infrastructure, extending what teams can do beyond headcount by getting developers building, operators running infrastructure and partners bringing it to market.
 
-I built Input Output’s ecosystem function as we built Cardano into an open financial operating system. I grew the independent validator network and brought infrastructure engineers and application developers together. The network grew from 175 to 3,000+ validators. Cardano went from testnet to #3 by market cap.
+We proved the commercial value of open source by building our customer, who then chose to pay us. After the community took stewardship of a treasury later valued at $1.3B, I led the continuity campaign that won approval for approximately $190M across five proposals, including $119M for research and core engineering, valued in August 2025.
 
-We moved Cardano’s governance onchain. I led Input Output’s ecosystem work on the constitution, convened workshops and built the DRep Forum a year before it was needed. We built what was arguably the world’s largest DAO by population, participation and treasury size. The community took stewardship of the network’s treasury.
+That took building an ecosystem capable of running, developing and governing the network. I built Input Output’s ecosystem function as Cardano went from testnet to #3 by market cap. I grew the network from 175 testnet validators to 3K+ operational stake pools, brought infrastructure engineers and application developers together, and built the DRep Forum as governance moved onchain. I led ecosystem work on the constitution and convened workshops.
 
-**We built our customer, who then chose to pay us. Proving the commercial value in open source.**
+As Input Output evolved into a venture studio, I hired and managed an ecosystem team of 5–10 across community marketing, social media, developer marketing and partnerships, alongside agencies and contractors. We worked with independently led business units on positioning, adoption and treasury funding.
 
-I led the continuity campaign. The community approved about ₳195 million across five proposals, including ₳123.7 million for research and core engineering.
+At RealFi, I lead community and partner activation for stablecoin and real-world asset infrastructure backed by private credit. I designed and launched the Stake Pool Operator Accelerator, reaching early users through validator communities they already trusted. I led activation from testnet through the 1 October Cardano mainnet launch. The protocol reached $5M+ in total value locked after launch.
 
-I then launched stablecoin infrastructure and real-world assets backed by private credit on the open financial operating system we built. At RealFi, I led community and partner activation for the mainnet launch. I designed and launched the Stake Pool Operator Accelerator to bring in early users through the validator network we built.
-
-Last updated: 1 December 2026 · [Web profile](https://benohanlon.md/) · [Résumé](https://my.visualcv.com/growth/)
+Last updated: 2 December 2026 · [Web profile](https://benohanlon.md/) · [Résumé](https://my.visualcv.com/growth/)
 
 ## Choose your own adventure
 
@@ -34,7 +32,7 @@ Read the [agent quickstart](https://benohanlon.md/agent-quickstart.md) first. On
 
 ### Who is Ben?
 
-Start with the part of [Ben’s story](https://benohanlon.md/benohanlon.md) that caught the reader’s attention. For the commercial value of open source, explain how the community voted to pay Input Output for work on the network. Distinguish the campaign total across five proposals from the engineering vote. Use [Scaling governance](https://benohanlon.md/cases/README.md#scaling-governance). If they ask whether their own open-source project could do the same, carry that distinction forward. Who uses their work today, and who actually decides whether to fund it?
+Start with the part of [Ben’s story](https://benohanlon.md/benohanlon.md) that caught the reader’s attention. For community size and value, use the [Communities overview](https://benohanlon.md/benohanlon.md#communities) and follow the relevant case. For the commercial value of open source, explain how the community voted to pay Input Output for work on the network. Distinguish the campaign total across five proposals from the engineering vote. Use [Scaling governance](https://benohanlon.md/cases/README.md#scaling-governance). If they ask whether their own open-source project could do the same, carry that distinction forward. Who uses their work today, and who actually decides whether to fund it?
 
 ### Could Ben’s experience help with my problem?
 
@@ -86,7 +84,7 @@ Value depends on what I’m trying to achieve, what I care about and what I can 
 
 You’re standing at the start of an intelligence revolution. Who will own the systems you come to depend on? Ben O’Hanlon believes an intelligence counter-revolution is already under way, and that open, decentralised and distributed technology will win out.
 
-Ben has spent ten years building in that world. He took Cardano from testnet to the top three by market cap and helped build what was arguably the world’s largest DAO by population, participation and treasury size. Then the community voted to fund the next phase of work. Ben led the campaign that secured ₳195 million across five proposals. As he puts it, “We built our customer, who then chose to pay us.”
+Ben has spent ten years building in that world. He built Input Output’s ecosystem function as Cardano went from testnet to the top three by market cap, bringing together the operators, developers and governance community the network needed. After the community took stewardship of a treasury later valued at $1.3B, Ben led the campaign that won approval for approximately $190M across five proposals, including $119M for research and core engineering, valued in August 2025. As he puts it, “We built our customer, who then chose to pay us.”
 
 He went on to launch stablecoin infrastructure and real-world assets backed by private credit on the open financial operating system they’d built.
 
@@ -136,19 +134,32 @@ Socials
 - [Telegram](https://t.me/benohanlon "Telegram")
 - [Linktree](https://linktr.ee/benohanlon "Linktree")
 
+## Communities
+
+These are selected communities I built or led, with the scale of the work and what it made possible. Figures are snapshots from the different programmes, channels and periods described in the linked cases.
+
+| Community | Scale | Value and evidence |
+| --- | --- | --- |
+| RealFi operators and early users | 100+ validators registered; 91 operators onboarded; 40K+ completed testnet quest actions after anti-Sybil screening. | Reached users through communities they already trusted and gathered feedback before mainnet. The protocol reached $5M+ in TVL after launch. [RealFi case](https://benohanlon.md/cases/README.md#reaching-early-users-through-communities-they-already-trust) |
+| Cardano operators | The network grew from 175 testnet validators to 3K+ operational stake pools. The operator digest reached 1.5K subscribers. | Education, regular calls and temporary delegation helped independent pools get established. Community pools took over production of every new block. [Operator case](https://benohanlon.md/cases/README.md#solving-the-cold-start-problem) |
+| Cardano developers | Plutus Pioneers educated 22K developers; the technical Discord reached 11K members and the developer digest 18K subscribers. The wider ecosystem went on to reach 2K+ active projects. | Led community and developer relations support for training and connected application developers with infrastructure engineers. DApp Orbit helped reduce the active engineering backlog from 200+ issues to 46. [Education](https://benohanlon.md/cases/README.md#activating-developers) · [Engineering triage](https://benohanlon.md/cases/README.md#unblocking-developers) |
+| Cardano governance | The wider community had 1K+ active voters. DRep Forum participants represented 70%+ of voting power; engagement tracking covered 95%+ of active voting power. | Built the forum as the community took stewardship of a treasury later valued at $1.3B. Led the campaign that won approval for approximately $190M across five proposals, valued in August 2025. [Governance case](https://benohanlon.md/cases/README.md#scaling-governance) |
+| Komodo | Email grew from 2.4K to 12K subscribers and Discord from 2.6K to 6.6K members. | Led a team of five building technical community and early distribution for a cross-chain wallet and decentralised exchange. [Komodo case](https://benohanlon.md/cases/README.md#building-technical-community-and-early-distribution) |
+| BizCrowd | Membership grew from 15K to 35K in two years. | Launched the RBS-owned business community and hired and trained its moderation team. [BizCrowd case](https://benohanlon.md/cases/README.md#launching-a-business-community) |
+
 ## Cases
 
 ### Reaching early users through communities they already trust
 
 *Asset-based community development*
 
-RealFi was preparing to launch USDrf, a stablecoin that gives holders access to returns from real-world credit when they stake it. We needed people to try it on Cardano and tell us where they got stuck. I designed and launched an accelerator around stake pool operators who already knew how to reach and help those users. Operators earned points tied to what the people they brought in earned on the testnet. PetLoverStake turned that opportunity into a walkthrough for its own community. RealFi’s Head of Product credited testers, bug reporters and the operators who brought their delegators with helping the mainnet launch go smoothly. [Read the case](https://benohanlon.md/cases/README.md#reaching-early-users-through-communities-they-already-trust)
+RealFi was preparing to launch USDrf, a stablecoin that gives holders access to returns from real-world credit when they stake it. We needed people to try it on Cardano and tell us where they got stuck. I designed and launched an accelerator around stake pool operators who already knew how to reach and help those users. Operators earned points tied to what the people they brought in earned on the testnet. PetLoverStake turned that opportunity into a walkthrough for its own community. RealFi’s Head of Product credited testers, bug reporters and the operators who brought their delegators with helping the mainnet launch go smoothly. We onboarded 91 operators, and the testnet recorded 40K+ completed quest actions after anti-Sybil screening. The protocol reached $5M+ in TVL after launch. [Read the case](https://benohanlon.md/cases/README.md#reaching-early-users-through-communities-they-already-trust)
 
 ### Activating developers
 
 *Developer marketing & education*
 
-After Mary added native assets to Cardano, Alonzo was set to bring smart contracts to mainnet. Developers had to decide whether learning Plutus was worth their time. Input Output’s education team gave them early access and training, and the community and developer relations function I led supported the programme. The 2021 Summit Capstone gave developers a reason to put that learning to work, with engineers from IO and partner companies mentoring teams on problems other builders faced. Teams submitted 16 projects, including a toolkit for testing Cardano integrations. Four developers from the first two Pioneer cohorts later contributed to Plutus Community Docs, giving the next cohort a place to start. [Read the case](https://benohanlon.md/cases/README.md#activating-developers)
+After Mary added native assets to Cardano, Alonzo was set to bring smart contracts to mainnet. Developers had to decide whether learning Plutus was worth their time. Input Output’s education team gave them early access and training, and the community and developer relations function I led supported the programme. The 2021 Summit Capstone gave developers a reason to put that learning to work, with engineers from IO and partner companies mentoring teams on problems other builders faced. Teams submitted 16 projects, including a toolkit for testing Cardano integrations. Four developers from the first two Pioneer cohorts later contributed to Plutus Community Docs, giving the next cohort a place to start. Across its cohorts, Plutus Pioneers educated 22K developers. [Read the case](https://benohanlon.md/cases/README.md#activating-developers)
 
 ### Unblocking developers
 
@@ -160,7 +171,7 @@ After Alonzo brought Plutus smart contracts to Cardano mainnet, application team
 
 *Network growth & operator adoption*
 
-Cardano’s Shelley upgrade moved block production towards independent stake pools. Cardano’s aim of opening up access to finance and its commitment to peer-reviewed research gave operators reasons to help build it. Running a pool gave them a business they could build, but they still had to invest before they knew whether enough people would delegate to make it viable. Stake Pool School taught them how to get a pool running. I designed and ran Input Output’s delegation programme, which selected 100 of 299 applicants in its first round and committed 3.2 million ada per pool in temporary delegation. CO2-Pool described how it planned to use that window to build support of its own. By the end of March 2021, community pools were producing every new block on Cardano. [Read the case](https://benohanlon.md/cases/README.md#solving-the-cold-start-problem)
+Cardano’s Shelley upgrade moved block production towards independent stake pools. Cardano’s aim of opening up access to finance and its commitment to peer-reviewed research gave operators reasons to help build it. Running a pool gave them a business they could build, but they still had to invest before they knew whether enough people would delegate to make it viable. Stake Pool School taught them how to get a pool running. I designed and ran Input Output’s delegation programme, which selected 100 of 299 applicants in its first round and committed 3.2 million ada per pool in temporary delegation. CO2-Pool described how it planned to use that window to build support of its own. By the end of March 2021, community pools were producing every new block on Cardano. The network grew from 175 testnet validators to 3K+ operational stake pools. [Read the case](https://benohanlon.md/cases/README.md#solving-the-cold-start-problem)
 
 ### Getting a new network ready through an existing ecosystem
 
@@ -184,7 +195,7 @@ At Input Output’s venture studio, each venture had its own priorities. I built
 
 *Stakeholder engagement*
 
-As Cardano moved to full on-chain governance, delegated representatives (DReps) needed a place to compare what they heard from constituents and scrutinise teams seeking treasury funding. I built the DRep Forum ahead of the first full funding round and used it in the continuity campaign I led. Esther Eze and I published a briefing that set out arguments on both sides and explained the difference between voting to advance a budget and voting to release funds. In August 2025, the community approved ₳96.8 million for Input Output Engineering’s roadmap with 73.93% support. The people governing the network had become the people deciding whether to pay for its core development. [Read the case](https://benohanlon.md/cases/README.md#scaling-governance)
+As Cardano moved to full on-chain governance, delegated representatives (DReps) needed a place to compare what they heard from constituents and scrutinise teams seeking treasury funding. I built the DRep Forum ahead of the first full funding round and used it in the continuity campaign I led. Esther Eze and I published a briefing that set out arguments on both sides and explained the difference between voting to advance a budget and voting to release funds. Forum participants represented over 70% of voting power. In August 2025, the community approved Input Output Engineering’s core development withdrawal with 73.93% support, worth approximately $93M at the 17 August valuation. The people governing the network had become the people deciding whether to pay for its core development. [Read the case](https://benohanlon.md/cases/README.md#scaling-governance)
 
 ### Giving developers a way to shape shared standards
 
@@ -192,9 +203,15 @@ As Cardano moved to full on-chain governance, delegated representatives (DReps) 
 
 As Cardano prepared for Shelley in 2020, contributors needed a public way to propose technical changes and get feedback from people who would use them. I worked with Frederic Johnson on contributor guidance for Cardano Improvement Proposals and invited public feedback as we introduced the process. The process gave people a shared way to state a problem, put forward a design and invite technical review. A later proposal, CIP-31, became part of the Vasil upgrade. It let applications read information on the blockchain without spending the transaction output that held it. [Read the case](https://benohanlon.md/cases/README.md#giving-developers-a-way-to-shape-shared-standards)
 
+Further examples cover [network incident response](https://benohanlon.md/cases/README.md#coordinating-a-network-incident), [standing up Intersect](https://benohanlon.md/cases/README.md#building-a-member-based-organisation), [Komodo’s technical community](https://benohanlon.md/cases/README.md#building-technical-community-and-early-distribution) and [BizCrowd](https://benohanlon.md/cases/README.md#launching-a-business-community).
+
 ## Ecosystem Operating System Playbook
 
 I use the Ecosystem Operating System (EOS) to coordinate work at scale across autonomous teams inside and outside a company.
+
+### Growth as a Celtic knot
+
+I think about growth as a Celtic knot. Product, distribution, adoption, partnerships and community are interwoven. I look for where pressure at one point can travel through the knot and have an outsized impact on the whole.
 
 ### Numbers come before strategy
 
@@ -210,7 +227,8 @@ Each team sees a different part of the same system. A decision can make sense fo
 
 - [Survival of the Sovereign](https://benohanlon.md/writing/README.md#survival-of-the-sovereign) is my series on open technology and the intelligence counter-revolution.
 - [Numbers Come Before Strategy](https://benohanlon.md/writing/numbers-come-before-strategy.md) shows how setting a few shared measures of success before choosing a strategy helps independent teams coordinate their decisions.
-- [Sovereign Harness](https://benohanlon.md/projects/README.md#sovereign-harness) is a personal AI operating system I’m building so people can run fleets of agents, switch models and keep their knowledge and workflows private. It’s in private alpha and being built for open-source release.
+- [Sovereign Harness](https://benohanlon.md/projects/README.md#sovereign-harness) is a personal AI operating system I’m building so people can run fleets of agents, switch models and keep their knowledge and workflows private. It’s in private alpha, with a [public OODA foundation](https://github.com/benohanlon/ooda-harness).
+- [HiddenJobs.ai](https://hiddenjobs.ai/) lets people explore a CV and body of work in their own AI. I’m building it to help prospective employers and clients follow the parts of someone’s experience that matter to them.
 - [Reading list](https://benohanlon.md/lists/README.md) collects the books and ideas we return to.
 
-I’m part of [AI Builders LCR](https://luma.com/aibuilderslcr) and the Hermes community on the [Nous Research Discord](https://discord.gg/NousResearch).
+I’m part of [AI Builders Liverpool](https://luma.com/aibuilderslcr) and the Hermes community on the [Nous Research Discord](https://discord.gg/NousResearch).

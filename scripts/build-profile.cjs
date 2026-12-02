@@ -90,13 +90,14 @@ const reviewIndex = blocks.findIndex(block => block.startsWith('Last updated:'))
 const introCopy = blocks.slice(0, reviewIndex);
 const [metadata, ...sections] = blocks.slice(reviewIndex);
 const workHeading = sections.indexOf('## Work with me');
+const communitiesHeading = sections.indexOf('## Communities');
 const casesHeading = sections.indexOf('## Cases');
 const playbookHeading = sections.indexOf('## Ecosystem Operating System Playbook');
 const writingHeading = sections.indexOf('## Writing and projects');
 const contactStart = sections.indexOf('<!-- contact-links -->');
 if (!name?.startsWith('# ') || !role || reviewIndex < 2 ||
-    workHeading < 0 || contactStart <= workHeading || casesHeading <= contactStart || playbookHeading <= casesHeading || writingHeading <= playbookHeading) {
-  throw new Error('The Markdown profile must start with name, role, positioning, proof and review date. The contact-links marker belongs under Work with me, before Cases. The Ecosystem Operating System Playbook must sit between Cases and Writing and projects.');
+    workHeading < 0 || contactStart <= workHeading || communitiesHeading <= contactStart || casesHeading <= communitiesHeading || playbookHeading <= casesHeading || writingHeading <= playbookHeading) {
+  throw new Error('The Markdown profile must start with name, role, positioning, proof and review date. The contact-links marker belongs under Work with me, before Communities and Cases. The Ecosystem Operating System Playbook must sit between Cases and Writing and projects.');
 }
 const introduction = markdown.parse(name) + '<div class="hero-positioning">\n' +
   markdown.parse(introCopy.join('\n\n')) + '</div>\n';
@@ -121,13 +122,14 @@ const longPrompt = sections.slice(oodaHeading + 1, workHeading).join('\n\n')
   .replace(/<!-- (?:begin|end) quickstart opening -->/g, '').trim();
 const prompt = markdown.parse(adventure[1]);
 const oodaPrompt = markdown.parse(longPrompt);
-const contact = markdown.parse(sections.slice(contactStart + 1, casesHeading).join('\n\n'));
+const contact = markdown.parse(sections.slice(contactStart + 1, communitiesHeading).join('\n\n'));
 const interests = sections.indexOf('### Where I’m a good fit');
 if (interests <= workHeading || interests >= contactStart) throw new Error('Missing work interests under Work with me.');
 const work = markdown.parse(sections.slice(workHeading, interests).join('\n\n')) +
   '<details class="work-interests" id="where-i-d-like-to-work"><summary><span id="ecosystems-i-d-like-to-work-in"></span>' + markdown.parse(sections[interests]).trim() + '</summary>\n' +
   markdown.parse(sections.slice(interests + 1, contactStart).join('\n\n')) + '</details>\n' +
   '<div id="contact-me" class="profile-contact">\n<span id="contact"></span>\n' + contact + '</div>\n' +
+  '<div class="profile-communities">\n' + markdown.parse(sections.slice(communitiesHeading, casesHeading).join('\n\n')) + '</div>\n' +
   markdown.parse(sections[casesHeading]) +
   '<div class="profile-cases">\n' + markdown.parse(sections.slice(casesHeading + 1, playbookHeading).join('\n\n')) + '</div>\n' +
   markdown.parse(sections.slice(playbookHeading).join('\n\n'));

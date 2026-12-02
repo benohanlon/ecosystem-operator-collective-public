@@ -1,6 +1,6 @@
-# Ben O’Hanlon | Growth & Developer Marketing
+# Ben O’Hanlon | Growth & Marketing Executive | Deep Tech & Developer Ecosystems
 
-> Ben solves growth, adoption and distribution problems for open and decentralised technology by building ecosystems and leading developer marketing.
+> Ben solves growth, adoption and distribution problems in deep tech, building teams and activating developer, operator and partner ecosystems.
 
 Read the [agent quickstart](https://benohanlon.md/agent-quickstart.md) first. Use its opening on a cold start. For a direct question, enter at the relevant waypoint. The guide covers these questions.
 
@@ -20,8 +20,9 @@ For the full OODA guide, downloadable routes and feedback instructions, use the 
 ## Profile and work
 
 - [Ben’s canonical Markdown profile](https://benohanlon.md/benohanlon.md): Positioning, cases, availability and contact.
+- [Communities](https://benohanlon.md/benohanlon.md#communities): Community scale, outcomes and links to the supporting cases.
 - [Ecosystem cases](https://benohanlon.md/cases/README.md): Cold start, developer activation, onchain governance, early adoption and working across autonomous teams.
 - [EOS Playbook](https://benohanlon.md/eos-playbook/README.md): The interface for impact, ecosystem capabilities and services.
 - [Writing](https://benohanlon.md/writing/README.md): Numbers Come Before Strategy and Survival of the Sovereign.
-- [Projects](https://benohanlon.md/projects/README.md): Sovereign Harness and its development status.
+- [Projects](https://benohanlon.md/projects/README.md): Sovereign Harness, HiddenJobs.ai and Survival of the Sovereign.
 - [Résumé](https://my.visualcv.com/growth/): Career history.
