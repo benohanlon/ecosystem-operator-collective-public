@@ -38,11 +38,11 @@ The $190M is the historical dollar valuation of five ADA-denominated funding app
 
 I’m AI-native and building several projects of my own.
 
-[Sovereign Harness](https://sovereignharness.io/). I’m building Sovereign Harness to help people own their intelligence stacks, run teams of AI agents, switch models and keep their knowledge and workflows private.
+I’m building [Sovereign Harness](https://sovereignharness.io/) to help people own their intelligence stacks, run teams of AI agents, switch models and keep their knowledge and workflows private.
 
-[hiddenjobs.ai](https://hiddenjobs.ai/). I’m building tools to help a broad range of people find opportunities and earn a living wage.
+I’m building [hiddenjobs.ai](https://hiddenjobs.ai/) to help a broad range of people find opportunities and earn a living wage.
 
-[Survival of the Sovereign](https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series). I’m writing about why open technology will win out in the intelligence counter-revolution.
+I’m writing [Survival of the Sovereign](https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series), a series on why open technology will win out in the intelligence counter-revolution.
 
 I’m active in AI Builders Liverpool and the Nous Research Hermes community.
 
