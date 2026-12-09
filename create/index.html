@@ -14,17 +14,6 @@
       margin: 0 auto;
     }
 
-    .maker-nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: .5rem 1.5rem;
-      border-bottom: 1px solid var(--line);
-      padding: 1.25rem 0;
-    }
-
-    .maker-nav [aria-current] { color: var(--light-amber); }
 
     .maker-hero {
       display: grid;
@@ -177,13 +166,11 @@
       .maker-example { width: min(100%, 27rem); }
     }
   </style>
+  <link rel="stylesheet" href="../assets/navigation.css?v=unified-2026-12-09">
 </head>
 <body>
+  <header class="site-global-header"><nav class="primary-nav" aria-label="Main navigation"><a class="primary-brand" href="/">benohanlon.md</a><div class="primary-links"><a href="/#communities">Communities</a><a href="/#cases">Cases</a><a href="/#writing-and-projects">Writing</a><a href="/#writing-and-projects">Projects</a></div></nav></header>
   <main class="maker-page">
-    <nav class="maker-nav" aria-label="Site navigation">
-      <a href="../">benohanlon.md</a>
-      <span aria-current="page">Create your own</span>
-    </nav>
 
     <header class="maker-hero">
       <div>
