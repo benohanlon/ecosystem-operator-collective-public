@@ -761,3 +761,5 @@ a.explore-question:not([hidden]) { display: inline-block; text-decoration: under
 @media print{.site-global-header{display:none}}
 
 .site-global-header .primary-nav a.primary-brand{font-weight:700;color:var(--orange)}
+
+.site-global-header .primary-links a{color:var(--light-amber)}
