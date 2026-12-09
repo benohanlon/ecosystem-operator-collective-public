@@ -1,8 +1,6 @@
-# Ben O’Hanlon
+# Growth, adoption and developer marketing
 
-Growth, adoption and developer marketing
-
-AI and Web3 recruiter brief
+Deep tech recruiter brief
 
 Currently launching stablecoin infrastructure and real-world assets (RWAs) backed by private credit on Ethereum with RealFi.
 
