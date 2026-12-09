@@ -20,7 +20,7 @@ I’m currently launching stablecoin infrastructure and real-world assets (RWAs)
 
 - **Proved the commercial value of open source.** We built our customer, who then chose to pay us. That customer was the network’s own community. I built the governance community and led consensus and coalition work on the onchain constitution as we established arguably the world’s largest decentralised autonomous organisation (DAO) and handed it stewardship of a treasury later valued at $1.3B. I led the campaign that won approval for five funding proposals then worth approximately $190M.
 
-- **Built the operator community behind a decentralised network.** I built the validator community as the network grew from 175 testnet validators to 3K+ operational stake pools, supporting billions of dollars in onchain transaction value.
+- **Built the validator community behind a decentralised network.** I built the validator community as the network grew from 175 testnet validators to 3K+ operational stake pools, supporting billions of dollars in onchain transaction value.
 
 - **Scaled from individual contributor to a function serving a venture studio.** I hired and led an ecosystem team of 5–10, working across independently led business units as Input Output evolved from a research and engineering company into a venture studio. I connected those businesses with the developers, communities, partners and specialist capabilities they needed.
 
