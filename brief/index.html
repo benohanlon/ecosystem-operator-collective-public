@@ -22,11 +22,12 @@
 .paper{max-width:54rem;margin:auto;padding:1.75rem clamp(1.35rem,5vw,3.5rem);background-color:var(--paper);background-image:linear-gradient(#f2e7cfcc,#f2e7cfcc),url('../assets/inner-sea-paper.webp');background-position:center top;background-size:cover;background-repeat:no-repeat;border:1px solid var(--rule)}.masthead,article,.document-footer{max-width:38rem;margin-inline:auto}
 h1{font:700 1.5rem/1.35 system-ui,sans-serif;margin:0}.dek{font-size:1.125rem;line-height:1.6;margin:.2rem 0}.metadata{display:flex;gap:.3rem 1rem;flex-wrap:wrap;align-items:baseline;color:var(--muted);font-size:.875rem}.kicker{font:inherit;margin:0}.metadata time{white-space:nowrap}
 .chapter,.ai{padding:1.35rem 0 0;scroll-margin-top:1rem}h2{font:700 1.125rem/1.5 system-ui,sans-serif;margin:0 0 .6rem}p,blockquote{font-size:1.125rem;line-height:1.6;margin:.75rem 0}#contact h2,.ai h2{font-size:1rem}p:last-child{margin-bottom:0}.funding-note{color:var(--muted);font-size:1rem;line-height:1.55;margin-top:1rem}
+.brief-list{padding-left:1.25em;margin:.75rem 0;font-size:1.125rem;line-height:1.6}.brief-list li{padding-left:.15em;margin:.55rem 0}.brief-list li::marker{color:var(--accent)}
 .ai blockquote{margin:.7rem 0;padding:0;overflow-wrap:anywhere}.text-button{font:inherit;font-size:.875rem;color:var(--accent);border:0;border-bottom:1px solid var(--accent);background:transparent;padding:.15rem 0;cursor:pointer}.status{font-size:.875rem;color:var(--muted)}.status:empty{display:none}.document-footer{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;flex-wrap:wrap;margin-top:1.4rem;font-size:.8125rem;color:var(--muted)}.document-footer p{font-size:inherit;margin:0}
 .skip{position:absolute;left:-999rem}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem;z-index:3}
-@media(max-width:44rem){.primary-nav{align-items:flex-start;flex-direction:column;gap:.25rem;padding:.65rem .3rem}.primary-links{justify-content:flex-start;gap:.3rem .9rem}.paper{padding:1.15rem}.metadata{gap:.2rem .75rem}h1{font-size:1.375rem}h2{text-wrap:balance}h2,p,blockquote,.dek{font-size:1.0625rem}.funding-note{font-size:.9375rem}.chapter,.ai{padding-top:1.2rem}}
+@media(max-width:44rem){.primary-nav{align-items:flex-start;flex-direction:column;gap:.25rem;padding:.65rem .3rem}.primary-links{justify-content:flex-start;gap:.3rem .9rem}.paper{padding:1.15rem}.metadata{gap:.2rem .75rem}h1{font-size:1.375rem}h2{text-wrap:balance}h2,p,blockquote,.dek,.brief-list{font-size:1.0625rem}.funding-note{font-size:.9375rem}.chapter,.ai{padding-top:1.2rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{@page{size:A4;margin:16mm}body{padding:0;background:white}.site-header,.skip,.text-button,.status{display:none!important}.paper{border:0;background:white;padding:0;max-width:none}.masthead,article,.document-footer{max-width:none}h1{font-size:14pt}h2,p,blockquote{font-size:10.5pt;line-height:1.5}h2{break-after:avoid}.chapter,.ai{padding:.8rem 0 0}a{color:inherit}.metadata,.document-footer{font-size:9pt}}
+@media print{@page{size:A4;margin:16mm}body{padding:0;background:white}.site-header,.skip,.text-button,.status{display:none!important}.paper{border:0;background:white;padding:0;max-width:none}.masthead,article,.document-footer{max-width:none}h1{font-size:14pt}h2,p,blockquote,.brief-list{font-size:10.5pt;line-height:1.5}h2{break-after:avoid}.chapter,.ai{padding:.8rem 0 0}a{color:inherit}.metadata,.document-footer{font-size:9pt}}
 </style>
 </head>
 <body>
@@ -39,45 +40,54 @@ h1{font:700 1.5rem/1.35 system-ui,sans-serif;margin:0}.dek{font-size:1.125rem;li
 <div class="metadata"><p class="kicker">Opportunities for 2027</p><span>Career brief · <time datetime="2026-12-09">9 December 2026</time></span></div>
 </header>
 <article>
+<p class="introduction">Here’s a refresher on three things to help you place me: the work I’m looking for, past results and why I’m credible, and what I’m currently building.</p>
 
 <section class="chapter" id="looking" aria-labelledby="looking-title"><h2 id="looking-title">1) What I’m looking for</h2>
 <p>A senior growth role in frontier tech, such as AI or Web3, owning adoption and distribution for a technical product, protocol or platform. I’m strongest where a business has credible technology but needs to build distribution and turn external participation into sustained adoption.</p>
 <p>I build partnerships and coalitions that bring developers, operators and other organisations together with product and engineering to build on, integrate and distribute the technology. I make clear what each side contributes and gains, and align the work around shared measures of progress.</p>
 <p>I want ownership of outcomes, with the authority and resources to deliver them. I’m happy to start hands-on and build the team around what works.</p>
-<p>Practical fit. I’m based near Manchester and looking to remain UK-based. I’m open to global remote roles I can do from the UK, selective hybrid arrangements in the North West or limited office attendance in London.</p>
-<p>Permanent leadership is my priority; I’m also open to worthwhile interim or fractional work.</p>
+<p>I’m based near Manchester and looking to remain UK-based. I’m open to global remote roles, selective hybrid work in the North West or limited office attendance in London. Permanent leadership is my priority; I’m also open to worthwhile interim or fractional work.</p>
 </section>
-<section class="chapter" id="results" aria-labelledby="results-title"><h2 id="results-title">2) Past results and why I’m credible</h2>
+<section class="chapter" id="results" aria-labelledby="results-title"><h2 id="results-title">2) Past results</h2>
 <p>I’m currently launching stablecoin infrastructure and real-world assets (RWAs) backed by private credit on Ethereum with RealFi.</p>
 <p>Before that, at Input Output, I took a cryptocurrency from testnet to #3 by market cap.</p>
 <p>That story is partly about proving the commercial value of open source by building our customer, who then chose to pay us. That customer was the network’s own community. I led the campaign and lobbying that won approval for five funding proposals then worth approximately $190M.</p>
-<p>I built the governance community. I led consensus and coalition work on the onchain constitution as we established what was arguably the world’s largest decentralised autonomous organisation (DAO) and handed it stewardship of a $1.3B treasury.</p>
+<p>To make that possible, I built the governance community. I led consensus and coalition work on the onchain constitution as we established what was arguably the world’s largest decentralised autonomous organisation (DAO) and handed it stewardship of a $1.3B treasury.</p>
 <p>Before governance came the network and builder layers. I built the validator community as the network grew from 175 testnet validators to 3K+ operational stake pools, supporting billions of dollars in onchain transaction value. I brought application developers together with the infrastructure engineers building capacity for them.</p>
 <p>Across those layers, I built Input Output’s ecosystem function, starting as an individual contributor and hiring and leading a team of 5–10.</p>
 <p class="funding-note">The $190M is the historical dollar valuation of five ADA-denominated funding approvals, including approximately $119M for research and core engineering. The $1.3B is a historical treasury valuation.</p>
-<p><a href="/cases/README.md">Explore the cases and supporting evidence</a></p>
+
 </section>
 <section class="chapter" id="building" aria-labelledby="building-title"><h2 id="building-title">3) What I’m currently building</h2>
 <p>I’m AI-native and building several projects of my own.</p>
 
-<p>I’m building <a href="https://sovereignharness.io/">Sovereign Harness</a> to help people own their intelligence stacks, run teams of AI agents, switch models and keep their knowledge and workflows private.</p>
-<p>I’m building <a href="https://hiddenjobs.ai/">hiddenjobs.ai</a> to help a broad range of people find opportunities and earn a living wage.</p>
-<p>I’m writing <a href="https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series">Survival of the Sovereign</a>, a series on why open technology will win out in the intelligence counter-revolution.</p>
+<ul class="brief-list">
+<li>I’m building <a href="https://sovereignharness.io/">Sovereign Harness</a> to help people own their intelligence stacks, run teams of AI agents, switch models and keep their knowledge and workflows private.</li>
+<li>I’m building <a href="https://hiddenjobs.ai/">hiddenjobs.ai</a> to help a broad range of people find opportunities and earn a living wage.</li>
+<li>I’m writing <a href="https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series">Survival of the Sovereign</a>, a series on why open technology will win out in the intelligence counter-revolution.</li>
+</ul>
 
 <p>I’m active in AI Builders Liverpool and the Nous Research Hermes community.</p>
 </section>
 
-<section class="chapter" id="contact" aria-labelledby="contact-title"><h2 id="contact-title">Resume and contact</h2>
-<p><a href="https://linktr.ee/benohanlon">Resume and links</a> · <a href="https://www.linkedin.com/in/memetics/">LinkedIn</a> · <a href="mailto:benohanlon@pm.me">benohanlon@pm.me</a></p>
+<section class="chapter" id="contact" aria-labelledby="contact-title"><h2 id="contact-title">Useful links</h2>
+<ul class="brief-list">
+<li><a href="https://linktr.ee/benohanlon">Resume and links</a></li>
+<li><a href="https://www.linkedin.com/in/memetics/">LinkedIn</a></li>
+<li><a href="mailto:benohanlon@pm.me">benohanlon@pm.me</a></li>
+<li><a href="/cases/README.md">Cases and supporting evidence</a></li>
+<li><a href="/">Full Markdown profile</a></li>
+<li><a href="/brief/brief.md" download="ben-ohanlon-brief.md">Download this brief as Markdown</a></li>
+</ul>
 <p>Let’s talk if you’re working on any mandates where you think I’d be a good fit.</p></section>
 <section class="ai" id="your-ai" aria-labelledby="ai-title"><h2 id="ai-title">Explore the detail with your AI</h2>
 <p>You or a client can use my Markdown profile to explore my experience and how I work. Paste this into your AI:</p>
 <blockquote id="prompt">Read https://benohanlon.md/benohanlon.md and follow the relevant links to answer my questions about Ben O’Hanlon and his work.</blockquote>
 <button class="text-button" id="copy-prompt" type="button" hidden>Copy prompt</button>
 <p class="status" id="copy-status" role="status" aria-live="polite"></p>
-<p><a href="/">Read the full profile</a> · <a href="/brief/brief.md" download="ben-ohanlon-brief.md">Download this brief as Markdown</a></p></section>
+</section>
 </article>
-<footer class="document-footer"><p>Ben O’Hanlon · Career brief · December 2026</p><button class="text-button" id="share" type="button" hidden>Copy brief link</button></footer>
+<footer class="document-footer"><button class="text-button" id="share" type="button" hidden>Copy brief link</button></footer>
 </main>
 <script>
 (() => {

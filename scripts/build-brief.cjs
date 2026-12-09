@@ -5,7 +5,7 @@ const decode=s=>s.replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>'
 const inline=s=>decode(s.replace(/<strong>(.*?)<\/strong>/gs,'**$1**').replace(/<a\b[^>]*href="([^"]+)"[^>]*>(.*?)<\/a>/gs,(_,href,text)=>'['+text.replace(/<[^>]*>/g,'')+']('+new URL(decode(href),'https://benohanlon.md/brief/').href+')').replace(/<[^>]*>/g,'')).trim();
 const article=html.match(/<article>([\s\S]*?)<\/article>/)?.[1];
 if(!article)throw Error('Brief article not found');
-const blocks=[...article.matchAll(/<(h2|h3|p|blockquote)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(([,tag,content])=>{const text=inline(content);return text?({h2:'## ',h3:'### ',blockquote:'> '}[tag]||'')+text:'';}).filter(Boolean);
+const blocks=[...article.matchAll(/<(h2|h3|p|blockquote|li)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(([,tag,content])=>{const text=inline(content);return text?({h2:'## ',h3:'### ',blockquote:'> ',li:'- '}[tag]||'')+text:'';}).filter(Boolean);
 const title=inline(html.match(/<h1[^>]*>(.*?)<\/h1>/s)[1]);
 const dek=inline(html.match(/<p class="dek">(.*?)<\/p>/s)[1]);
 const date=html.match(/<time datetime="([^"]+)"/)[1];
