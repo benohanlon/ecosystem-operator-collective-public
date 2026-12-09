@@ -46,6 +46,10 @@ h1{font:700 1.5rem/1.35 system-ui,sans-serif;margin:0}.dek{font-size:1.125rem;li
 <p>I build partnerships and coalitions that bring developers, operators and other organisations together with product and engineering to build on, integrate and distribute the technology. I make clear what each side contributes and gains, and align the work around shared measures of progress.</p>
 <p>I want ownership of outcomes, with the authority and resources to deliver them. I’m happy to start hands-on and build the team around what works.</p>
 
+<div class="practical-fit" id="fit">
+<p>I’m based near Manchester and looking to remain UK-based. I’m open to global remote roles, selective hybrid work in the North West or limited office attendance in London. Permanent leadership is my priority; I’m also open to worthwhile interim or fractional work.</p>
+</div>
+<p>Let’s talk if you’re working on any mandates where you think I’d be a good fit.</p>
 </section>
 <section class="chapter" id="results" aria-labelledby="results-title"><h2 id="results-title">Results</h2>
 <ul class="brief-list">
@@ -56,7 +60,7 @@ h1{font:700 1.5rem/1.35 system-ui,sans-serif;margin:0}.dek{font-size:1.125rem;li
 <li><strong>Built and grew a validator network supporting billions of dollars in onchain transaction value.</strong> The network grew from 175 testnet validators to 3K+ operational stake pools. Before governance came the network and builder layers: I brought application developers together with the infrastructure engineers building capacity for them.</li>
 <li><strong>Scaled the ecosystem function from an individual contributor to a team of 10.</strong> Across those layers, I built and led the function as Input Output evolved from a research and engineering company into a venture studio. The team worked across independently led business units. I connected those businesses with the developers, communities, partners and specialist capabilities they needed.</li>
 </ul>
-<p class="funding-note">The $190M is the historical dollar valuation of five ADA-denominated funding approvals, including approximately $119M for research and core engineering. The $1.3B is a historical treasury valuation.</p>
+
 </section>
 <section class="chapter" id="building" aria-labelledby="building-title"><h2 id="building-title">Projects</h2>
 <p>I’m AI-native and building several projects of my own.</p>
@@ -67,9 +71,7 @@ h1{font:700 1.5rem/1.35 system-ui,sans-serif;margin:0}.dek{font-size:1.125rem;li
 </ul>
 <p>I’m active in AI Builders Liverpool and the Nous Research Hermes community.</p>
 </section>
-<div class="practical-fit" id="fit">
-<p>I’m based near Manchester and looking to remain UK-based. I’m open to global remote roles, selective hybrid work in the North West or limited office attendance in London. Permanent leadership is my priority; I’m also open to worthwhile interim or fractional work.</p>
-</div>
+
 <section class="chapter" id="contact" aria-labelledby="contact-title"><h2 id="contact-title">Links</h2>
 <ul class="brief-list">
 <li><a href="https://linktr.ee/benohanlon">Resume and links</a></li>
@@ -79,21 +81,14 @@ h1{font:700 1.5rem/1.35 system-ui,sans-serif;margin:0}.dek{font-size:1.125rem;li
 <li><a href="https://benohanlon.md/">Full profile</a></li>
 <li><a href="https://benohanlon.md/brief/brief.md" download="ben-ohanlon-brief.md">Download this brief as Markdown</a></li>
 </ul>
-<p>Let’s talk if you’re working on any mandates where you think I’d be a good fit.</p>
+
 
 </section>
 <section class="chapter ai" id="prompts" aria-labelledby="prompts-title">
-<h2 id="prompts-title">Prompts</h2>
-<p>You or a client can use your own AI to explore my experience and how I work. Copy and paste a prompt:</p>
-<p><strong>Explore my experience.</strong></p>
-<blockquote id="prompt">Read https://benohanlon.md/ and follow the relevant links. Tell me about Ben O’Hanlon’s work and strongest results.</blockquote>
+<h2 id="prompts-title">Prompt</h2>
+<p>Copy and paste this into your AI:</p>
+<blockquote id="prompt">Visit https://benohanlon.md/ and run a choose-your-own-adventure from the Markdown. Give me the choices and I’ll reply.</blockquote>
 <button class="text-button" id="copy-prompt" type="button" hidden>Copy prompt</button>
-<p><strong>Assess me for a role.</strong></p>
-<blockquote id="role-prompt">Read https://benohanlon.md/ and follow the relevant links. Compare Ben’s experience with this role: [paste the role]. Explain the strongest fit, transferable experience and gaps.</blockquote>
-<button class="text-button" id="copy-role-prompt" type="button" hidden>Copy prompt</button>
-<p><strong>Choose your own adventure.</strong></p>
-<blockquote id="adventure-prompt">Visit https://benohanlon.md/ and run a choose-your-own-adventure from the Markdown. Give me the choices and I’ll reply.</blockquote>
-<button class="text-button" id="copy-adventure-prompt" type="button" hidden>Copy prompt</button>
 <p class="status" id="copy-status" role="status" aria-live="polite"></p>
 </section>
 </article>
@@ -107,7 +102,7 @@ h1{font:700 1.5rem/1.35 system-ui,sans-serif;margin:0}.dek{font-size:1.125rem;li
     catch { status.textContent = 'Copy isn’t available in this browser. Select and copy the prompt.'; }
   };
   if (navigator.clipboard && window.isSecureContext) {
-    for (const [buttonId, textId] of [['copy-prompt','prompt'],['copy-role-prompt','role-prompt'],['copy-adventure-prompt','adventure-prompt']]) {
+    for (const [buttonId, textId] of [['copy-prompt','prompt']]) {
       const button = document.getElementById(buttonId); button.hidden = false;
       button.addEventListener('click', () => copy(document.getElementById(textId).textContent, 'Prompt copied. Paste it into your AI.'));
     }
