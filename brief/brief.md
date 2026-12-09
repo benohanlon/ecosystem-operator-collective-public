@@ -20,25 +20,25 @@ Let’s talk if you’re working on any mandates where you think I’d be a good
 
 ## Results
 
-- **I took a cryptocurrency from testnet to #3 by market cap.** I built Input Output’s ecosystem function across the network, developer and governance communities needed to operate, build on and govern it.
+- I took a cryptocurrency from testnet to #3 by market cap. I built Input Output’s ecosystem function across the network, developer and governance communities needed to operate, build on and govern it.
 
-- **Proved the commercial value of open source.** We built our customer, who then chose to pay us. That customer was the network’s own community. I led the campaign and lobbying that won approval for five funding proposals then worth approximately $190M.
+- Proved the commercial value of open source. We built our customer, who then chose to pay us. That customer was the network’s own community. I led the campaign and lobbying that won approval for five funding proposals then worth approximately $190M.
 
-- **Built arguably one of the world’s largest decentralised autonomous organisations (DAOs) by population, participation and treasury size.** I built the governance community. I led consensus and coalition work on the onchain constitution as we handed it stewardship of a treasury later valued at $1.3B.
+- Built arguably one of the world’s largest decentralised autonomous organisations (DAOs) by population, participation and treasury size. I built the governance community. I led consensus and coalition work on the onchain constitution as we handed it stewardship of a treasury later valued at $1.3B.
 
-- **Built and grew a validator network supporting billions of dollars in onchain transaction value.** The network grew from 175 testnet validators to 3K+ operational stake pools. Before governance came the network and builder layers: I brought application developers together with the infrastructure engineers building capacity for them.
+- Built and grew a validator network supporting billions of dollars in onchain transaction value. The network grew from 175 testnet validators to 3K+ operational stake pools. Before governance came the network and builder layers: I brought application developers together with the infrastructure engineers building capacity for them.
 
-- **Scaled the ecosystem function from an individual contributor to a team of 10.** Across those layers, I built and led the function as Input Output evolved from a research and engineering company into a venture studio. The team worked across independently led business units. I connected those businesses with the developers, communities, partners and specialist capabilities they needed.
+- Scaled the ecosystem function from an individual contributor to a team of 10. Across those layers, I built and led the function as Input Output evolved from a research and engineering company into a venture studio. The team worked across independently led business units. I connected those businesses with the developers, communities, partners and specialist capabilities they needed.
 
 ## Projects
 
 I’m AI-native and building several projects of my own.
 
-- **[Sovereign Harness](https://sovereignharness.io/)**: I’m building it to help people own their intelligence stacks, run teams of AI agents, switch models and keep their knowledge and workflows private.
+- [Sovereign Harness](https://sovereignharness.io/): I’m building it to help people own their intelligence stacks, run teams of AI agents, switch models and keep their knowledge and workflows private.
 
-- **[hiddenjobs.ai](https://hiddenjobs.ai/)**: I’m building tools to help a broad range of people find opportunities and earn a living wage.
+- [hiddenjobs.ai](https://hiddenjobs.ai/): I’m building tools to help a broad range of people find opportunities and earn a living wage.
 
-- **[Survival of the Sovereign](https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series)**: I’m writing a series on why open technology will win out in the intelligence counter-revolution.
+- [Survival of the Sovereign](https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series): I’m writing a series on why open technology will win out in the intelligence counter-revolution.
 
 I’m active in AI Builders Liverpool and the Nous Research Hermes community.
 
