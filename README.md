@@ -25,3 +25,7 @@ Each waypoint has a short source-selection paragraph and a list of linked exampl
 See [LICENSE](LICENSE) for the files covered by MIT and the scope of the grant.
 
 All rights reserved for original writing by Ben O’Hanlon unless an item expressly states a different licence. See the [writing rights notice](writing/README.md#rights).
+
+## Maintain the recruiter brief
+
+The public recruiter brief lives at [benohanlon.md/brief/](https://benohanlon.md/brief/). Edit `brief/index.html`, then run `node scripts/build-brief.cjs` to generate the matching `brief/brief.md`. Run `node scripts/build-brief.cjs --check` before publishing. The full profile and adventure remain separate.
