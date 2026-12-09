@@ -40,11 +40,13 @@ I’m active in AI Builders Liverpool and the Nous Research Hermes community.
 
 ## Links
 
-- [LinkedIn](https://www.linkedin.com/in/memetics/): Employment history and professional network.
+- Resume: [VisualCV](https://my.visualcv.com/growth/)
 
-- [Linktree](https://linktr.ee/benohanlon): Resume, socials, newsletters and other places to follow my work.
+- Email: [benohanlon@pm.me](mailto:benohanlon@pm.me)
 
-- [benohanlon@pm.me](mailto:benohanlon@pm.me): Direct contact.
+- Socials: [Linktree](https://linktr.ee/benohanlon)
+
+- Newsletter: [The Ecosystem Operator](https://ecosystemoperator.substack.com/)
 
 ## Prompt
 
