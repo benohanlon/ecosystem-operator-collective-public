@@ -4,35 +4,29 @@ Growth, adoption and distribution.
 
 Career brief · 2026-12-09 · Opportunities for 2027
 
-Here’s a refresher on three things to help you place me: the work I’m looking for, past results and why I’m credible, and what I’m currently building.
+## Scope
 
-## 1) Senior growth leadership in AI and Web3
-
-A senior growth role in frontier tech, such as AI or Web3, owning adoption and distribution for a technical product, protocol or platform. I’m strongest where a business has credible technology but needs to build distribution and turn external participation into sustained adoption.
+I’m looking for a senior growth role in frontier tech, such as AI or Web3, owning adoption and distribution for a technical product, protocol or platform. I’m strongest where a business has credible technology but needs to build distribution and turn external participation into sustained adoption.
 
 I build partnerships and coalitions that bring developers, operators and other organisations together with product and engineering to build on, integrate and distribute the technology. I make clear what each side contributes and gains, and align the work around shared measures of progress.
 
-- **Leadership remit.** I want ownership of outcomes, with the authority and resources to deliver them. I’m happy to start hands-on and build the team around what works.
-
-- **Working arrangements.** I’m based near Manchester and looking to remain UK-based. I’m open to global remote roles, selective hybrid work in the North West or limited office attendance in London. Permanent leadership is my priority; I’m also open to worthwhile interim or fractional work.
-
-## 2) From testnet to a paying customer
+I want ownership of outcomes, with the authority and resources to deliver them. I’m happy to start hands-on and build the team around what works.
 
 I’m currently launching stablecoin infrastructure and real-world assets (RWAs) backed by private credit on Ethereum with RealFi.
 
-Before that, at Input Output, I took a cryptocurrency from testnet to #3 by market cap.
+## Selected results
 
-That story is partly about proving the **commercial value of open source** by building our customer, who then chose to pay us. That customer was the network’s own community. I led the campaign and lobbying that won approval for five funding proposals then worth approximately $190M.
+- **Took a cryptocurrency from testnet to #3 by market cap.** I built Input Output’s ecosystem function across the network, developer and governance communities needed to operate, build on and govern it. I brought infrastructure engineers and application developers together.
 
-- **Governance and coalition building.** To make that possible, I built the governance community. I led consensus and coalition work on the onchain constitution as we established what was arguably the world’s largest decentralised autonomous organisation (DAO) and handed it stewardship of a $1.3B treasury.
+- **Proved the commercial value of open source.** We built our customer, who then chose to pay us. That customer was the network’s own community. I built the governance community and led consensus and coalition work on the onchain constitution as we established arguably the world’s largest decentralised autonomous organisation (DAO) and handed it stewardship of a treasury later valued at $1.3B. I led the campaign that won approval for five funding proposals then worth approximately $190M.
 
-- **Network and developer growth.** Before governance came the network and builder layers. I built the validator community as the network grew from 175 testnet validators to 3K+ operational stake pools, supporting billions of dollars in onchain transaction value. I brought application developers together with the infrastructure engineers building capacity for them.
+- **Built the operator community behind a decentralised network.** I built the validator community as the network grew from 175 testnet validators to 3K+ operational stake pools, supporting billions of dollars in onchain transaction value.
 
-- **Building and leading the function.** Across those layers, I built Input Output’s ecosystem function, starting as an individual contributor and hiring and leading a team of 5–10.
+- **Scaled from individual contributor to a function serving a venture studio.** I hired and led an ecosystem team of 5–10, working across independently led business units as Input Output evolved from a research and engineering company into a venture studio. I connected those businesses with the developers, communities, partners and specialist capabilities they needed.
 
 The $190M is the historical dollar valuation of five ADA-denominated funding approvals, including approximately $119M for research and core engineering. The $1.3B is a historical treasury valuation.
 
-## 3) AI projects I’m building
+## Current projects
 
 I’m AI-native and building several projects of my own.
 
@@ -43,6 +37,10 @@ I’m AI-native and building several projects of my own.
 - I’m writing **[Survival of the Sovereign](https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series)**, a series on why open technology will win out in the intelligence counter-revolution.
 
 I’m active in AI Builders Liverpool and the Nous Research Hermes community.
+
+## Practical fit
+
+I’m based near Manchester and looking to remain UK-based. I’m open to global remote roles, selective hybrid work in the North West or limited office attendance in London. Permanent leadership is my priority; I’m also open to worthwhile interim or fractional work.
 
 ## Useful links
 
