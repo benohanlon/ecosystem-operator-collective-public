@@ -54,7 +54,7 @@ I’m active in AI Builders Liverpool and the Nous Research Hermes community.
 
 - [Cases and supporting evidence](https://benohanlon.md/cases/README.md)
 
-- [Full Markdown profile](https://benohanlon.md/)
+- [Full profile](https://benohanlon.md/)
 
 - [Download this brief as Markdown](https://benohanlon.md/brief/brief.md)
 
