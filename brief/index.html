@@ -29,6 +29,7 @@ h1{font:700 1.5rem/1.35 system-ui,sans-serif;margin:0}.dek{font-weight:700;font-
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{@page{size:A4;margin:16mm}body{padding:0;background:white}.site-header,.skip,.text-button,.status{display:none!important}.paper{border:0;background:white;padding:0;max-width:none}.masthead,article,.document-footer{max-width:none}h1{font-size:14pt}h2,p,blockquote,.brief-list{font-size:10.5pt;line-height:1.5}h2{break-after:avoid}.chapter,.ai,.supporting{padding:.8rem 0 0}a{color:inherit}.metadata,.document-footer{font-size:9pt}}
 .brief-socials{display:flex;justify-content:flex-end;gap:.2rem;margin:0 0 .75rem}.brief-socials a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;color:#111;border-radius:3px}.brief-socials a:hover{background:#ffffff70;color:#000}.brief-socials svg{display:block}.brief-socials a:focus-visible{outline:2px solid #111;outline-offset:2px}@media print{.brief-socials{display:none!important}}
+.brief-closing{margin-top:1.5rem}
 </style>
 </head>
 <body>
@@ -50,7 +51,7 @@ h1{font:700 1.5rem/1.35 system-ui,sans-serif;margin:0}.dek{font-weight:700;font-
 <div class="practical-fit" id="fit">
 <p>I’m based near Manchester and looking to remain UK-based. I’m open to global remote roles, selective hybrid work in the North West or limited office attendance in London. Permanent leadership is my priority; I’m also open to worthwhile interim or fractional work.</p>
 </div>
-<p>Let’s talk if you’re working on any mandates where you think I’d be a good fit.</p>
+
 </section>
 <section class="chapter" id="results" aria-labelledby="results-title"><h2 id="results-title">Results</h2>
 <ul class="brief-list">
@@ -88,8 +89,9 @@ h1{font:700 1.5rem/1.35 system-ui,sans-serif;margin:0}.dek{font-weight:700;font-
 <button class="text-button" id="copy-prompt" type="button" hidden>Copy prompt</button>
 <p class="status" id="copy-status" role="status" aria-live="polite"></p>
 </section>
+<div class="brief-closing"><p>Let’s talk if you’re working on any mandates where you think I’d be a good fit.</p></div>
 </article>
-<footer class="document-footer"><a href="https://benohanlon.md/brief/brief.md" download="ben-ohanlon-brief.md">Download Markdown</a><button class="text-button" id="share" type="button" hidden>Copy brief link</button></footer>
+
 </main>
 <script>
 (() => {
@@ -103,8 +105,6 @@ h1{font:700 1.5rem/1.35 system-ui,sans-serif;margin:0}.dek{font-weight:700;font-
       const button = document.getElementById(buttonId); button.hidden = false;
       button.addEventListener('click', () => copy(document.getElementById(textId).textContent, 'Prompt copied. Paste it into your AI.'));
     }
-    const share = document.getElementById('share'); share.hidden = false;
-    share.addEventListener('click', () => copy('https://benohanlon.md/brief/', 'Brief link copied.'));
   }
 })();
 </script>

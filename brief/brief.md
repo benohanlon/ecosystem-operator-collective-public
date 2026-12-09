@@ -14,8 +14,6 @@ I want ownership of outcomes, with the authority and resources to deliver them. 
 
 I’m based near Manchester and looking to remain UK-based. I’m open to global remote roles, selective hybrid work in the North West or limited office attendance in London. Permanent leadership is my priority; I’m also open to worthwhile interim or fractional work.
 
-Let’s talk if you’re working on any mandates where you think I’d be a good fit.
-
 ## Results
 
 - I took a cryptocurrency from testnet to #3 by market cap. At Input Output, I built the ecosystem function across the network, developer and governance communities needed to operate, build on and govern it.
@@ -53,3 +51,5 @@ I’m active in AI Builders Liverpool and the Nous Research Hermes community.
 Copy and paste this into your AI:
 
 > Visit https://benohanlon.md/ and run a choose-your-own-adventure from the Markdown. Give me the choices and I’ll reply.
+
+Let’s talk if you’re working on any mandates where you think I’d be a good fit.
