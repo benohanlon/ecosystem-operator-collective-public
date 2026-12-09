@@ -16,15 +16,15 @@ I’m currently launching stablecoin infrastructure and real-world assets (RWAs)
 
 ## Results
 
-- **Cryptocurrency: testnet to #3 by market cap.** I built Input Output’s ecosystem function across the network, developer and governance communities needed to operate, build on and govern it. I brought infrastructure engineers and application developers together.
+- **I took a cryptocurrency from testnet to #3 by market cap.** I built Input Output’s ecosystem function across the network, developer and governance communities needed to operate, build on and govern it.
 
-- **Commercial value of open source.** We built our customer, who then chose to pay us. That customer was the network’s own community. I led the campaign that won approval for five funding proposals then worth approximately $190M.
+- **Proved the commercial value of open source.** We built our customer, who then chose to pay us. That customer was the network’s own community. I led the campaign and lobbying that won approval for five funding proposals then worth approximately $190M.
 
-  To make that possible, I built the governance community and led consensus and coalition work on the onchain constitution as we established arguably the world’s largest decentralised autonomous organisation (DAO) and handed it stewardship of a treasury later valued at $1.3B.
+  To make that possible, I built the governance community. I led consensus and coalition work on the onchain constitution as we established what was arguably the world’s largest decentralised autonomous organisation (DAO) and handed it stewardship of a treasury later valued at $1.3B.
 
-- **Validator network.** I built the validator community as the network grew from 175 testnet validators to 3K+ operational stake pools, supporting billions of dollars in onchain transaction value.
+- **Validator network.** Before governance came the network and builder layers. I built the validator community as the network grew from 175 testnet validators to 3K+ operational stake pools, supporting billions of dollars in onchain transaction value. I brought application developers together with the infrastructure engineers building capacity for them.
 
-- **Scaling the function.** I started as an individual contributor, then hired and led an ecosystem team of 5–10, working across independently led business units as Input Output evolved from a research and engineering company into a venture studio. I connected those businesses with the developers, communities, partners and specialist capabilities they needed.
+- **Built and led the ecosystem function.** Across those layers, I built Input Output’s ecosystem function, starting as an individual contributor and hiring and leading a team of 5–10. The team worked across independently led business units as Input Output evolved from a research and engineering company into a venture studio. I connected those businesses with the developers, communities, partners and specialist capabilities they needed.
 
 The $190M is the historical dollar valuation of five ADA-denominated funding approvals, including approximately $119M for research and core engineering. The $1.3B is a historical treasury valuation.
 
@@ -32,11 +32,11 @@ The $190M is the historical dollar valuation of five ADA-denominated funding app
 
 I’m AI-native and building several projects of my own.
 
-- **[Sovereign Harness](https://sovereignharness.io/)**: helping people own their intelligence stacks, run teams of AI agents, switch models and keep their knowledge and workflows private.
+- **[Sovereign Harness](https://sovereignharness.io/)**: I’m building it to help people own their intelligence stacks, run teams of AI agents, switch models and keep their knowledge and workflows private.
 
-- **[hiddenjobs.ai](https://hiddenjobs.ai/)**: tools to help a broad range of people find opportunities and earn a living wage.
+- **[hiddenjobs.ai](https://hiddenjobs.ai/)**: I’m building tools to help a broad range of people find opportunities and earn a living wage.
 
-- **[Survival of the Sovereign](https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series)**: a series on why open technology will win out in the intelligence counter-revolution.
+- **[Survival of the Sovereign](https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series)**: I’m writing a series on why open technology will win out in the intelligence counter-revolution.
 
 I’m active in AI Builders Liverpool and the Nous Research Hermes community.
 
