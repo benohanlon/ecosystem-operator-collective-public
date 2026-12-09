@@ -1,6 +1,6 @@
-# Growth, adoption and developer marketing
+# Deep tech recruiter brief
 
-Deep tech recruiter brief
+Growth, adoption and developer marketing
 
 Currently launching stablecoin infrastructure and real-world assets (RWAs) backed by private credit on Ethereum with RealFi.
 
