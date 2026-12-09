@@ -29,3 +29,6 @@ All rights reserved for original writing by Ben O’Hanlon unless an item expres
 ## Maintain the recruiter brief
 
 The public recruiter brief lives at [benohanlon.md/brief/](https://benohanlon.md/brief/). Edit `brief/index.html`, then run `node scripts/build-brief.cjs` to generate the matching `brief/brief.md`. Run `node scripts/build-brief.cjs --check` before publishing. The full profile and adventure remain separate.
+
+
+**Public profile URL — Ben’s correction, 9 December 2026:** the address for public profile links, recruiter copy and AI prompts is always and only **https://benohanlon.md/**. Do not reconstruct a public address from the internal Markdown filename or reuse the direct-file URL in historical drafts. This does not change internal source files or genuine downloadable-artifact routes. The brief generator rejects the stale profile-file URL before generating or checking the brief.

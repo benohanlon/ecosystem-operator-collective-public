@@ -1,8 +1,10 @@
 # Ben O’Hanlon
 
-Growth, adoption and distribution.
+Growth, adoption and developer marketing
 
-Career brief · 2026-12-09 · Opportunities for 2027
+AI and Web3 recruiter brief
+
+Currently launching stablecoin infrastructure and real-world assets (RWAs) backed by private credit on Ethereum with RealFi.
 
 ## Scope
 
@@ -12,8 +14,6 @@ I build partnerships and coalitions that bring developers, operators and other o
 
 I want ownership of outcomes, with the authority and resources to deliver them. I’m happy to start hands-on and build the team around what works.
 
-I’m currently launching stablecoin infrastructure and real-world assets (RWAs) backed by private credit on Ethereum with RealFi.
-
 ## Results
 
 - **I took a cryptocurrency from testnet to #3 by market cap.** I built Input Output’s ecosystem function across the network, developer and governance communities needed to operate, build on and govern it.
@@ -22,9 +22,9 @@ I’m currently launching stablecoin infrastructure and real-world assets (RWAs)
 
   To make that possible, I built the governance community. I led consensus and coalition work on the onchain constitution as we established what was arguably the world’s largest decentralised autonomous organisation (DAO) and handed it stewardship of a treasury later valued at $1.3B.
 
-- **Validator network.** Before governance came the network and builder layers. I built the validator community as the network grew from 175 testnet validators to 3K+ operational stake pools, supporting billions of dollars in onchain transaction value. I brought application developers together with the infrastructure engineers building capacity for them.
+- **Built and grew a validator network supporting billions of dollars in onchain transaction value.** The network grew from 175 testnet validators to 3K+ operational stake pools. Before governance came the network and builder layers: I brought application developers together with the infrastructure engineers building capacity for them.
 
-- **Built and led the ecosystem function.** Across those layers, I built Input Output’s ecosystem function, starting as an individual contributor and hiring and leading a team of 5–10. The team worked across independently led business units as Input Output evolved from a research and engineering company into a venture studio. I connected those businesses with the developers, communities, partners and specialist capabilities they needed.
+- **Scaled the ecosystem function from an individual contributor to a team of 10.** Across those layers, I built and led the function as Input Output evolved from a research and engineering company into a venture studio. The team worked across independently led business units. I connected those businesses with the developers, communities, partners and specialist capabilities they needed.
 
 The $190M is the historical dollar valuation of five ADA-denominated funding approvals, including approximately $119M for research and core engineering. The $1.3B is a historical treasury valuation.
 
@@ -58,8 +58,18 @@ I’m based near Manchester and looking to remain UK-based. I’m open to global
 
 Let’s talk if you’re working on any mandates where you think I’d be a good fit.
 
-**Ask your AI about my work.**
+## Prompts
 
-You or a client can use my Markdown profile to explore my experience and how I work. Paste this into your AI:
+You or a client can use your own AI to explore my experience and how I work. Copy and paste a prompt:
 
-> Read https://benohanlon.md/benohanlon.md and follow the relevant links to answer my questions about Ben O’Hanlon and his work.
+**Explore my experience.**
+
+> Read https://benohanlon.md/ and follow the relevant links. Tell me about Ben O’Hanlon’s work and strongest results.
+
+**Assess me for a role.**
+
+> Read https://benohanlon.md/ and follow the relevant links. Compare Ben’s experience with this role: [paste the role]. Explain the strongest fit, transferable experience and gaps.
+
+**Choose your own adventure.**
+
+> Visit https://benohanlon.md/ and run a choose-your-own-adventure from the Markdown. Give me the choices and I’ll reply.
