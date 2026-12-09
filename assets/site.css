@@ -759,3 +759,5 @@ a.explore-question:not([hidden]) { display: inline-block; text-decoration: under
 .site-global-header a:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
 @media(max-width:44rem){.site-global-header .primary-nav{align-items:flex-start;flex-direction:column;gap:.55rem}.site-global-header .primary-links{justify-content:flex-start;gap:.45rem 1rem}.site-global-header .primary-nav a{font-size:.875rem}}
 @media print{.site-global-header{display:none}}
+
+.site-global-header .primary-nav a.primary-brand{font-weight:700;color:var(--orange)}
