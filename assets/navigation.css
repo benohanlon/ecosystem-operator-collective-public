@@ -1,0 +1,14 @@
+/* One navigation treatment for the profile and recruiter brief. */
+.site-global-header,.site-header{max-width:54rem;margin:0 auto;border:0}
+.site-global-header{width:calc(100% - 1.3rem)}
+.site-header{width:100%}
+.primary-nav{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:.85rem .1rem;font-family:system-ui,sans-serif;font-size:14px;line-height:1.4;letter-spacing:normal}
+.primary-nav a{font:inherit;font-weight:400;color:#ffdb9e;text-decoration:none;overflow-wrap:anywhere}
+.primary-nav a.primary-brand{font-weight:700;color:#f17435;white-space:nowrap}
+.primary-nav .primary-links{display:flex;gap:.45rem 1rem;flex-wrap:wrap;justify-content:flex-end}
+.primary-nav .primary-links a{padding:.2rem 0}
+.primary-nav a:hover,.primary-nav [aria-current=page]{text-decoration:underline;text-underline-offset:.4em}
+.primary-nav a:focus-visible{outline:2px solid #f17435;outline-offset:4px}
+.profile-site-tools{justify-content:flex-end}
+@media(max-width:44rem){.primary-nav{align-items:flex-start;flex-direction:column;gap:.25rem;padding:.65rem .3rem}.primary-nav .primary-links{justify-content:flex-start;gap:.3rem .9rem}.primary-nav a.primary-brand{white-space:normal}}
+@media print{.site-global-header,.site-header{display:none!important}}
