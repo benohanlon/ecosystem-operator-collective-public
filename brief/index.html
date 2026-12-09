@@ -32,6 +32,7 @@ h1{font:700 1.5rem/1.35 system-ui,sans-serif;margin:0}.dek{font-weight:700;font-
 .brief-closing{margin-top:1.5rem}
 .primary-nav a.primary-brand{font-weight:700;color:#f17435}
 .primary-nav .primary-links a{color:#ffdb9e}
+.chapter.ai{margin-top:1.35rem;padding:1rem;border:1px solid var(--rule);border-radius:4px;background:#ffffff20}.chapter.ai h2{margin-bottom:.6rem}.chapter.ai p{margin:.6rem 0}.chapter.ai blockquote{border-left:3px solid #f17435;padding:.15rem 0 .15rem .8rem;margin:.8rem 0}.chapter.ai .text-button{border:1px solid var(--rule);border-radius:3px;padding:.45rem .75rem;background:#f2e7cf;color:var(--ink);min-height:40px}.chapter.ai .text-button:hover{background:#ffdb9e}.chapter.ai .status:empty{display:none}
 </style>
 </head>
 <body>
@@ -86,13 +87,29 @@ h1{font:700 1.5rem/1.35 system-ui,sans-serif;margin:0}.dek{font-weight:700;font-
 
 </section>
 <section class="chapter ai" id="prompts" aria-labelledby="prompts-title">
-<h2 id="prompts-title">Prompt</h2>
+<h2 id="prompts-title">Explore my work with your AI</h2>
 <p>You or a client can put <a href="https://benohanlon.md/">https://benohanlon.md/</a> into an LLM and ask about me.</p>
+<blockquote id="prompt">Visit https://benohanlon.md/ and help me explore the experience and work most relevant to my interests. Give me a few starting choices and I’ll reply.</blockquote>
+<button class="text-button" id="copy-prompt" type="button" hidden>Copy prompt</button>
+<p class="status" id="copy-status" role="status" aria-live="polite"></p>
 </section>
 <div class="brief-closing"><p>Let’s talk if you’re working on any mandates where you think I’d be a good fit.</p></div>
 </article>
 
 </main>
 
+<script>
+(() => {
+ const button=document.getElementById('copy-prompt');
+ const status=document.getElementById('copy-status');
+ if(navigator.clipboard && window.isSecureContext){
+  button.hidden=false;
+  button.addEventListener('click',async()=>{
+   try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);status.textContent='Prompt copied. Paste it into your AI.';}
+   catch{status.textContent='Select and copy the prompt above.';}
+  });
+ }
+})();
+</script>
 </body>
 </html>

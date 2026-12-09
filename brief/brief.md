@@ -48,8 +48,10 @@ I’m active in AI Builders Liverpool and the Nous Research Hermes community.
 
 - Newsletter: [The Ecosystem Operator](https://ecosystemoperator.substack.com/)
 
-## Prompt
+## Explore my work with your AI
 
 You or a client can put [https://benohanlon.md/](https://benohanlon.md/) into an LLM and ask about me.
+
+> Visit https://benohanlon.md/ and help me explore the experience and work most relevant to my interests. Give me a few starting choices and I’ll reply.
 
 Let’s talk if you’re working on any mandates where you think I’d be a good fit.
