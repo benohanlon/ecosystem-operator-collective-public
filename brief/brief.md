@@ -16,7 +16,7 @@ I’m currently launching stablecoin infrastructure and real-world assets (RWAs)
 
 ## Results
 
-- **Testnet to #3 by market cap.** I took a cryptocurrency from testnet to #3 by market cap. I built Input Output’s ecosystem function across the network, developer and governance communities needed to operate, build on and govern it. I brought infrastructure engineers and application developers together.
+- **Cryptocurrency: testnet to #3 by market cap.** I built Input Output’s ecosystem function across the network, developer and governance communities needed to operate, build on and govern it. I brought infrastructure engineers and application developers together.
 
 - **Commercial value of open source.** We built our customer, who then chose to pay us. That customer was the network’s own community. I led the campaign that won approval for five funding proposals then worth approximately $190M.
 
