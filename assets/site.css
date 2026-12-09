@@ -747,3 +747,15 @@ a.explore-question:not([hidden]) { display: inline-block; text-decoration: under
   .profile-prompt { grid-template-columns: minmax(0, 1fr); }
   .profile-prompt .copy-button:not([hidden]) { grid-row: auto; grid-column: 1; justify-content: center; }
 }
+
+
+/* Shared main navigation: profile and recruiter brief. */
+.site-global-header{width:min(60rem,calc(100% - 2.5rem));margin:0 auto;border-bottom:1px solid var(--line)}
+.site-global-header .primary-nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;font-family:system-ui,sans-serif}
+.site-global-header .primary-brand{font-weight:600;white-space:nowrap}
+.site-global-header .primary-nav a{color:var(--mint);font-size:.9375rem;text-decoration:none}
+.site-global-header .primary-links{display:flex;gap:.6rem 1.25rem;flex-wrap:wrap;justify-content:flex-end}
+.site-global-header .primary-nav a:hover,.site-global-header [aria-current=page]{text-decoration:underline;text-underline-offset:.4em}
+.site-global-header a:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
+@media(max-width:44rem){.site-global-header .primary-nav{align-items:flex-start;flex-direction:column;gap:.55rem}.site-global-header .primary-links{justify-content:flex-start;gap:.45rem 1rem}.site-global-header .primary-nav a{font-size:.875rem}}
+@media print{.site-global-header{display:none}}
