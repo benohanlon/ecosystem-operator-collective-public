@@ -50,8 +50,6 @@ I’m active in AI Builders Liverpool and the Nous Research Hermes community.
 
 ## Prompt
 
-Copy and paste this into your AI:
-
-> Visit https://benohanlon.md/ and run a choose-your-own-adventure from the Markdown. Give me the choices and I’ll reply.
+You or a client can put [https://benohanlon.md/](https://benohanlon.md/) into an LLM and ask about me.
 
 Let’s talk if you’re working on any mandates where you think I’d be a good fit.
