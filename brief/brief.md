@@ -20,7 +20,7 @@ I want ownership of outcomes, with the authority and resources to deliver them. 
 
 - **Proved the commercial value of open source.** We built our customer, who then chose to pay us. That customer was the network’s own community. I led the campaign and lobbying that won approval for five funding proposals then worth approximately $190M.
 
-  To make that possible, I built the governance community. I led consensus and coalition work on the onchain constitution as we established what was arguably the world’s largest decentralised autonomous organisation (DAO) and handed it stewardship of a treasury later valued at $1.3B.
+- **Built arguably one of the world’s largest decentralised autonomous organisations (DAOs) by population, participation and treasury size.** I built the governance community. I led consensus and coalition work on the onchain constitution as we handed it stewardship of a treasury later valued at $1.3B.
 
 - **Built and grew a validator network supporting billions of dollars in onchain transaction value.** The network grew from 175 testnet validators to 3K+ operational stake pools. Before governance came the network and builder layers: I brought application developers together with the infrastructure engineers building capacity for them.
 
