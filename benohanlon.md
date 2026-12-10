@@ -8,11 +8,11 @@ We proved the commercial value of open source by building our customer, who then
 
 That took building an ecosystem capable of running, developing and governing the network. I built Input Output’s ecosystem function as Cardano went from testnet to #3 by market cap. I grew the network from 175 testnet validators to 3K+ operational stake pools, brought infrastructure engineers and application developers together, and built the DRep Forum as governance moved onchain. I led ecosystem work on the constitution and convened workshops.
 
-As Input Output evolved into a venture studio, I hired and managed an ecosystem team of 5–10 across community marketing, social media, developer marketing and partnerships, alongside agencies and contractors. We worked with independently led business units on positioning, adoption and treasury funding.
+As Input Output evolved into a venture studio, I hired and managed an ecosystem team of 5–10 across community marketing, social media, developer marketing and partnerships, alongside agencies and contractors. I built product marketing capabilities within and across teams, working with independently led business units to understand their customers and activate ecosystem relationships for positioning, partnerships, product launches and adoption.
 
 At RealFi, I lead community and partner activation for stablecoin and real-world asset infrastructure backed by private credit. I designed and launched the Stake Pool Operator Accelerator, reaching early users through validator communities they already trusted. I led activation from testnet through the 1 October Cardano mainnet launch. The protocol reached $5M+ in total value locked after launch.
 
-Last updated: 2 December 2026 · [Web profile](https://benohanlon.md/) · [Résumé](https://my.visualcv.com/growth/)
+Last updated: 10 December 2026 · [Web profile](https://benohanlon.md/) · [Résumé](https://my.visualcv.com/growth/)
 
 ## Choose your own adventure
 

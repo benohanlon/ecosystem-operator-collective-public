@@ -22,7 +22,7 @@ I’m based near Manchester and looking to remain UK-based. I’m open to global
 
 - To make that possible, I built the governance community and led consensus and coalition work on the onchain constitution. We established arguably one of the world’s largest decentralised autonomous organisations (DAOs) by population, participation and treasury size, and handed it stewardship of a treasury later valued at $1.3B.
 
-- Before governance came the network and builder layers. I built the validator community as the network grew from 175 testnet validators to 3K+ operational stake pools, supporting billions of dollars in onchain transaction value. I brought application developers together with the infrastructure engineers building capacity for them.
+- Before governance came the network and builder layers. I built the validator community as the network grew from 175 testnet validators to 3K+ operational stake pools. I brought application developers together with the infrastructure engineers building capacity for them.
 
 - Across those layers, I scaled Input Output’s ecosystem function from myself as an individual contributor to a team of 10. I hired and led the team as the company evolved from a research and engineering firm into a venture studio, working across independently led business units. I connected those businesses with the developers, communities, partners and specialist capabilities they needed.
 
