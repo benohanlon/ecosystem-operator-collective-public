@@ -33,7 +33,7 @@ body.unified-cave-ready .profile-opening-stage > .profile-kit-recess { backgroun
 .profile-opening-stage > .profile-kit-recess::before {
  content:'';display:block;position:absolute;inset:0 0 auto;z-index:0;
  height:243.5%;pointer-events:none;
- background:url('./nav-continuous-fissure-v3.png') center top / 100% 100% no-repeat;
+ background:url('./nav-continuous-fissure-v4.png') center top / 100% 100% no-repeat;
  mask-image:linear-gradient(to bottom,#000 0%,#000 82%,transparent 100%);
  filter:none;
 }
@@ -49,3 +49,6 @@ body.unified-cave-ready .profile-opening-stage > .profile-kit-recess { backgroun
 }
 /* Reveal the descent before it passes behind the foreground book on mobile. */
 @media(max-width:58rem) { .profile-opening-stage .profile-hero { margin-top:4rem; } }
+/* The chat panel overlaps the rightward opening as a foreground object. */
+.profile-opening-stage { overflow:clip; }
+.profile-opening-stage > .profile-kit-recess::before { left:0;right:-20%; }
