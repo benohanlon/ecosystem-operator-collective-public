@@ -1,41 +1,50 @@
-/* P6 recessed nav: the approved painting owns its blue edges and warm far wall. */
+/* The header is the foreground; the availability rail is a bounded inset. */
+.profile-global-header { position:relative;z-index:3;background:transparent; }
+.profile-global-header > .primary-nav { position:relative;isolation:isolate;z-index:3;min-height:4.5rem;background:#121b38; }
+.profile-global-header > .primary-nav::before { content:'';position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:#121b38;box-shadow:0 7px 12px #000a;pointer-events:none; }
+.profile-global-header > .primary-nav::after { content:'';position:absolute;z-index:-1;top:calc(100% - 1px);left:50%;width:100vw;height:9px;transform:translateX(-50%);background:#121b38;clip-path:polygon(0 0,100% 0,100% 44%,88% 70%,76% 35%,64% 85%,51% 45%,39% 100%,26% 40%,13% 75%,0 40%);pointer-events:none; }
+.profile-global-header .primary-nav .primary-links a { display:inline-flex;align-items:center;min-height:44px; }
+.profile-opening-stage { overflow:clip; }
 .profile-opening-stage > .profile-kit-recess,
 body.unified-cave-ready .profile-opening-stage > .profile-kit-recess {
- min-height:9rem;
- background-color:#0b1029;
- background-image:url('./canyon-recess-warm-wall.webp');
- background-position:center;
- background-size:100% 100%;
- background-repeat:no-repeat;
- box-shadow:none;
+ --passage-image-height:360px; --passage-floor-crop:188px;
+ min-height:7.75rem;isolation:isolate;background:#080c1e;
+ background-image:url('./nav-continuous-fissure-v8-tunnel.png');
+ background-size:100% var(--passage-image-height);background-position:center bottom calc(-1 * var(--passage-floor-crop));background-repeat:no-repeat;
+ box-shadow:inset 0 10px 14px #000b,inset 0 -3px 5px #0008;
 }
-.profile-opening-stage > .profile-kit-recess::before,
-.profile-opening-stage > .profile-kit-recess::after { display:none; }
-.profile-opening-stage .profile-kit-links { position:relative;z-index:1;transform:translateY(1rem); }
-.profile-opening-stage .profile-kit-label { color:#f2cb89;font-weight:500;text-shadow:0 1px 3px #000b; }
-.profile-opening-stage .profile-kit-link strong,
-.profile-opening-stage .profile-kit-link:hover strong { color:#fff9ed; }
-.profile-global-header > .primary-nav { position:relative;z-index:2;background:#0b1029; }
-@media(max-width:58rem) {
- .profile-opening-stage > .profile-kit-recess,
- body.unified-cave-ready .profile-opening-stage > .profile-kit-recess { min-height:9.5rem; }
- .profile-opening-stage .profile-kit-links { transform:translateY(.45rem); }
-}
-@media(max-width:23.74rem) {
- .profile-opening-stage > .profile-kit-recess,
- body.unified-cave-ready .profile-opening-stage > .profile-kit-recess { min-height:10rem; }
- .profile-opening-stage .profile-kit-links { gap:.85rem; }
-}
-
-/* One continuous painting: floor, opening and fading rock share the same pixels. */
-.profile-opening-stage > .profile-kit-recess,
-body.unified-cave-ready .profile-opening-stage > .profile-kit-recess { background:transparent; }
 .profile-opening-stage > .profile-kit-recess::before {
- content:'';display:block;position:absolute;inset:0 0 auto;z-index:0;
- height:243.5%;pointer-events:none;
- background:url('./nav-continuous-fissure-v8-tunnel.png') center top / 100% 100% no-repeat;
- mask-image:linear-gradient(to bottom,transparent 0%,#000 12%,#000 58%,transparent 100%);
- filter:none;
+ content:'';display:block;position:absolute;inset:0;height:auto;z-index:0;pointer-events:none;
+ background:linear-gradient(90deg,#02051044,transparent 40%,transparent 65%,#02051044);
+}
+.profile-opening-stage > .profile-kit-recess::after {
+ content:'';display:block;position:absolute;top:100%;left:0;right:0;height:90px;z-index:-1;pointer-events:none;
+ background:url('./nav-continuous-fissure-v8-tunnel.png') center calc(var(--passage-floor-crop) - var(--passage-image-height)) / 100% var(--passage-image-height) no-repeat;
+ mask-image:linear-gradient(#000,transparent 95%);
+}
+.profile-opening-stage .profile-kit-links {
+ position:relative;z-index:1;transform:none;display:grid;
+ grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:start;
+ gap:1rem 2rem;padding-block:1.45rem;
+}
+.profile-opening-stage .profile-kit-hermes { justify-self:end;align-items:center;border:0;padding:0; }
+.profile-opening-stage .profile-kit-label { color:#f2cb89;font:500 .75rem/1.5 'IBM Plex Mono',monospace;margin-bottom:.2rem; }
+.profile-opening-stage .profile-kit-link strong { color:#fff9ed;font:750 1.125rem/1.4 system-ui,sans-serif; }
+.profile-opening-stage .profile-kit-link { min-height:44px;text-shadow:0 2px 4px #000; }
+.profile-opening-stage .profile-kit-link:hover strong { color:#fff; }
+@media(max-width:58rem) {
+ .profile-opening-stage .profile-hero { margin-top:.75rem; }
+ .profile-opening-stage .profile-kit-links { gap:1rem;padding-block:1.4rem; }
+}
+@media(max-width:44rem) {
+ .profile-global-header > .primary-nav { min-height:6.5rem; }
+ .profile-opening-stage .profile-kit-link strong { font-size:1rem; }
+ .profile-opening-stage .profile-kit-label { font-size:.6875rem; }
+ .profile-opening-stage .profile-kit-hermes { justify-self:stretch; }
+}
+@media(max-width:22rem) {
+ .profile-opening-stage .profile-kit-links { grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:.75rem; }
+ .profile-opening-stage .profile-kit-link strong { font-size:.9375rem; }
 }
 
 /* Share is a header utility; section links retain their own mobile row. */
@@ -47,11 +56,8 @@ body.unified-cave-ready .profile-opening-stage > .profile-kit-recess { backgroun
  .profile-global-header .primary-nav .page-share button:not([hidden]) { width:2.75rem;min-width:2.75rem;height:2.75rem;padding:0;justify-content:center; }
  .primary-nav .page-share .share-label { display:none; }
 }
-/* Reveal the descent before it passes behind the foreground book on mobile. */
-@media(max-width:58rem) { .profile-opening-stage .profile-hero { margin-top:4rem; } }
-/* The chat panel overlaps the rightward opening as a foreground object. */
-.profile-opening-stage { overflow:clip; }
-.profile-opening-stage > .profile-kit-recess::before { left:0;right:-20%; }
+
+
 /* Compact desktop composition: let the book and chat share the opening's scale. */
 @media(min-width:58.01rem) {
  .profile-opening-stage .profile-hero { --profile-book-width:min(29vw,22rem);grid-template-columns:minmax(0,.9fr) var(--cave-gutter) minmax(0,1.1fr); }
@@ -72,15 +78,3 @@ body.unified-cave-ready .profile-opening-stage > .profile-kit-recess { backgroun
 .profile-hero .profile-prompt .providers a { border-color:transparent;background:transparent; }
 .profile-hero .profile-prompt .providers a:hover { border-color:#8bdde8; }
 .profile-hero .profile-prompt .prompt-openers:not([hidden]) { gap:.35rem; }
-
-/* Preserve the reviewed placement of both offers inside the passage. */
-.profile-opening-stage .profile-kit-links { display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start;gap:clamp(.75rem,3vw,2rem);padding-block:.7rem; }
-.profile-opening-stage .profile-kit-links > .profile-kit-link:first-child { grid-column:1; }
-.profile-opening-stage .profile-kit-hermes { grid-column:2;justify-self:end;align-items:flex-start;padding-top:0;border:0; }
-.profile-opening-stage .profile-kit-label { font-size:.6875rem; }
-.profile-opening-stage .profile-kit-link strong { font-size:.875rem; }
-@media(max-width:44rem) {
- .profile-opening-stage .profile-kit-hermes { justify-self:stretch; }
- .profile-opening-stage .profile-kit-link strong { font-size:.8125rem;line-height:1.4; }
- .profile-opening-stage .profile-kit-label { font:500 .6875rem/1.4 system-ui,sans-serif; }
-}
