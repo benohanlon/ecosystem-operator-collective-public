@@ -12,3 +12,33 @@
 .profile-site-tools{justify-content:flex-end}
 @media(max-width:44rem){.primary-nav{align-items:flex-start;flex-direction:column;gap:.25rem;padding:.65rem .3rem}.primary-nav .primary-links{justify-content:flex-start;gap:.3rem .9rem}.primary-nav a.primary-brand{white-space:normal}}
 @media print{.site-global-header,.site-header{display:none!important}}
+
+/* The kit belongs in a recessed availability strip, separate from profile navigation. */
+.profile-global-header { width: 100%; max-width: none; }
+.profile-global-header > .primary-nav { width: min(54rem, calc(100% - 2.5rem)); margin-inline: auto; }
+.profile-kit-recess {
+  background: #101731;
+  border-top: 1px solid #25304b;
+  border-bottom: 1px solid #25304b;
+  box-shadow: inset 0 7px 12px -8px #000;
+}
+.profile-kit-links {
+  width: min(60rem, calc(100% - 2.5rem));
+  margin-inline: auto;
+  padding-block: .85rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+}
+.profile-kit-link { display: block; min-height: 44px; color: #e2ecec; text-decoration: none; line-height: 1.35; }
+.profile-kit-label { display: block; margin-bottom: .15rem; color: #8bdde8; font: 500 .72rem/1.4 "IBM Plex Mono", monospace; }
+.profile-kit-link strong { display: block; font: 700 clamp(.95rem, 1.6vw, 1.1rem)/1.35 system-ui, sans-serif; }
+.profile-kit-hermes { display: flex; align-items: center; gap: .65rem; }
+.profile-kit-hermes img { display: block; flex: none; width: 2.25rem; height: 2.25rem; object-fit: contain; }
+.profile-kit-link:hover strong { text-decoration: underline; text-underline-offset: .2em; }
+.profile-kit-link:focus-visible { outline: 2px solid #8bdde8; outline-offset: 5px; }
+@media (max-width: 40rem) {
+  .profile-kit-links { align-items: stretch; flex-direction: column; gap: .7rem; }
+  .profile-kit-hermes { padding-top: .7rem; border-top: 1px solid #25304b; }
+}
