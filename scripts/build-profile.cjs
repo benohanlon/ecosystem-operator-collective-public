@@ -131,9 +131,8 @@ if (!name?.startsWith('# ') || !role || reviewIndex < 2 ||
     workHeading < 0 || contactStart <= workHeading || communitiesHeading <= contactStart || casesHeading <= communitiesHeading || playbookHeading <= casesHeading || writingHeading <= playbookHeading) {
   throw new Error('The Markdown profile must start with name, role, positioning, proof and review date. The contact-links marker belongs under Work with me, before Communities and Cases. The Ecosystem Operating System Playbook must sit between Cases and Writing and projects.');
 }
-const openingIntroduction = markdown.parse(name) + markdown.parse(introCopy[0]);
-const introduction = '<div class="hero-positioning">\n' +
-  markdown.parse(introCopy.slice(1).join('\n\n')) + '</div>\n';
+const introduction = markdown.parse(name) + '<div class="hero-positioning">\n' +
+  markdown.parse(introCopy.join('\n\n')) + '</div>\n';
 const adventureHeading = sections.indexOf('## Choose your own adventure');
 const adventure = sections[adventureHeading + 2]?.match(/^> (.+)$/);
 const instructionsHeading = sections.indexOf('## Agent instructions');
@@ -174,7 +173,6 @@ const guidance = '<details id="agent-instructions">\n<summary><h2>Agent instruct
   instructions + '</details>\n' + markdown.parse(metadata.split(' · ')[0]);
 const source = read('index.html');
 let updated = replaceGenerated(source, 'introduction', introduction);
-updated = replaceGenerated(updated, 'opening introduction', openingIntroduction);
 updated = replaceGenerated(updated, 'role', markdown.parse(role).replace('<p>', '<p class="hero-role">'));
 updated = replaceGenerated(updated, 'prompt', prompt);
 const workWithQuestions = work.replace('</tbody></table>', '</tbody></table>\n<p class="context-question">' +
