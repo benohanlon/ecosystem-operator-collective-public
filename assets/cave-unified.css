@@ -33,7 +33,7 @@ body.unified-cave-ready .profile-opening-stage > .profile-kit-recess { backgroun
 .profile-opening-stage > .profile-kit-recess::before {
  content:'';display:block;position:absolute;inset:0 0 auto;z-index:0;
  height:243.5%;pointer-events:none;
- background:url('./nav-continuous-fissure-v5.png') center top / 100% 100% no-repeat;
+ background:url('./nav-continuous-fissure-v6-gold.png') center top / 100% 100% no-repeat;
  mask-image:linear-gradient(to bottom,transparent 0%,#000 12%,#000 58%,transparent 100%);
  filter:none;
 }
