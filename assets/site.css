@@ -21,12 +21,12 @@
 }
 :root {
   color-scheme: dark;
-  --dark: #031c1d;
-  --mint: #b8f4dc;
+  --dark: #0b1029;
+  --mint: #8bdde8;
   --orange: #f17435;
   --light-amber: #ffdb9e;
-  --line: #315857;
-  --panel: #0a2628;
+  --line: #394563;
+  --panel: #141c37;
   --cover-paper: url('./adventure-paperback-cover.webp');
   color: #e2ecec;
   background: var(--dark);
@@ -64,7 +64,7 @@ a:hover { color: var(--orange); }
   border: 0;
   border-radius: .35rem;
   background: transparent;
-  color: #d3e2de;
+  color: #d3dfee;
   font: inherit;
   font-size: .875rem;
   cursor: pointer;
@@ -126,7 +126,7 @@ a:hover { color: var(--orange); }
   position: absolute;
   z-index: -1;
   inset: calc(-1 * var(--profile-top-space)) -1.25rem -.6rem;
-  background: url('./adventure-canvas-weave.webp') center top / cover no-repeat;
+  background: linear-gradient(160deg, #141c37, #0b1029);
   mask-image:
     linear-gradient(90deg, transparent, #000 12% 88%, transparent),
     linear-gradient(180deg, #000, #000 49%, #000a 70%, transparent 100%);
@@ -178,7 +178,7 @@ a:hover { color: var(--orange); }
   z-index: -1;
   inset: 0;
   content: "";
-  background: url('./adventure-pocket-canvas.webp') center top / 100% 100% no-repeat;
+  background: url('./adventure-painted-blue-pocket.webp') center top / 100% 100% no-repeat;
   mask-image: linear-gradient(to bottom, #000 40%, transparent 100%);
 }
 .adventure-pocket-tab, .adventure-pocket-action { display: block; position: relative; }
@@ -306,7 +306,7 @@ p { margin: 0 0 1rem; }
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
-  color: #b0ccc5;
+  color: #b1c2d9;
 }
 .profile-utilities a:hover { color: var(--orange); }
 .profile-actions a {
@@ -408,7 +408,7 @@ summary:hover { color: var(--orange); }
 .profile-prompt .prompt-help, .profile-prompt .prompt-fallback {
   grid-column: 1 / -1;
   margin: 0;
-  color: #bdd5d0;
+  color: #bccde2;
   font-size: .8rem;
 }
 .profile-prompt .prompt-fallback { padding-bottom: .4rem; }
@@ -434,7 +434,7 @@ summary:hover { color: var(--orange); }
 }
 .profile-explore > summary { width: 100%; }
 .profile-explore h2 { display: inline; color: var(--orange); font-size: clamp(1.2rem, 4.2vw, 1.5rem); line-height: 1.3; }
-.profile-explore > p { margin: .8rem 0; color: #bdd5d0; font-size: .9rem; }
+.profile-explore > p { margin: .8rem 0; color: #bccde2; font-size: .9rem; }
 .explore-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem 1.5rem; }
 .explore-grid section { min-width: 0; }
 .explore-grid h3 { margin: .65rem 0 .35rem; color: var(--light-amber); font-size: .95rem; }
@@ -487,7 +487,7 @@ a.explore-question:not([hidden]) { display: inline-block; text-decoration: under
   font-size: .84rem;
   text-decoration: none;
 }
-.profile-prompt .copy-button:hover { background: #d8f9ec; }
+.profile-prompt .copy-button:hover { background: #c1f2fa; }
 .copy-icon {
   width: .72rem;
   height: .78rem;
@@ -496,7 +496,7 @@ a.explore-question:not([hidden]) { display: inline-block; text-decoration: under
   border-radius: .13rem;
   box-shadow: -.15rem -.16rem var(--mint), -.21rem -.22rem currentColor;
 }
-.profile-prompt .copy-button:hover .copy-icon { box-shadow: -.15rem -.16rem #d8f9ec, -.21rem -.22rem currentColor; }
+.profile-prompt .copy-button:hover .copy-icon { box-shadow: -.15rem -.16rem #c1f2fa, -.21rem -.22rem currentColor; }
 .prompt-footer {
   grid-column: 1 / -1;
   display: flex;
@@ -583,8 +583,8 @@ a.explore-question:not([hidden]) { display: inline-block; text-decoration: under
   font-weight: 650;
   text-decoration: none;
 }
-.profile-contact ul:first-of-type li:first-child a:hover { background: #d8f9ec; }
-.profile-contact > p { display: inline-block; margin: .65rem .55rem 0 0; vertical-align: middle; color: #bdd5d0; font-size: .85rem; }
+.profile-contact ul:first-of-type li:first-child a:hover { background: #c1f2fa; }
+.profile-contact > p { display: inline-block; margin: .65rem .55rem 0 0; vertical-align: middle; color: #bccde2; font-size: .85rem; }
 .profile-contact ul + p + ul { display: inline-flex; gap: .15rem; margin-top: .65rem; vertical-align: middle; }
 .profile-contact a[title="LinkedIn"] { --contact-icon: url('./contact-linkedin.svg'); }
 .profile-contact a[title="X"] { --contact-icon: url('./contact-x.svg'); }
@@ -595,7 +595,7 @@ a.explore-question:not([hidden]) { display: inline-block; text-decoration: under
 .profile-contact a:is([title="Substack"], [title="GitHub"], [title="X"], [title="LinkedIn"], [title="Telegram"], [title="Linktree"]) {
   width: 2.75rem;
   justify-content: center;
-  color: #bdd5d0;
+  color: #bccde2;
   font-size: 0;
 }
 .profile-contact a:is([title="Substack"], [title="GitHub"], [title="X"], [title="LinkedIn"], [title="Telegram"], [title="Linktree"])::before {
@@ -614,7 +614,7 @@ a.explore-question:not([hidden]) { display: inline-block; text-decoration: under
 .profile-cases h3 { margin-bottom: .13rem; }
 .profile-cases h3:first-child { margin-top: 0; }
 .profile-cases h3:not(:first-child) { padding-top: 1.05rem; border-top: 1px solid var(--line); }
-.profile-cases h3 + p { color: #b0ccc5; margin: 0 0 .57rem; font-size: .87rem; font-weight: 500; }
+.profile-cases h3 + p { color: #b1c2d9; margin: 0 0 .57rem; font-size: .87rem; font-weight: 500; }
 .profile-cases h3 + p em { font-style: normal; }
 #agent-instructions { margin: 1.75rem 0 1rem; padding-top: .9rem; border-top: 1px solid var(--line); }
 #agent-instructions > summary { color: var(--orange); min-height: 2.75rem; padding: .32rem 0; }
@@ -751,7 +751,7 @@ a.explore-question:not([hidden]) { display: inline-block; text-decoration: under
 /* One contextual entry point, aligned with the profile reading column. */
 .team-profile-section { margin-top: 2rem; padding-top: .2rem; border-top: 1px solid var(--line); }
 .team-profile-section > p { max-width: 62ch; margin-bottom: 1.25rem; }
-.profile-pack-panel { container-type: inline-size; position: relative; display: block; width: 100%; margin: 0; overflow: hidden; border: 1px solid #867247; border-radius: .3rem; background: #00170f; color: #fff; text-decoration: none; }
+.profile-pack-panel { container-type: inline-size; position: relative; display: block; width: 100%; margin: 0; overflow: hidden; border: 1px solid #867247; border-radius: .3rem; background: #0b1029; color: #fff; text-decoration: none; }
 .profile-pack-panel > img { display: block; width: 100%; height: auto; }
 .profile-pack-message { position: absolute; left: 36%; right: 2%; bottom: 4%; text-align: center; }
 .profile-pack-message strong { display: block; font-family: Arial, sans-serif; font-size: clamp(1.05rem, 3.25cqw, 2rem); font-weight: 700; line-height: 1.12; color: #fff; }
