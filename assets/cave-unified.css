@@ -32,8 +32,20 @@ body.unified-cave-ready .profile-opening-stage > .profile-kit-recess {
 body.unified-cave-ready .profile-opening-stage > .profile-kit-recess { background:transparent; }
 .profile-opening-stage > .profile-kit-recess::before {
  content:'';display:block;position:absolute;inset:0 0 auto;z-index:0;
- height:182.6%;pointer-events:none;
- background:url('./nav-continuous-fissure-v1.png') center top / 100% 100% no-repeat;
- mask-image:linear-gradient(to bottom,#000 0%,#000 70%,transparent 100%);
+ height:243.5%;pointer-events:none;
+ background:url('./nav-continuous-fissure-v3.png') center top / 100% 100% no-repeat;
+ mask-image:linear-gradient(to bottom,#000 0%,#000 82%,transparent 100%);
  filter:none;
 }
+
+/* Share is a header utility; section links retain their own mobile row. */
+@media(max-width:44rem) {
+ .profile-global-header > .primary-nav { display:grid;grid-template-columns:minmax(0,1fr) 2.75rem;gap:.25rem .5rem;align-items:center; }
+ .primary-nav > .primary-brand { grid-area:1 / 1;min-width:0;white-space:normal; }
+ .primary-nav > .primary-links { grid-area:2 / 1 / auto / -1;justify-content:flex-start; }
+ .profile-global-header .primary-nav .page-share { position:absolute;top:.55rem;right:0;margin:0; }
+ .profile-global-header .primary-nav .page-share button:not([hidden]) { width:2.75rem;min-width:2.75rem;height:2.75rem;padding:0;justify-content:center; }
+ .primary-nav .page-share .share-label { display:none; }
+}
+/* Reveal the descent before it passes behind the foreground book on mobile. */
+@media(max-width:58rem) { .profile-opening-stage .profile-hero { margin-top:4rem; } }
