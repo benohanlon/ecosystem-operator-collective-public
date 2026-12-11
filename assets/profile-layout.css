@@ -259,3 +259,43 @@
 .profile-refined .profile-page .hero{row-gap:20px}
 .profile-refined .profile > h2:first-child{margin-top:32px;padding-top:20px}
 @media(max-width:620px){.profile-refined .hero-positioning,.profile-refined .profile-story p{max-width:none;line-height:1.7}.profile-refined .profile-page .hero{row-gap:18px}}
+
+/* Mobile is a composed opening, with both exploration routes visible sooner. */
+.opening-title{display:contents}
+@media(max-width:620px){
+ .profile-refined .study-nav{padding-top:10px;padding-bottom:6px;gap:6px}
+ .profile-refined .study-links{gap:18px}
+ .profile-refined .offer-surface{color-scheme:only light;background-color:#8bdde8;color:#0b1029}
+ .profile-refined .study-offers{min-height:88px;padding-block:14px;gap:18px}
+ .profile-refined .study-offers a{min-height:44px}
+ .profile-refined .study-offers span{color:#24445b}
+ .profile-refined .study-offers strong{color:#0b1029}
+ .profile-refined .study-opening{--mobile-book:clamp(88px,24vw,112px);display:block;position:relative;padding:22px 0 0}
+ .profile-refined .book-slot{position:absolute;top:22px;left:2px;width:var(--mobile-book);height:auto;overflow:visible}
+ .profile-refined .study-book{width:100%;margin:0;transform:rotate(-3deg)}
+ .profile-refined .book-entry{position:absolute;top:calc(24px + var(--mobile-book) * 1.413);left:-8px;width:calc(var(--mobile-book) + 20px);min-height:44px;margin:0;display:flex;flex-wrap:nowrap;gap:4px;font-size:12px;white-space:nowrap}
+ .profile-refined .study-opening .profile-prompt{display:flex;margin:0;padding:0;gap:16px;align-items:stretch}
+ .profile-refined .study-opening .opening-title{display:flex;flex-direction:column;justify-content:center;gap:10px;min-height:calc(var(--mobile-book) * 1.413 + 48px);padding-left:calc(var(--mobile-book) + 24px)}
+ .profile-refined .opening-title .opening-eyebrow{font-size:10px;line-height:1.4;letter-spacing:.1em}
+ .profile-refined .study-opening .profile-prompt .chatbox-banner{font-size:clamp(24px,7vw,28px);line-height:1.1;letter-spacing:-.035em;overflow-wrap:normal}
+ .profile-refined .study-opening .profile-prompt #prompt{font-size:16px;line-height:1.6}
+ .profile-refined .study-opening .profile-prompt .prompt-footer{gap:4px 12px}
+ .profile-refined .study-opening .profile-prompt .prompt-openers:not([hidden]){flex-direction:row;justify-content:flex-start;gap:10px}
+ .profile-refined .study-opening .profile-prompt .copy-button:not([hidden]){min-height:48px}
+ .profile-refined .study-opening .profile-prompt .providers{gap:4px}
+ .profile-refined .study-opening .profile-prompt .providers a{width:44px;height:44px;min-width:44px;padding:10px}
+ .profile-refined .study-opening .prompt-chooser-toggle{min-height:44px;margin-left:0}
+ .profile-refined .profile-page{margin-top:28px}
+ .profile-refined .prompt-sheet{padding-bottom:max(16px,env(safe-area-inset-bottom));max-height:calc(100dvh - 24px)}
+}
+@media(max-width:355px){
+ .profile-refined .study-links{gap:12px}
+ .profile-refined .study-opening .profile-prompt .prompt-openers:not([hidden]){gap:8px}
+ .profile-refined .study-opening .profile-prompt .providers{gap:2px}
+}
+
+@media(max-width:620px){.profile-refined .study-links>a{min-width:44px;justify-content:center}}
+@media(max-width:355px){
+ .profile-refined .study-opening .profile-prompt .chatbox-banner{font-size:22px;line-height:1.12}
+ .profile-refined .study-opening .profile-prompt .copy-button:not([hidden]){padding-inline:10px}
+}
