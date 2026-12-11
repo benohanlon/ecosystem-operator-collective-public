@@ -758,3 +758,11 @@ a.explore-question:not([hidden]) { display: inline-block; text-decoration: under
 .profile-prompt #copy-status:empty { display: none; }
 .profile-prompt .prompt-footer { padding-bottom: .35rem; }
 .profile-prompt .prompt-openers:not([hidden]) { padding-block: .35rem; }
+
+/* Bring the physical book forward into the tunnel lip, without shifting the links. */
+.profile-page { margin-top: -1.7rem; }
+.profile-page > .profile-site-tools { position: absolute; top: 1.7rem; right: 0; z-index: 3; }
+.profile-page .adventure-stage { padding-top: .35rem; }
+@media (max-width: 38rem) {
+  .profile-page > .profile-site-tools { top: 1.3rem; right: -.3rem; }
+}

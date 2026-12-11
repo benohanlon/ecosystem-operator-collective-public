@@ -21,8 +21,8 @@
   isolation: isolate;
   display: grid;
   align-items: center;
-  min-height: clamp(10rem, 16vw, 13rem);
-  background: #0b1029 url('./canyon-recess-painted.webp') center / 100% 100% no-repeat;
+  min-height: 7rem;
+  background: linear-gradient(90deg, #080a1b44, transparent 42%, transparent 58%, #080a1b44), #0b1029 url('./canyon-recess-warm-wall.webp') center / 100% 100% no-repeat;
 }
 /* Only the exterior fades into the page; light stays inside the painted strata. */
 .profile-kit-recess::before {
@@ -30,7 +30,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to bottom, #0b1029, transparent 14%, transparent 88%, #0b1029);
+  background: linear-gradient(to bottom, #0b1029, transparent 4%, transparent 97%, #0b1029);
   pointer-events: none;
 }
 .profile-kit-links {
@@ -42,7 +42,7 @@
   justify-content: space-between;
   gap: 1rem 2rem;
 }
-.profile-kit-link { display: block; min-height: 44px; color: #e2ecec; text-decoration: none; line-height: 1.35; }
+.profile-kit-link { display: block; min-height: 44px; color: #e2ecec; text-shadow: 0 1px 3px #000b; text-decoration: none; line-height: 1.35; }
 .profile-kit-label { display: block; margin-bottom: .15rem; color: #f2cb89; font: 500 .72rem/1.4 "IBM Plex Mono", monospace; }
 .profile-kit-link strong { display: block; font: 700 clamp(.95rem, 1.6vw, 1.1rem)/1.35 system-ui, sans-serif; }
 .profile-kit-hermes { display: flex; align-items: center; gap: .65rem; }
@@ -50,7 +50,7 @@
 .profile-kit-link:hover strong { text-decoration: underline; text-underline-offset: .2em; }
 .profile-kit-link:focus-visible { outline: 2px solid #8bdde8; outline-offset: 5px; }
 @media (max-width: 40rem) {
-  .profile-kit-recess { min-height: 12rem; }
+  .profile-kit-recess { min-height: 8rem; }
   .profile-kit-links { width: calc(100% - 2rem); display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: .9rem; }
   .profile-kit-link strong { font-size: .87rem; }
   .profile-kit-label { font-size: .64rem; }
