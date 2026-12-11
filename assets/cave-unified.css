@@ -27,6 +27,13 @@ body.unified-cave-ready .profile-opening-stage > .profile-kit-recess {
  .profile-opening-stage .profile-kit-links { gap:.85rem; }
 }
 
-/* A small fracture under the nav, fading before the prompt title. */
-.nav-fissure-hint { position:absolute;z-index:0;pointer-events:none;top:calc(100% - 26px);left:50%;transform:translateX(-50%);width:clamp(180px,30vw,360px);height:140px;overflow:visible; }
-@media(max-width:58rem) { .nav-fissure-hint { width:200px;height:100px;top:calc(100% - 18px); } }
+/* One continuous painting: floor, opening and fading rock share the same pixels. */
+.profile-opening-stage > .profile-kit-recess,
+body.unified-cave-ready .profile-opening-stage > .profile-kit-recess { background:transparent; }
+.profile-opening-stage > .profile-kit-recess::before {
+ content:'';display:block;position:absolute;inset:0 0 auto;z-index:0;
+ height:182.6%;pointer-events:none;
+ background:url('./nav-continuous-fissure-v1.png') center top / 100% 100% no-repeat;
+ mask-image:linear-gradient(to bottom,#000 0%,#000 70%,transparent 100%);
+ filter:none;
+}
