@@ -33,7 +33,7 @@ body.unified-cave-ready .profile-opening-stage > .profile-kit-recess { backgroun
 .profile-opening-stage > .profile-kit-recess::before {
  content:'';display:block;position:absolute;inset:0 0 auto;z-index:0;
  height:243.5%;pointer-events:none;
- background:url('./nav-continuous-fissure-v4.png') center top / 100% 100% no-repeat;
+ background:url('./nav-continuous-fissure-v5.png') center top / 100% 100% no-repeat;
  mask-image:linear-gradient(to bottom,#000 0%,#000 82%,transparent 100%);
  filter:none;
 }
@@ -52,3 +52,13 @@ body.unified-cave-ready .profile-opening-stage > .profile-kit-recess { backgroun
 /* The chat panel overlaps the rightward opening as a foreground object. */
 .profile-opening-stage { overflow:clip; }
 .profile-opening-stage > .profile-kit-recess::before { left:0;right:-20%; }
+/* Compact desktop composition: let the book and chat share the opening's scale. */
+@media(min-width:58.01rem) {
+ .profile-opening-stage .profile-hero { --profile-book-width:min(29vw,22rem);grid-template-columns:minmax(0,.9fr) var(--cave-gutter) minmax(0,1.1fr); }
+ .profile-opening-stage .profile-hero .adventure-book-window { aspect-ratio:1; }
+}
+.profile-page > .hero { padding-top:1rem; }
+@media(min-width:58.01rem) {
+ .profile-opening-stage .profile-hero > .adventure-stage { align-self:end; }
+ .profile-opening-stage .profile-hero > .profile-prompt { margin-bottom:1.5rem; }
+}
