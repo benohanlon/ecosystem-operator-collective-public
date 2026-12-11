@@ -17,29 +17,26 @@
 .profile-global-header { width: 100%; max-width: none; }
 .profile-global-header > .primary-nav { width: min(54rem, calc(100% - 2.5rem)); margin-inline: auto; }
 .profile-kit-recess {
-  --canyon-edge: polygon(0 5px, 7% 11px, 14% 2px, 22% 7px, 30% 3px, 38% 13px, 47% 5px, 56% 10px, 65% 1px, 75% 9px, 85% 3px, 94% 11px, 100% 5px, 100% calc(100% - 7px), 92% calc(100% - 2px), 82% calc(100% - 11px), 71% calc(100% - 4px), 61% calc(100% - 13px), 51% calc(100% - 5px), 40% calc(100% - 10px), 29% calc(100% - 2px), 18% calc(100% - 11px), 8% calc(100% - 5px), 0 calc(100% - 10px));
   position: relative;
   isolation: isolate;
-  clip-path: var(--canyon-edge);
-  background: linear-gradient(105deg, #85502d, #eca546 24%, #ffdc87 48%, #f39836 75%, #78412d);
+  display: grid;
+  align-items: center;
+  min-height: clamp(10rem, 16vw, 13rem);
+  background: #0b1029 url('./canyon-recess-painted.webp') center / 100% 100% no-repeat;
 }
+/* Only the exterior fades into the page; light stays inside the painted strata. */
 .profile-kit-recess::before {
   content: "";
   position: absolute;
+  inset: 0;
   z-index: -1;
-  inset: 2px 0;
-  clip-path: var(--canyon-edge);
-  background:
-    linear-gradient(to bottom, #f5a53c24, transparent 35%, transparent 65%, #f3983626),
-    radial-gradient(ellipse at 50% 100%, #79422355, transparent 70%),
-    #10152b;
-  box-shadow: inset 0 10px 16px -10px #000, inset 0 -7px 16px -9px #ffb34e;
+  background: linear-gradient(to bottom, #0b1029, transparent 14%, transparent 88%, #0b1029);
   pointer-events: none;
 }
 .profile-kit-links {
   width: min(60rem, calc(100% - 2.5rem));
   margin-inline: auto;
-  padding-block: 1.45rem;
+  padding-block: .4rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -53,8 +50,11 @@
 .profile-kit-link:hover strong { text-decoration: underline; text-underline-offset: .2em; }
 .profile-kit-link:focus-visible { outline: 2px solid #8bdde8; outline-offset: 5px; }
 @media (max-width: 40rem) {
-  .profile-kit-recess { --canyon-edge: polygon(0 6px, 20% 12px, 44% 2px, 72% 10px, 100% 4px, 100% calc(100% - 5px), 76% calc(100% - 12px), 50% calc(100% - 3px), 24% calc(100% - 10px), 0 calc(100% - 4px)); }
-
-  .profile-kit-links { align-items: stretch; flex-direction: column; gap: .7rem; }
-  .profile-kit-hermes { padding-top: .7rem; border-top: 1px solid #64452f; }
+  .profile-kit-recess { min-height: 12rem; }
+  .profile-kit-links { width: calc(100% - 2rem); display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: .9rem; }
+  .profile-kit-link strong { font-size: .87rem; }
+  .profile-kit-label { font-size: .64rem; }
+  .profile-kit-hermes { gap: .35rem; align-items: center; }
+  .profile-kit-hermes img { display: none; }
 }
+.marketplace-name { white-space: nowrap; }

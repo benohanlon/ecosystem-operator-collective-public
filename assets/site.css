@@ -753,3 +753,8 @@ a.explore-question:not([hidden]) { display: inline-block; text-decoration: under
  .profile-pack-message strong { font-size: clamp(1.2rem, 5.5cqw, 1.7rem); }
  .profile-pack-includes { margin-top: .75rem; font-size: .8rem; }
 }
+
+/* Compact opening panel: disclose status only after an action. */
+.profile-prompt #copy-status:empty { display: none; }
+.profile-prompt .prompt-footer { padding-bottom: .35rem; }
+.profile-prompt .prompt-openers:not([hidden]) { padding-block: .35rem; }
