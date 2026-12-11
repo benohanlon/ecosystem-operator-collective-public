@@ -46,7 +46,7 @@ for (const button of document.querySelectorAll('[data-ai-question]')) {
     prompt.replaceChildren(guide, question, source);
     reset.hidden = false;
     updateLaunchers();
-    status.textContent = 'Prompt ready. Copy it or choose your AI.';
+    status.textContent = '';
     document.getElementById('prompt-heading').focus({ preventScroll: true });
     prompt.closest('.profile-prompt').scrollIntoView({ block: 'start', behavior: 'instant' });
   });
@@ -57,7 +57,8 @@ const help = document.querySelector('[data-explore-help]');
 if (help) help.textContent = 'Choose a starting point to prepare your prompt above. Then copy it into your AI or open a new chat. You can change direction whenever you like.';
 reset.addEventListener('click', () => {
   restorePrompt();
-  status.textContent = 'Reset to the adventure prompt.';
+  status.textContent = '';
+  document.getElementById('prompt-heading').focus({preventScroll:true});
 });
 
 async function copyWithStatus(text, output, message, fallback) {
@@ -93,3 +94,28 @@ function openLinkedSection() {
 }
 openLinkedSection();
 window.addEventListener('hashchange', openLinkedSection);
+
+const chooserToggle = document.querySelector('.prompt-chooser-toggle');
+const chooserPanel = document.getElementById('explore');
+document.querySelector('.prompt-fallback').hidden = true;
+chooserToggle.hidden = false;
+function showPromptChoices(open) {
+  if (open && !chooserPanel.open) chooserPanel.showModal();
+  else if (!open && chooserPanel.open) chooserPanel.close();
+  chooserToggle.setAttribute('aria-expanded', String(open));
+}
+chooserToggle.addEventListener('click', () => showPromptChoices(!chooserPanel.open));
+chooserPanel.addEventListener('close', () => chooserToggle.setAttribute('aria-expanded', 'false'));
+chooserPanel.querySelector('[data-close-prompts]').addEventListener('click', () => showPromptChoices(false));
+if (location.hash === '#explore') showPromptChoices(true);
+window.addEventListener('hashchange', () => { if (location.hash === '#explore') showPromptChoices(true); });
+for (const question of chooserPanel.querySelectorAll('[data-ai-question]')) {
+  question.addEventListener('click', () => {
+    showPromptChoices(false);
+    document.getElementById('prompt-heading').focus({preventScroll:true});
+  });
+}
+
+for (const link of document.querySelectorAll('a[href="#explore"]')) {
+  link.addEventListener('click', event => { event.preventDefault(); showPromptChoices(true); });
+}

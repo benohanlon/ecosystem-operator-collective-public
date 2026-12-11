@@ -1,0 +1,281 @@
+/* Reviewed candidate: one outer rail, one central art axis, live pocket type. */
+:root { --opening-rail: 75rem; --book-slot: clamp(18rem, 28vw, 22rem); --profile-book-width: min(28vw, 19rem); }
+.profile-global-header > .primary-nav,
+.profile-kit-links { width: min(var(--opening-rail), calc(100% - 4rem)); }
+.profile-global-header > .primary-nav { min-height: 4rem; padding: .45rem 0; }
+.primary-nav .primary-links { align-items: center; gap: .35rem 1rem; }
+.primary-nav .primary-links a { min-height: 2.75rem; display: inline-flex; align-items: center; font-weight: 500; }
+.primary-nav .page-share { margin-left: .25rem; }
+.primary-nav .page-share button:not([hidden]) { display: inline-flex; align-items: center; gap: .45rem; min-height: 2.75rem; border: 0; padding: .35rem .5rem; border-radius: .2rem; background: transparent; color: #b1c2d9; font: 500 .875rem/1.4 system-ui,sans-serif; cursor: pointer; }
+.primary-nav .page-share-status { position: absolute; right: 0; top: 100%; width: max-content; max-width: 18rem; background: #141c37; }
+.primary-nav .page-share-status:empty { display: none; }
+.profile-opening-stage { display: grid; position: relative; isolation: isolate; }
+.profile-opening-stage > .profile-kit-recess,
+.profile-opening-stage > .adventure-stage { grid-area: 1 / 1; align-self: start; }
+.profile-opening-stage > .profile-kit-recess { min-height: 7rem; }
+.profile-kit-links { display: grid; grid-template-columns: minmax(0, 1fr) var(--book-slot) minmax(0, 1fr); gap: 1.5rem; padding-block: .8rem; }
+.profile-kit-links > .profile-kit-link:first-child { grid-column: 1; }
+.profile-kit-hermes { grid-column: 3; justify-self: end; }
+.profile-kit-label { font-size: .75rem; line-height: 1.4; }
+.profile-kit-link strong { font-size: 1rem; line-height: 1.3; }
+.profile-opening-stage .adventure-stage { width: min(var(--opening-rail), calc(100% - 4rem)); margin: 0 auto; z-index: 1; padding: 0; pointer-events: none; }
+.profile-opening-stage .adventure-pocket { padding-top: calc(var(--profile-book-width) * .035); pointer-events: none; }
+.profile-opening-stage .adventure-book-window { width: var(--profile-book-width); aspect-ratio: 1055 / 1150; margin: 0 auto; pointer-events: auto; }
+.profile-opening-stage .adventure-pocket-front { width: min(100%, calc(var(--profile-book-width) + 7rem)); min-height: 3.4rem; margin: -.35rem auto 0; padding: .6rem .9rem .75rem; grid-template-columns: auto minmax(0, 1fr); gap: .75rem; pointer-events: auto; }
+.profile-opening-stage .adventure-pocket-front::before { mask-image: linear-gradient(to bottom, #000 65%, transparent 100%); }
+.profile-opening-stage .adventure-pocket-tab { width: auto; transform: rotate(-2deg); background: #8b2e22; border: 1px solid #ba7354; padding: .3rem .45rem; border-radius: .15rem; box-shadow: 0 1px 3px #0009; }
+.profile-opening-stage .adventure-pocket-action { width: auto; transform: none; }
+.profile-opening-stage .adventure-pocket-label { position: static; display: block; inline-size: auto; block-size: auto; overflow: visible; clip-path: none; white-space: normal; font: 500 .875rem/1.4 system-ui,sans-serif; color: #ffdb9e; }
+.profile-opening-stage .adventure-pocket-tab .adventure-pocket-label { font-size: .75rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #fff3db; }
+.profile-opening-stage .adventure-pocket:hover .adventure-pocket-action { text-decoration: underline; text-underline-offset: .2em; }
+.profile-opening-stage .adventure-pocket:focus-visible { outline: 0; }
+.profile-opening-stage .adventure-pocket:focus-visible :is(.adventure-book-window,.adventure-pocket-front) { outline: 2px solid #8bdde8; outline-offset: 5px; }
+.profile-page { width: min(var(--opening-rail), calc(100% - 4rem)); margin: 1rem auto 2rem; }
+.profile-page .adventure-opening { display: block; }
+.profile-page .adventure-opening .profile-prompt { width: min(100%, 40rem); max-width: none; margin: 0 auto; padding: 1rem 1.15rem .65rem; gap: .7rem 1rem; }
+.profile-prompt .prompt-heading { font: 700 1.25rem/1.25 system-ui,sans-serif; color: #e2ecec; }
+.profile-prompt #prompt { font-size: 1rem; line-height: 1.5; padding: .5rem .75rem; }
+.profile-prompt .prompt-help { font-size: .875rem; line-height: 1.5; }
+.profile-prompt .copy-button:not([hidden]) { min-height: 2.75rem; padding: .45rem .7rem; font: 600 .875rem/1.4 system-ui,sans-serif; }
+.profile-prompt .prompt-footer { margin-inline: -1.15rem; padding-inline: 1.15rem; }
+.profile-prompt .prompt-openers:not([hidden]) { flex-direction: row; align-items: center; justify-content: space-between; gap: .6rem 1rem; flex-wrap: wrap; width: 100%; font-size: .875rem; }
+.profile-prompt .providers a { font-size: .875rem; padding-inline: .6rem; }
+.profile-explore { max-width: 40rem; margin: 1rem auto 2rem; padding: .6rem 1.15rem; }
+.profile-explore summary h2 { font: 600 1rem/1.4 system-ui,sans-serif; color: #8bdde8; }
+@media (max-width: 68.74rem) {
+ :root { --profile-book-width: min(36vw, 17.5rem); }
+ .profile-opening-stage { display: block; }
+ .profile-opening-stage .adventure-stage { margin-top: -1rem; }
+ .profile-kit-links { display: flex; justify-content: space-between; gap: 1rem 2rem; }
+ .profile-opening-stage > .profile-kit-recess { min-height: 7rem; }
+ .profile-kit-hermes { display: flex; }
+}
+@media (max-width: 43.74rem) {
+ :root { --profile-book-width: min(62vw, 15rem); }
+ .profile-global-header > .primary-nav,.profile-kit-links,.profile-opening-stage .adventure-stage,.profile-page { width: calc(100% - 2rem); }
+ .profile-global-header > .primary-nav { padding-block: .55rem; }
+ .primary-nav .primary-links { gap: .15rem .8rem; }
+ .primary-nav .primary-links a { min-height: 2.75rem; }
+ .primary-nav .page-share { margin-left: 0; }
+ .profile-kit-links { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: .8rem; padding-block: 1.1rem; }
+ .profile-kit-links > .profile-kit-link:first-child { grid-column: 1; }
+ .profile-kit-hermes { grid-column: 2; justify-self: stretch; }
+ .profile-kit-link strong { font-size: .9375rem; }
+ .profile-kit-hermes img { display: none; }
+ .profile-opening-stage > .profile-kit-recess { min-height: 8rem; }
+ .profile-page .adventure-opening .profile-prompt { grid-template-columns: minmax(0,1fr); padding: .9rem 1rem .6rem; }
+ .profile-prompt .prompt-heading { font-size: 1.125rem; }
+ .profile-prompt .copy-button:not([hidden]) { grid-row: auto; grid-column: 1; justify-self: stretch; justify-content: center; }
+ .profile-prompt .prompt-footer { margin-inline: -1rem; padding-inline: 1rem; }
+ .profile-prompt .prompt-openers:not([hidden]) { flex-direction: column; align-items: flex-start; }
+ .profile-explore { padding-inline: 1rem; }
+}
+@media (max-width: 23.74rem) {
+ .profile-kit-links { display: flex; flex-direction: column; align-items: stretch; gap: .4rem; }
+ .profile-kit-hermes { padding-top: .45rem; border-top: 1px solid #ae6c3e66; }
+ .profile-opening-stage > .profile-kit-recess { min-height: 10rem; }
+ .profile-opening-stage .adventure-pocket-front { padding-inline: .55rem; gap: .5rem; }
+}
+.profile-opening-stage .adventure-book-cover { transform: translateX(calc(var(--profile-book-width) * .015)) rotate(-4deg); }
+
+/* Latest explicit correction: light interior; independently sized jagged lips. */
+.profile-opening-stage > .profile-kit-recess {
+  min-height: 9rem;
+  overflow: visible;
+  background: #dcb88b url('./canyon-sandstone-wall.svg') center / 100% 100% no-repeat;
+}
+.profile-opening-stage > .profile-kit-recess::before {
+  z-index: 0; inset: 0 0 auto; height: 2.75rem;
+  background: url('./canyon-ceiling-jagged.svg') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 5px 3px #02061999);
+}
+.profile-opening-stage > .profile-kit-recess::after {
+  content: ""; position: absolute; z-index: 0; inset: auto 0 -1px; height: 2.75rem;
+  background: url('./canyon-floor-jagged.svg') center / 100% 100% no-repeat;
+  filter: drop-shadow(0 -2px 2px #02061944); pointer-events: none;
+}
+.profile-opening-stage .profile-kit-links { position: relative; z-index: 1; }
+.profile-kit-link, .profile-kit-label { color: #101426; text-shadow: none; }
+.profile-kit-link:hover, .profile-kit-link:hover strong, .profile-kit-link:focus-visible strong { color: #080e24; }
+.profile-kit-link:focus-visible { outline: 2px solid #101426; outline-offset: 5px; }
+@media (max-width: 43.74rem) {
+ .profile-opening-stage > .profile-kit-recess { min-height: 9.5rem; }
+ .profile-opening-stage > .profile-kit-recess::before, .profile-opening-stage > .profile-kit-recess::after { height: 2rem; }
+}
+@media (max-width: 23.74rem) {
+ .profile-opening-stage > .profile-kit-recess { min-height: 12rem; }
+}
+
+/* One responsive launcher panel; choices expand below the provider row. */
+.profile-prompt .prompt-footer { align-items: flex-end; gap: .5rem 1rem; padding-top: .65rem; }
+.profile-prompt .prompt-openers:not([hidden]) { width: auto; flex: 1 1 18rem; flex-direction: column; align-items: flex-start; gap: .3rem; padding: 0; }
+.profile-prompt .prompt-chooser-toggle { margin-left: auto; flex: 0 0 auto; min-height: 2.75rem; padding: .45rem 0 .45rem .5rem; border: 0; background: transparent; color: #8bdde8; font: 600 .875rem/1.4 system-ui,sans-serif; cursor: pointer; text-align: right; }
+.prompt-chooser-toggle span { display: inline-block; margin-left: .3rem; }
+.prompt-chooser-toggle[aria-expanded="true"] span { transform: rotate(180deg); }
+.profile-prompt .prompt-chooser-toggle:focus-visible { outline: 2px solid #8bdde8; outline-offset: 3px; }
+.profile-prompt .profile-explore { flex: 1 0 100%; width: 100%; max-width: none; min-width: 0; box-sizing: border-box; margin: .3rem 0 0; padding: .75rem 0 0; border: 0; border-top: 1px solid #394563; border-radius: 0; }
+.profile-prompt .profile-explore[hidden] { display: none; }
+.profile-prompt .profile-explore > p { margin: 0 0 .75rem; font: 400 .875rem/1.5 system-ui,sans-serif; }
+.profile-prompt .explore-grid { gap: .75rem 1rem; }
+.profile-prompt .explore-question { width: 100%; text-align: left; font: 400 .875rem/1.5 system-ui,sans-serif; overflow-wrap: anywhere; }
+.profile-prompt #reset-prompt { order: 3; }
+@media(max-width: 38rem) { .profile-prompt .explore-grid { grid-template-columns: minmax(0,1fr); } }
+
+
+.profile-prompt #reset-prompt:not([hidden]) { flex: 1 0 100%; text-align: right; justify-self: end; }
+/* Retain the agreed white cave typography against sandstone in shadow. */
+.profile-opening-stage > .profile-kit-recess {
+ background: linear-gradient(#33231866,#33231866), #dcb88b url('./canyon-sandstone-wall.svg') center / 100% 100% no-repeat;
+}
+.profile-kit-link, .profile-kit-label, .profile-kit-link strong,
+.profile-kit-link:hover, .profile-kit-link:hover strong, .profile-kit-link:focus-visible strong {
+ color: #fff9ed;
+ text-shadow: 0 1px 3px #21170fd9;
+}
+.profile-kit-link:focus-visible { outline-color: #fff9ed; }
+
+/* User correction: preserve the wide pocket and side-by-side desktop prompt. */
+.profile-opening-stage { display: block; }
+.profile-kit-links { display: flex; justify-content: space-between; gap: 2rem; }
+.profile-hero { position: relative; width: min(62.5rem,calc(100% - 4rem)); margin: -1rem auto 0; display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); align-items: center; gap: 2rem; padding-bottom: 4.5rem; }
+.profile-opening-stage .profile-hero .adventure-stage { width: 100%; margin: 0; position: static; }
+.profile-hero { --profile-book-width: min(36vw,26rem); }
+.profile-hero .adventure-book-window { margin-left: 1.5rem; }
+.profile-opening-stage .profile-hero .adventure-pocket-front { position: absolute; bottom: 0; left: 0; width: 100%; min-height: 4.5rem; margin: 0; padding: .75rem 1.5rem; display: flex; justify-content: flex-start; align-items: flex-start; gap: 1rem; box-sizing: border-box; }
+.profile-hero .profile-prompt { width: 100%; min-width: 0; box-sizing: border-box; margin: 0; padding: 1rem; gap: .7rem; align-self: center; }
+.profile-hero .profile-prompt .prompt-heading { font-size: 1rem; }
+.profile-hero .profile-prompt .prompt-footer { margin-inline: -1rem; padding-inline: 1rem; }
+.profile-hero .profile-prompt .prompt-openers:not([hidden]) { flex-basis: 15rem; }
+.profile-page .adventure-opening:empty { display: none; }
+@media(max-width: 58rem) {
+ .profile-hero { grid-template-columns: minmax(0,1fr); width: min(40rem,calc(100% - 2rem)); gap: 1rem; padding-bottom: 0; }
+ .profile-hero { --profile-book-width: min(62vw,20rem); }
+ .profile-hero .adventure-book-window { margin-inline: auto; }
+ .profile-hero .adventure-stage { padding-bottom: 4.5rem; position: relative !important; }
+ .profile-hero .profile-prompt { margin-top: .25rem; }
+}
+@media(min-width:58.01rem) {
+ .profile-opening-stage .profile-hero .adventure-pocket { position: static; }
+}
+.profile-hero .profile-prompt .prompt-openers:not([hidden]) { flex: 1 1 18rem; min-width: min(100%,19rem); }
+.profile-hero .profile-prompt .providers { display: flex; flex-wrap: wrap; }
+/* Reconcile sandstone warmth with the accepted painted, luminous cave. */
+.profile-opening-stage > .profile-kit-recess {
+ background-color: #64321b;
+ background-image: radial-gradient(ellipse at 50% 105%, #ffc34b22 0%, #e7861c0a 32%, #130f2444 80%), url('./canyon-recess-warm-wall.webp');
+ background-position: center, center;
+ background-size: 100% 100%, 100% auto;
+ background-repeat: no-repeat;
+}
+/* One shared outer alignment for nav, cave links and opening composition. */
+:root { --opening-rail: 62.5rem; }
+.profile-global-header > .primary-nav,
+.profile-kit-links,
+.profile-hero,
+.profile-page { width: min(var(--opening-rail),calc(100% - 4rem)); margin-inline: auto; }
+@media(max-width:58rem) {
+ .profile-global-header > .primary-nav,
+ .profile-kit-links,
+ .profile-hero,
+ .profile-page { width: calc(100% - 2rem); }
+ .profile-hero { max-width: none; }
+}
+.profile-hero .profile-prompt { max-width: none; }
+@media(max-width:58rem) {
+ .profile-opening-stage .profile-hero .adventure-stage { padding-bottom: 0; }
+ .profile-opening-stage .profile-hero .adventure-pocket-front { position: relative; bottom: auto; left: auto; margin-top: -.35rem; min-height: 3.75rem; padding: .65rem .8rem; gap: .6rem; }
+ .profile-opening-stage .profile-hero .adventure-pocket-tab { flex: 0 0 auto; }
+ .profile-opening-stage .profile-hero .adventure-pocket-tab .adventure-pocket-label { white-space: nowrap; }
+}
+
+/* Simplified prompt: instruction first, copy action below, then AI controls. */
+.profile-hero .profile-prompt { display: flex; flex-direction: column; align-items: stretch; }
+.profile-hero .profile-prompt .prompt-heading.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.profile-hero .profile-prompt #prompt { margin: 0; }
+.profile-hero .profile-prompt .copy-button:not([hidden]) { position: static; align-self: flex-start; width: auto; margin: 0; }
+.profile-hero .profile-prompt .prompt-footer { margin-top: .25rem; padding-top: .75rem; }
+.profile-hero .profile-prompt .prompt-openers:not([hidden]) { padding: 0; }
+.profile-global-header .primary-brand { line-height: 1.4; }
+@media(max-width:43.74rem) { .profile-global-header .primary-brand { font-size: .9375rem; } }
+
+.profile-pack-panel .profile-pack-message { display: none; }
+
+/* A recessed route from the floor opening, behind the two foreground objects. */
+.profile-hero { isolation: isolate; }
+.cave-descending-fissure { position: absolute; z-index: -1; pointer-events: none; top: -.6rem; bottom: 2rem; left: calc(50% - 1.8rem); width: 4rem; background: url('./cave-descending-fissure.svg') center / 100% 100% no-repeat; }
+.profile-hero .profile-prompt { background: #141c37; }
+@media(max-width:58rem) {
+ .cave-descending-fissure { top: -.9rem; bottom: auto; left: calc(50% - 1.5rem); width: 3rem; height: 8rem; }
+}
+
+/* Compact actions: copy plus named, accessible provider icons in one row. */
+.profile-hero .profile-prompt .prompt-footer { border-top: 0; margin: 0; padding: 0; gap: .35rem; }
+.profile-hero .profile-prompt .prompt-openers:not([hidden]) { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; flex: 1 0 100%; min-width: 0; gap: .5rem; }
+.profile-hero .profile-prompt .providers { gap: .35rem; flex-wrap: nowrap; }
+.profile-hero .profile-prompt .providers a { width: 2.75rem; height: 2.75rem; min-width: 2.75rem; padding: 0; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; }
+.profile-hero .profile-prompt .providers a span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.profile-hero .profile-prompt .providers img { width: 1.35rem; height: 1.35rem; }
+.profile-hero .profile-prompt .prompt-chooser-toggle { margin-left: auto; }
+.profile-hero .profile-prompt #prompt { font-size: 1.0625rem; line-height: 1.55; padding: .7rem .8rem; }
+.profile-hero .profile-prompt { gap: .7rem; padding-bottom: .65rem; }
+
+/* Rejected narrow zigzag: replaced in the next complete cave composition. */
+.cave-descending-fissure { display: none; }
+
+/* Full-page illustration study; native document flow and all controls retained. */
+body { position: relative; isolation: isolate; }
+.cave-journey-study { position: absolute; inset: 0 0 auto; z-index: -1; pointer-events: none; overflow: hidden; }
+.cave-journey-study svg { display: block; max-width: 100%; }
+
+/* Banner-led compact prompt, with a separate wide sheet of choices. */
+.profile-hero .profile-prompt .chatbox-banner { position: static; width: auto; height: auto; margin: -1rem -1rem .1rem; padding: .85rem 1rem; background: #d7ed21; color: #0b1029; font: 800 1.4rem/1.15 Impact,'Arial Narrow',system-ui,sans-serif; letter-spacing: .01em; }
+.prompt-sheet { box-sizing: border-box; width: min(66rem,calc(100vw - 4rem)); max-width: none; max-height: calc(100dvh - 4rem); margin: 2rem 2rem 2rem auto; padding: 0 1.5rem 1.5rem; border: 1px solid #667496; border-radius: .3rem; background: #141c37; color: #e2ecec; overflow-y: auto; overscroll-behavior: contain; }
+.prompt-sheet:not([open]) { display: none; }
+.prompt-sheet[open] { display: block; animation: unroll-prompt-sheet .18s ease-out; }
+.prompt-sheet::backdrop { background: #020619a8; }
+.prompt-sheet-header { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin: 0 -1.5rem 1rem; padding: 1rem 1.5rem; background: #141c37; border-bottom: 1px solid #394563; }
+.prompt-sheet-header h2 { margin: 0; font: 700 1.5rem/1.2 system-ui,sans-serif; color: #8bdde8; }
+.prompt-sheet-close { min-height: 2.75rem; padding: .5rem .8rem; border: 1px solid #6e829d; border-radius: .25rem; background: #0b1029; color: #e2ecec; font: 600 .9rem/1.4 system-ui,sans-serif; cursor: pointer; }
+.prompt-sheet-close span { margin-left: .5rem; font-size: 1.2rem; }
+.prompt-sheet .explore-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.25rem 1.5rem; }
+.prompt-sheet .explore-grid h3 { font: 700 1rem/1.4 system-ui,sans-serif; }
+.prompt-sheet .explore-question { width: 100%; text-align: left; font: 400 1rem/1.5 system-ui,sans-serif; overflow-wrap: anywhere; }
+.prompt-sheet > p { font: 400 .9375rem/1.5 system-ui,sans-serif; }
+@keyframes unroll-prompt-sheet { from {opacity:0; transform:translateY(-12px)} to {opacity:1; transform:translateY(0)} }
+@media(max-width:58rem) { .prompt-sheet .explore-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:38rem) { .prompt-sheet { width: calc(100vw - 1.5rem); max-height: calc(100dvh - 1.5rem); margin: .75rem; padding-inline: 1rem; } .prompt-sheet-header { margin-inline:-1rem; padding-inline:1rem; } .prompt-sheet .explore-grid { grid-template-columns:minmax(0,1fr); } }
+@media(prefers-reduced-motion:reduce) { .prompt-sheet[open] { animation: none; } }
+
+.prompt-sheet-close { white-space: nowrap; flex-shrink: 0; }
+
+/* Gauntlet refinement: a quiet title and two compact action rows. */
+.profile-hero .profile-prompt .chatbox-banner { margin: -1rem -1rem .1rem; padding: .7rem 1rem; border-bottom: 1px solid #394563; border-left: 3px solid #8bdde8; background: #17223c; color: #edf5f6; font: 700 1.0625rem/1.3 system-ui,sans-serif; letter-spacing: 0; }
+.profile-hero .profile-prompt .prompt-footer { align-items: center; column-gap: .75rem; row-gap: .25rem; }
+.profile-hero .profile-prompt .prompt-chooser-toggle { padding-block: .3rem; min-height: 2.75rem; }
+.profile-hero .profile-prompt #reset-prompt:not([hidden]) { order: 0; flex: 0 1 auto; margin: 0; min-height: 2.75rem; padding: .3rem 0; font: 400 .875rem/1.4 system-ui,sans-serif; }
+.profile-hero .profile-prompt #copy-status { margin: 0; font-size: .875rem; line-height: 1.4; }
+.profile-hero .profile-prompt #copy-status:empty { display: none; }
+
+/* The central mouth interrupts the nav floor; it is not a second opening below it. */
+.profile-opening-stage > .profile-kit-recess::after { mask-image: linear-gradient(to right,#000 0%,#000 46%,transparent 49%,transparent 51%,#000 54%,#000 100%); }
+
+/* Shared structural axes: equal content tracks separated by the entrance gutter. */
+.profile-hero { --cave-gutter: clamp(3.5rem,6vw,5rem); grid-template-columns: minmax(0,1fr) var(--cave-gutter) minmax(0,1fr); column-gap: 0; }
+.profile-hero > .adventure-stage { grid-area: 1 / 1; }
+.profile-hero > .profile-prompt { grid-area: 1 / 3; }
+.cave-anchor { grid-area: 1 / 2; align-self: start; width: 100%; height: 1px; pointer-events: none; }
+.profile-hero .adventure-book-window { margin-left: auto; margin-right: 0; }
+.profile-opening-stage > .profile-kit-recess::after { mask-image: none; }
+.prompt-fallback { flex: 1 0 100%; font: 400 .875rem/1.5 system-ui,sans-serif; }
+.prompt-fallback summary { padding: .6rem 0; text-align: right; cursor: pointer; }
+.prompt-fallback ul { list-style: none; padding: 0; }
+.prompt-fallback a { display: block; padding: .6rem 0; }
+@media(max-width:58rem) {
+ .profile-hero { grid-template-columns: minmax(0,1fr); }
+ .profile-hero > .adventure-stage,.profile-hero > .profile-prompt { grid-area: auto; }
+ .cave-anchor { position: absolute; top: 0; left: 50%; width: 1px; height: 1px; }
+ .profile-hero .adventure-book-window { margin-inline: auto; }
+}
+
+.keep-together { white-space: nowrap; }
+@media(max-width:58rem) { .cave-anchor { grid-area: auto; } }

@@ -1,0 +1,32 @@
+/* P6 recessed nav: the approved painting owns its blue edges and warm far wall. */
+.profile-opening-stage > .profile-kit-recess,
+body.unified-cave-ready .profile-opening-stage > .profile-kit-recess {
+ min-height:9rem;
+ background-color:#0b1029;
+ background-image:url('./canyon-recess-warm-wall.webp');
+ background-position:center;
+ background-size:100% 100%;
+ background-repeat:no-repeat;
+ box-shadow:none;
+}
+.profile-opening-stage > .profile-kit-recess::before,
+.profile-opening-stage > .profile-kit-recess::after { display:none; }
+.profile-opening-stage .profile-kit-links { position:relative;z-index:1;transform:translateY(.3rem); }
+.profile-opening-stage .profile-kit-label { color:#f2cb89;font-weight:500;text-shadow:0 1px 3px #000b; }
+.profile-opening-stage .profile-kit-link strong,
+.profile-opening-stage .profile-kit-link:hover strong { color:#fff9ed; }
+.profile-global-header > .primary-nav { position:relative;z-index:2;background:#0b1029; }
+@media(max-width:58rem) {
+ .profile-opening-stage > .profile-kit-recess,
+ body.unified-cave-ready .profile-opening-stage > .profile-kit-recess { min-height:9.5rem; }
+ .profile-opening-stage .profile-kit-links { transform:translateY(.2rem); }
+}
+@media(max-width:23.74rem) {
+ .profile-opening-stage > .profile-kit-recess,
+ body.unified-cave-ready .profile-opening-stage > .profile-kit-recess { min-height:10rem; }
+ .profile-opening-stage .profile-kit-links { gap:.85rem; }
+}
+
+/* A small fracture under the nav, fading before the prompt title. */
+.nav-fissure-hint { position:absolute;z-index:0;pointer-events:none;top:calc(100% - 26px);left:50%;transform:translateX(-50%);width:clamp(180px,30vw,360px);height:140px;overflow:visible; }
+@media(max-width:58rem) { .nav-fissure-hint { width:200px;height:100px;top:calc(100% - 18px); } }

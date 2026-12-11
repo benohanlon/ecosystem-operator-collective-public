@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="260" viewBox="0 0 1800 260" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#c99b69"/><stop offset=".42" stop-color="#e8c79b"/><stop offset=".8" stop-color="#dcb07d"/><stop offset="1" stop-color="#bc8856"/></linearGradient>
+ <radialGradient id="light" cx=".5" cy=".9" r=".65"><stop stop-color="#ffe4ab" stop-opacity=".55"/><stop offset="1" stop-color="#ffdc9b" stop-opacity="0"/></radialGradient>
+ <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".55 .8" numOctaves="3" seed="28" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".13"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+</defs>
+<g filter="url(#grain)"><path fill="url(#stone)" d="M0 0H1800V260H0Z"/>
+<g fill="none" stroke-linecap="round">
+ <path stroke="#a77b52" opacity=".18" stroke-width="15" d="M-30 38Q210 70 450 45T960 60T1480 38T1830 49"/>
+ <path stroke="#fff0cf" opacity=".28" stroke-width="4" d="M-30 55Q210 86 450 61T960 76T1480 54T1830 65"/>
+ <path stroke="#b18b63" opacity=".2" stroke-width="6" d="M-40 104Q230 124 470 98T980 111T1490 93T1840 110"/>
+ <path stroke="#f5dab3" opacity=".5" stroke-width="13" d="M-40 117Q230 137 470 111T980 124T1490 106T1840 123"/>
+ <path stroke="#a97546" opacity=".17" stroke-width="9" d="M-30 170Q200 185 490 157T1020 176T1550 158T1830 173"/>
+ <path stroke="#fff1d2" opacity=".25" stroke-width="3" d="M-30 178Q200 193 490 165T1020 184T1550 166T1830 181"/>
+ <path stroke="#936945" opacity=".14" stroke-width="16" d="M-20 234Q250 215 510 230T1060 216T1540 228T1820 211"/>
+</g><path fill="url(#light)" d="M0 0H1800V260H0Z"/></g></svg>

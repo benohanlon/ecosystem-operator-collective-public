@@ -84,14 +84,14 @@ function firstQuestion(area) {
   if (!question) throw new Error('Missing contextual exploration route: ' + area);
   return question;
 }
-const exploration = '<details class="profile-explore" id="explore">\n' +
-  '<summary><h2>Choose a prompt</h2></summary>\n' +
+const exploration = '<dialog class="profile-explore prompt-sheet" id="explore" aria-labelledby="prompt-sheet-title">\n' +
+  '<header class="prompt-sheet-header"><h2 id="prompt-sheet-title">Choose a prompt</h2><button type="button" class="prompt-sheet-close" data-close-prompts autofocus>Close <span aria-hidden="true">×</span></button></header>\n\n' +
   '<p data-explore-help>These questions link to their sources. You can also copy one into your AI with the profile, or ask your own.</p>\n' +
   '<div class="explore-grid">\n' + questionGroups.map(({ title, questions }) => {
     const id = 'explore-' + title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
     return '<section aria-labelledby="' + id + '"><h3 id="' + id + '">' + escapeHtml(title) + '</h3>\n<ul>\n' +
       questions.map(question => '<li>' + questionControl(question) + '</li>').join('\n') + '\n</ul></section>';
-  }).join('\n') + '\n</div>\n</details>\n';
+  }).join('\n') + '\n</div>\n\n</dialog>\n';
 
 function mirror(source, region, content) {
   const start = '<!-- begin quickstart ' + region + ' -->';
