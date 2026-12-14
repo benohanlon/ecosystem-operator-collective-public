@@ -73,12 +73,14 @@ footer { margin-top: 1.8rem; color: #415a7c }
   address { gap: .16rem 1rem }
 }
 @media screen and (max-width: 31rem) {
-  nav { font-size: .97rem; gap: .4rem; padding: 0 .9rem }
+  nav { font-size: .97rem; gap: .9rem; padding: 0 .9rem }
   .download { padding-inline: .75rem }
-  .brief { display: none }
+  nav a { white-space: nowrap }
   address { display: grid }
 }
-@media screen and (max-width: 22rem) {
+@media screen and (max-width: 23.75rem) {
+  nav { padding-inline: .65rem; font-size: .9rem; flex-wrap: wrap; gap: .25rem .6rem }
+  .download { padding-inline: .55rem }
   nav svg,.home span { display: none }
 }
 @page { size: A4; margin: 30pt 38pt 18pt }

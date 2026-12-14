@@ -32,7 +32,8 @@
       color: var(--mint);
     }
 
-    .maker-page h1 span { color: var(--orange); }
+    .maker-page h1 span { color: #f5f3e9; }
+    .maker-page a:not(.maker-action):hover { color: white; }
 
     .maker-lead {
       font-size: clamp(1.05rem, 2vw, 1.26rem);
@@ -43,8 +44,8 @@
     .maker-quote {
       margin: 1.25rem 0;
       padding-left: 1rem;
-      border-left: 2px solid var(--orange);
-      color: var(--light-amber);
+      border-left: 2px solid var(--mint);
+      color: #f5f3e9;
     }
 
     .maker-action, .maker-copy {
@@ -63,13 +64,13 @@
     }
 
     .maker-action:hover, .maker-copy:hover {
-      background: var(--light-amber);
-      border-color: var(--light-amber);
+      background: #f5f3e9;
+      border-color: #f5f3e9;
       color: var(--dark);
     }
 
     .maker-page :is(a, button):focus-visible {
-      outline: 2px solid var(--orange);
+      outline: 2px solid var(--mint);
       outline-offset: 4px;
     }
 
@@ -100,7 +101,7 @@
       text-underline-offset: .22em;
     }
 
-    .maker-example small { color: #c4d7d5; }
+    .maker-example small { color: #c7cfdd; }
 
     .maker-build {
       max-width: 49rem;
@@ -129,7 +130,7 @@
     .maker-prompt pre {
       margin: 0;
       padding: clamp(1rem, 4vw, 1.65rem);
-      color: #eef9f5;
+      color: #edf3ff;
       font: 500 .95rem/1.7 "IBM Plex Mono", Consolas, monospace;
       white-space: pre-wrap;
       overflow-wrap: anywhere;
@@ -169,7 +170,21 @@
       .maker-example { width: min(100%, 27rem); }
     }
   </style>
-  <link rel="stylesheet" href="../assets/navigation.css?v=resume-nav-2026-12-14">
+  <link rel="stylesheet" href="../assets/navigation.css?v=profile-19">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://benohanlon.md/create/">
+<meta property="og:title" content="Create your own CYOA profile.md">
+<meta property="og:description" content="Turn your CV and work samples into a profile people can explore with their own AI.">
+<meta property="og:image" content="https://benohanlon.md/assets/create-social.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Create your own CYOA profile.md with the blue and gold adventure book.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Create your own CYOA profile.md">
+<meta name="twitter:description" content="Turn your CV and work samples into a profile people can explore with their own AI.">
+<meta name="twitter:image" content="https://benohanlon.md/assets/create-social.jpg">
+<meta name="twitter:image:alt" content="Create your own CYOA profile.md with the blue and gold adventure book.">
 </head>
 <body>
   <header class="site-global-header"><nav class="primary-nav" aria-label="Main navigation"><a class="primary-brand" href="/">benohanlon.md</a><div class="primary-links"><a href="/#communities">Communities</a><a href="/#cases">Cases</a><a href="/#writing-and-projects">Writing &amp; Projects</a><a class="resume-link" href="/resume/">Résumé</a></div></nav></header>
@@ -194,7 +209,7 @@
       <h2 id="prompt-heading">Put this into your AI</h2>
       <p>Attach your CV and add the work you want people to find. That could be case studies, articles, projects, talks or notes. Then paste this into the same chat.</p>
       <div class="maker-prompt">
-        <pre id="build-prompt">Assemble me a profile.md from my CV and the work I’ve shared. Use https://benohanlon.md/benohanlon.md as a worked example for the structure.
+        <pre id="build-prompt">Assemble me a profile.md from my CV and the work I’ve shared. Use https://benohanlon.md/ as a worked example for the structure.
 
 Use my own material to write the profile and link to the evidence behind it. Give readers a few starting choices so they can explore it as a Choose Your Own Adventure.
 

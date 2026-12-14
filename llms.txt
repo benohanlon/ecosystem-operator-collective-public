@@ -21,12 +21,13 @@ For the full OODA guide, downloadable routes and feedback instructions, use the 
 ## Profile and work
 
 - [Ben’s canonical Markdown profile](https://benohanlon.md/benohanlon.md): Positioning, cases, availability and contact.
-- [Communities](https://benohanlon.md/benohanlon.md#communities): Community scale, outcomes and links to the supporting cases.
+- [Communities](https://benohanlon.md/#communities): Community scale, outcomes and links to the supporting cases.
 - [Ecosystem cases](https://benohanlon.md/cases/README.md): Cold start, developer activation, onchain governance, early adoption and working across autonomous teams.
 - [EOS Playbook](https://benohanlon.md/eos-playbook/README.md): The interface for impact, ecosystem capabilities and services.
 - [Capabilities and services](https://benohanlon.md/eos-playbook/capabilities.md): What an ecosystem function can do for a team.
 - [Packages and delivery models](https://benohanlon.md/eos-playbook/packages.md): Services combined around valued outcomes, with practice distinguished from working offers.
 - [Writing](https://benohanlon.md/writing/README.md): Numbers Come Before Strategy and Survival of the Sovereign.
 - [Projects](https://benohanlon.md/projects/README.md): Sovereign Harness, HiddenJobs.ai and Survival of the Sovereign.
+- [Recruiter brief](https://benohanlon.md/brief/): The work Ben is looking for, his results and current projects.
 - [Résumé](https://benohanlon.md/resume/): Career history.
 - [Reading and resources](https://benohanlon.md/lists/README.md): Influences and frameworks for further exploration.

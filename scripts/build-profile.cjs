@@ -175,6 +175,13 @@ const source = read('index.html');
 let updated = replaceGenerated(source, 'introduction', introduction);
 updated = replaceGenerated(updated, 'role', markdown.parse(role).replace('<p>', '<p class="hero-role">'));
 updated = replaceGenerated(updated, 'prompt', prompt);
+// Keep the no-script menu in step with the same questions and sources.
+const fallback = questionGroups.flatMap(group => group.questions).map(({question, source}) => {
+  const href = source === profileOrigin + '/' ? '#ben-o-hanlon' : source;
+  return '<li><a href="' + escapeHtml(href) + '">' + escapeHtml(question) + '</a></li>';
+}).join('');
+updated = replaceGenerated(updated, 'fallback',
+  '<details class="prompt-fallback"><summary>Choose a prompt</summary><ul>' + fallback + '</ul></details>');
 const workWithQuestions = work.replace('</tbody></table>', '</tbody></table>\n<p class="context-question">' +
   questionControl(firstQuestion('Work and communities'), 'Use a question about these communities', false) + '</p>');
 updated = replaceGenerated(updated, 'profile', workWithQuestions);

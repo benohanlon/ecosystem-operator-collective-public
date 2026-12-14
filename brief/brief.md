@@ -1,8 +1,8 @@
-# Deep tech recruiter brief
+# Ben O’Hanlon · Deep tech recruiter brief
 
 Growth, adoption and developer marketing
 
-Currently launching stablecoin infrastructure and real-world assets (RWAs) backed by private credit on Ethereum with RealFi.
+At RealFi, I led community and partner activation from testnet through the Cardano mainnet launch. I’m now launching stablecoin infrastructure and real-world assets (RWAs) backed by private credit on Ethereum.
 
 ## Scope
 
@@ -42,7 +42,7 @@ I’m active in AI Builders Liverpool and the Nous Research Hermes community.
 
 ## Links
 
-- [Read my resume](https://benohanlon.md/resume/) or [download the PDF](https://benohanlon.md/resume.pdf)
+- [Read my résumé](https://benohanlon.md/resume/) or [download the PDF](https://benohanlon.md/resume.pdf)
 
 - Email: [benohanlon@pm.me](mailto:benohanlon@pm.me)
 

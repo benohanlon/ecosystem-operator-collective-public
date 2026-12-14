@@ -47,7 +47,7 @@
     ? '3 · Worked example' : demoRoutes[location.pathname];
   const events = new Set([
     'lcr_demo_qr_visit',
-    '$pageview', 'cyoa_starter_click', 'adventure_entry',
+    '$pageview', 'cyoa_starter_click', 'hermes_marketplace_click', 'adventure_entry',
     'prompt_copy', 'substack_signup_click', 'substack_updates_preferences_click'
   ]);
 
