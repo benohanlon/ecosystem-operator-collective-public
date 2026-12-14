@@ -299,3 +299,16 @@
  .profile-refined .study-opening .profile-prompt .chatbox-banner{font-size:22px;line-height:1.12}
  .profile-refined .study-opening .profile-prompt .copy-button:not([hidden]){padding-inline:10px}
 }
+
+.profile-refined .study-links>a.resume-link{padding-inline:14px;border:1px solid #8bdde891;border-radius:8px;color:var(--cyan)}
+.profile-refined .study-links>a.resume-link:hover{background:#8bdde817;text-decoration:none}
+/* Keep the résumé beside the brand and Share on narrow screens. */
+@media(max-width:740px){
+ .profile-refined .study-nav{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding:10px 0 6px}
+ .profile-refined .study-brand{display:flex;align-items:center;min-height:44px;width:fit-content;padding:0;font-size:clamp(18px,5.8vw,23px)}
+ .profile-refined .study-links{justify-content:flex-start}
+ .profile-refined .study-links>a.resume-link{position:absolute;top:10px;right:52px;padding-inline:10px}
+ .profile-refined .page-share{position:absolute;top:10px;right:0}
+ .profile-refined .page-share button:not([hidden]){width:44px;justify-content:center}
+ .profile-refined .share-label{display:none}
+}

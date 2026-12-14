@@ -58,3 +58,12 @@
   .profile-kit-hermes img { display: none; }
 }
 .marketplace-name { white-space: nowrap; }
+:is(.site-header,.site-global-header) .primary-links{align-items:center}
+:is(.site-header,.site-global-header) .primary-links a.resume-link{display:inline-flex;align-items:center;min-height:44px;padding-inline:14px;border:1px solid #ffdb9e91;border-radius:8px}
+:is(.site-header,.site-global-header) .primary-links a.resume-link:hover{background:#ffdb9e17;text-decoration:none}
+@media(max-width:44rem){
+ :is(.site-header,.site-global-header) .primary-nav{position:relative;gap:2px}
+ :is(.site-header,.site-global-header) a.primary-brand,:is(.site-header,.site-global-header) .primary-links a{display:inline-flex;align-items:center;min-height:44px}
+ :is(.site-header,.site-global-header) .primary-links a.resume-link{position:absolute;top:.65rem;right:.3rem}
+}
+@media(max-width:355px){:is(.site-header,.site-global-header) .primary-links{font-size:13px;column-gap:.65rem}}
