@@ -18,22 +18,23 @@
 * { box-sizing: border-box }
 body,h1,h2,h3,p,ul { margin: 0 }
 body {
-  background: #062725;
-  color: #182825;
+  background: #0b1029;
+  color: #18243b;
   font: 1.1125rem/1.48 Source, "Segoe UI", sans-serif;
   padding: 0 1rem 3rem;
 }
 a { color: #12659c; text-decoration-thickness: 1px; text-underline-offset: .17em }
 a:hover { text-decoration-thickness: 2px }
-a:focus-visible { outline: 3px solid #c78225; outline-offset: 4px }
+a:focus-visible { outline: 3px solid #12659c; outline-offset: 4px }
+nav a:focus-visible { outline-color: #f4bd57 }
 nav,main { margin-inline: auto; max-width: 59rem }
 nav { display: flex; align-items: center; gap: 1.6rem; min-height: 4.6rem; font-size: 1rem }
 nav a { color: #fff; text-decoration: none; padding-block: .6rem }
 nav a:hover { text-decoration: underline }
-.home { margin-right: auto; font-weight: 600; display: flex; align-items: center; gap: .5rem }
+.home { color: #8bdde8; margin-right: auto; font-weight: 600; display: flex; align-items: center; gap: .5rem }
 .download {
-  background: #f2e7cf;
-  color: #062725;
+  background: #8bdde8;
+  color: #0b1029;
   font-weight: 600;
   display: inline-flex;
   gap: .5rem;
@@ -42,11 +43,11 @@ nav a:hover { text-decoration: underline }
   border-radius: .3rem;
 }
 .download:hover { background: white; text-decoration: none }
-main { background: #fff; padding: clamp(1.5rem,6vw,4rem); box-shadow: 0 1rem 2.75rem #00181555 }
-h1,h2,h3 { color: #0d211e; line-height: 1.15 }
+main { background: #fff; padding: clamp(1.5rem,6vw,4rem); box-shadow: 0 1rem 2.75rem #03061955 }
+h1,h2,h3 { color: #0b1029; line-height: 1.15 }
 h1 { font-size: clamp(2.5rem,5vw,3rem) }
 .headline { font-size: 1.36rem; font-weight: 600; margin-top: .32rem; line-height: 1.28 }
-.headline span:first-child { color: #75928c; margin-inline: .1em }
+.headline span:first-child { color: #788ca8; margin-inline: .1em }
 address { display: flex; flex-wrap: wrap; gap: .15rem 1.25rem; font-size: .97rem; font-style: normal; margin-top: .85rem }
 h2 { font-weight: 400; font-size: 1.68rem; margin: 1.8rem 0 .85rem; padding-bottom: .35rem; border-bottom: 1px solid }
 h3 { font-size: 1.22rem }
@@ -54,12 +55,12 @@ strong,h1,h3 { font-weight: 600 }
 p+p,ul { margin-top: .66em }
 ul { padding-left: 1.35em }
 li+li { margin-top: .36em }
-li::marker { color: #385f56 }
+li::marker { color: #375780 }
 article { display: grid; grid-template-columns: 22% 1fr; align-items: start; gap: .3rem }
-article+article { border-top: 1px solid #d8e2e0; padding-top: 1.3rem; margin-top: 1.4rem }
-.period { color: #41605a; font-size: 1rem; font-variant-numeric: tabular-nums; font-weight: 600 }
+article+article { border-top: 1px solid #d8e1ef; padding-top: 1.3rem; margin-top: 1.4rem }
+.period { color: #415a7c; font-size: 1rem; font-variant-numeric: tabular-nums; font-weight: 600 }
 .employer { margin-top: .2rem }
-footer { margin-top: 1.8rem; color: #41605a }
+footer { margin-top: 1.8rem; color: #415a7c }
 @media screen and (max-width: 46rem) {
   body { padding: 0; font-size: 1.0625rem }
   main { padding: 2rem clamp(1.2rem,5.4vw,2.5rem) }
