@@ -4,7 +4,7 @@
 
 An independent consultancy led by Ben O’Hanlon. We help projects grow by working out what their team should own, what it can do with partners, and what others in the ecosystem can learn to run for themselves.
 
-**[Read benohanlon.md](benohanlon.md)** · [Download the Markdown](https://raw.githubusercontent.com/benohanlon/ecosystem-operator-collective-public/main/benohanlon.md) · [Résumé](https://my.visualcv.com/growth/)
+**[Read benohanlon.md](benohanlon.md)** · [Download the Markdown](https://raw.githubusercontent.com/benohanlon/ecosystem-operator-collective-public/main/benohanlon.md) · [Résumé](https://benohanlon.md/resume/)
 
 - [Cases](cases/README.md) · How we’ve approached growth, adoption and distribution.
 - [EOS Playbook](eos-playbook/README.md) · How ecosystem capabilities, services and packages fit together.
@@ -25,6 +25,14 @@ Each waypoint has a short source-selection paragraph and a list of linked exampl
 See [LICENSE](LICENSE) for the files covered by MIT and the scope of the grant.
 
 All rights reserved for original writing by Ben O’Hanlon unless an item expressly states a different licence. See the [writing rights notice](writing/README.md#rights).
+
+## Maintain the résumé
+
+Edit the approved wording once in [resume/index.html](resume/index.html). The public page is [benohanlon.md/resume/](https://benohanlon.md/resume/). Its download button links to [resume.pdf](resume.pdf). Both work without a live rendering service. Keep role-specific variants and private recruitment notes outside this site.
+
+Run `node scripts/build-resume.cjs` with Playwright and Chromium, then `python scripts/check-resume.py` with pypdf. The build can use a local Chromium browser via `CHROME_PATH`. Review both A4 pages and a narrow screen before publishing the HTML, styles, local fonts and PDF together. The check compares the words in reading order and link destinations. It cannot confirm how a recruitment platform will populate a form.
+
+The print layout starts the second page at the article marked `new-page`. Revisit that break after substantial edits. Source Sans Pro is distributed with its [font licence](resume/fonts/LICENSE.txt).
 
 ## Maintain the recruiter brief
 

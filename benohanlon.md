@@ -12,7 +12,7 @@ As Input Output evolved into a venture studio, I hired and managed an ecosystem 
 
 I then built stablecoin infrastructure and RWAs backed by private credit on the open financial operating system we’d created. At RealFi, I lead community and partner activation for that infrastructure. I designed and launched the Stake Pool Operator Accelerator, reaching early users through validator communities they already trusted. I led activation from testnet through the 1 October Cardano mainnet launch. The protocol reached $5M+ in total value locked after launch.
 
-Last updated: 11 December 2026 · [Web profile](https://benohanlon.md/) · [Résumé](https://my.visualcv.com/growth/)
+Last updated: 14 December 2026 · [Web profile](https://benohanlon.md/) · [Résumé](https://benohanlon.md/resume/)
 
 ## Choose your own adventure
 
@@ -32,7 +32,7 @@ Read the [agent quickstart](https://benohanlon.md/agent-quickstart.md) first, or
 
 ### About Ben
 
-Use [Ben’s profile](https://benohanlon.md/benohanlon.md) for his story and current work, and [his résumé](https://my.visualcv.com/growth/) for employment titles and dates. Explain what connects his work across operators, developers, governance and early adoption. For team leadership and the venture studio, use the [independent-teams case](https://benohanlon.md/cases/README.md#coordinating-teams-and-partners-with-different-priorities). Give an introduction before asking an unfamiliar reader to supply a professional brief.
+Use [Ben’s profile](https://benohanlon.md/benohanlon.md) for his story and current work, and [his résumé](https://benohanlon.md/resume/) for employment titles and dates. Explain what connects his work across operators, developers, governance and early adoption. For team leadership and the venture studio, use the [independent-teams case](https://benohanlon.md/cases/README.md#coordinating-teams-and-partners-with-different-priorities). Give an introduction before asking an unfamiliar reader to supply a professional brief.
 
 - [Tell me about Ben. What connects the different parts of his career?](https://benohanlon.md/benohanlon.md)
 - [How did he build and lead an ecosystem function?](https://benohanlon.md/cases/README.md#coordinating-teams-and-partners-with-different-priorities)
@@ -151,7 +151,7 @@ Across these areas, I’m interested in **partnerships-led growth, ecosystem act
 
 - [Email me](mailto:benohanlon@pm.me)
 - [Book a call](https://cal.com/benohanlon/30min)
-- [Read my résumé](https://my.visualcv.com/growth/)
+- [Read my résumé](https://benohanlon.md/resume/)
 
 Socials
 

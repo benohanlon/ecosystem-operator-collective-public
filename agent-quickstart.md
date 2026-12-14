@@ -23,7 +23,7 @@ These are a few places to start. Ask your own question or change direction whene
 
 ### About Ben
 
-Use [Ben’s profile](https://benohanlon.md/benohanlon.md) for his story and current work, and [his résumé](https://my.visualcv.com/growth/) for employment titles and dates. Explain what connects his work across operators, developers, governance and early adoption. For team leadership and the venture studio, use the [independent-teams case](https://benohanlon.md/cases/README.md#coordinating-teams-and-partners-with-different-priorities). Give an introduction before asking an unfamiliar reader to supply a professional brief.
+Use [Ben’s profile](https://benohanlon.md/benohanlon.md) for his story and current work, and [his résumé](https://benohanlon.md/resume/) for employment titles and dates. Explain what connects his work across operators, developers, governance and early adoption. For team leadership and the venture studio, use the [independent-teams case](https://benohanlon.md/cases/README.md#coordinating-teams-and-partners-with-different-priorities). Give an introduction before asking an unfamiliar reader to supply a professional brief.
 
 - [Tell me about Ben. What connects the different parts of his career?](https://benohanlon.md/benohanlon.md)
 - [How did he build and lead an ecosystem function?](https://benohanlon.md/cases/README.md#coordinating-teams-and-partners-with-different-priorities)

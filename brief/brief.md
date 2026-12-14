@@ -42,7 +42,7 @@ I’m active in AI Builders Liverpool and the Nous Research Hermes community.
 
 ## Links
 
-- Resume: [VisualCV](https://my.visualcv.com/growth/)
+- [Read my resume](https://benohanlon.md/resume/) or [download the PDF](https://benohanlon.md/resume.pdf)
 
 - Email: [benohanlon@pm.me](mailto:benohanlon@pm.me)
 

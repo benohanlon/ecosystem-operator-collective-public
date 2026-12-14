@@ -26,7 +26,7 @@ From 13 to 29 July 2026, 84% of 43 participating pools grew their delegator base
 
 *Ben O’Hanlon designed and launched the accelerator.*
 
-[Ben’s résumé](https://my.visualcv.com/growth/) · [Recruitment thread](https://x.com/benohanlon/status/2069429283051667907) · [SPO Accelerator](https://community.realfi.co/) · [PetLoverStake’s walkthrough](https://petloverstake.com/) · [July comparison](https://realfi.co/blog/realfi-office-hours-recap-july-2026) · [Launch retrospective](https://realfi.co/blog/realfi-office-hours-recap-september-2026)
+[Ben’s résumé](https://benohanlon.md/resume/) · [Recruitment thread](https://x.com/benohanlon/status/2069429283051667907) · [SPO Accelerator](https://community.realfi.co/) · [PetLoverStake’s walkthrough](https://petloverstake.com/) · [July comparison](https://realfi.co/blog/realfi-office-hours-recap-july-2026) · [Launch retrospective](https://realfi.co/blog/realfi-office-hours-recap-september-2026)
 
 <a name="activating-developers-through-education-and-engagement"></a>
 
@@ -44,7 +44,7 @@ Across its cohorts, Plutus Pioneers educated 22K developers. The technical Disco
 
 Ben led developer marketing and activation, using office hours, surveys, ecosystem mapping and direct relationships to identify where builders needed support. He featured builders on Cardano360 and co-created Essential Cardano so application teams could share their work and reach their own users and communities.
 
-[Ben’s résumé](https://my.visualcv.com/growth/) · [Cardano360](https://www.youtube.com/watch?v=baS9efSa2F8&t=1259s) · [Essential Cardano](https://github.com/IntersectMBO/essential-cardano) · [Plutus Pioneer Program](https://www.iog.io/news/everything-you-need-to-know-about-our-new-plutus-pioneer-program) · [Alonzo launch](https://www.iog.io/news/today-will-feel-like-a-destination-yet-a-new-exciting-journey-begins) · [Cardano Summit Capstone results](https://www.iog.io/news/building-on-the-cardano-summit) · [Plutus Community Docs](https://www.iog.io/news/plutus-community-docs-a-new-documentation-site-for-devs-by-devs)
+[Ben’s résumé](https://benohanlon.md/resume/) · [Cardano360](https://www.youtube.com/watch?v=baS9efSa2F8&t=1259s) · [Essential Cardano](https://github.com/IntersectMBO/essential-cardano) · [Plutus Pioneer Program](https://www.iog.io/news/everything-you-need-to-know-about-our-new-plutus-pioneer-program) · [Alonzo launch](https://www.iog.io/news/today-will-feel-like-a-destination-yet-a-new-exciting-journey-begins) · [Cardano Summit Capstone results](https://www.iog.io/news/building-on-the-cardano-summit) · [Plutus Community Docs](https://www.iog.io/news/plutus-community-docs-a-new-documentation-site-for-devs-by-devs)
 
 ## Unblocking developers
 
@@ -54,7 +54,7 @@ After Alonzo, application teams building on Plutus could identify the issues tha
 
 The team’s March 2023 retrospective records the active backlog falling from more than 200 issues to 46 and reports that issues which previously took months were being resolved in days. The deck’s separate count of 205 refers to technical issues resolved in 2022.
 
-[Ben’s résumé](https://my.visualcv.com/growth/)
+[Ben’s résumé](https://benohanlon.md/resume/)
 
 <a name="solving-the-cold-start-problem"></a>
 
@@ -74,7 +74,7 @@ Stake Pool School drew 1.7K sign-ups. Ben ran monthly operator calls and built a
 
 *Ben O’Hanlon was responsible for Input Output’s delegation programme.*
 
-[Ben’s résumé](https://my.visualcv.com/growth/) · [2017 whiteboard video](https://www.youtube.com/watch?v=qSqSBz0WNHg) · [IOHK and Emurgo on the mission](https://www.iog.io/news/an-open-letter-to-the-cardano-community-from-iohk-and-emurgo) · [Stake Pool School](https://forum.cardano.org/t/stake-pool-school-calls-for-contribution/44296) · [First-round results](https://www.iog.io/news/our-new-delegation-strategy-announcing-the-pools-we-are-supporting) · [CO2-Pool’s account](https://forum.cardano.org/t/introducing-co2-pool-co2p-support-blockchain-decentralization-and-climate-activists/42162/4) · [Delegation programme](https://www.iog.io/news/iogs-third-round-of-ada-delegation-gives-voice-to-cardano-stake-pool-operators) · [Block production and pool count](https://www.iog.io/news/cardano-5-years-on) · [CoinMarketCap’s September 2021 snapshot](https://coinmarketcap.com/historical/20210905/)
+[Ben’s résumé](https://benohanlon.md/resume/) · [2017 whiteboard video](https://www.youtube.com/watch?v=qSqSBz0WNHg) · [IOHK and Emurgo on the mission](https://www.iog.io/news/an-open-letter-to-the-cardano-community-from-iohk-and-emurgo) · [Stake Pool School](https://forum.cardano.org/t/stake-pool-school-calls-for-contribution/44296) · [First-round results](https://www.iog.io/news/our-new-delegation-strategy-announcing-the-pools-we-are-supporting) · [CO2-Pool’s account](https://forum.cardano.org/t/introducing-co2-pool-co2p-support-blockchain-decentralization-and-climate-activists/42162/4) · [Delegation programme](https://www.iog.io/news/iogs-third-round-of-ada-delegation-gives-voice-to-cardano-stake-pool-operators) · [Block production and pool count](https://www.iog.io/news/cardano-5-years-on) · [CoinMarketCap’s September 2021 snapshot](https://coinmarketcap.com/historical/20210905/)
 
 ## Getting a new network ready through an existing ecosystem
 
@@ -130,7 +130,7 @@ In August 2025, the community approved Input Output Engineering’s 2025 core de
 
 USD figures use ADA’s market price on 17 August 2025. The proposals were denominated in ADA.
 
-[Ben’s résumé](https://my.visualcv.com/growth/) · [17 August 2025 market snapshot](https://coinmarketcap.com/historical/20250817/) · [Input Output’s funding summary](https://www.iog.io/cardano) · [Plomin and full community governance](https://intersectmbo.org/news/chang-upgrade-completed-plomin-hard-fork-achieved) · [DRep Forum notes](https://forum.cardano.org/t/meeting-notes-drep-forum-drep-collective/142112) · [May dispatch](https://drepforum.substack.com/p/drep-double-espresso-dispatch-6f9) · [On-chain engineering vote](https://adastat.net/governances/8ad3d454f3496a35cb0d07b0fd32f687f66338b7d60e787fc0a22939e5d8833e01) · [Input Output’s 2025 treasury allocations](https://app.cgov.io/treasury/input-output)
+[Ben’s résumé](https://benohanlon.md/resume/) · [17 August 2025 market snapshot](https://coinmarketcap.com/historical/20250817/) · [Input Output’s funding summary](https://www.iog.io/cardano) · [Plomin and full community governance](https://intersectmbo.org/news/chang-upgrade-completed-plomin-hard-fork-achieved) · [DRep Forum notes](https://forum.cardano.org/t/meeting-notes-drep-forum-drep-collective/142112) · [May dispatch](https://drepforum.substack.com/p/drep-double-espresso-dispatch-6f9) · [On-chain engineering vote](https://adastat.net/governances/8ad3d454f3496a35cb0d07b0fd32f687f66338b7d60e787fc0a22939e5d8833e01) · [Input Output’s 2025 treasury allocations](https://app.cgov.io/treasury/input-output)
 
 ## Giving developers a way to shape shared standards
 
@@ -150,7 +150,7 @@ CIP-31 is an example of what the process later enabled. Reference inputs, introd
 
 A Cardano network split required independent operators to coordinate a response. Ben had built those relationships through regular operator calls, delegation and work on the Mary, Alonzo and Vasil upgrades. He coordinated across 250+ independent validators. Within 24 hours, operators representing roughly 45% of the network’s 21B staked ADA shifted to the healthy chain.
 
-[Ben’s résumé](https://my.visualcv.com/growth/)
+[Ben’s résumé](https://benohanlon.md/resume/)
 
 ## Building a member-based organisation
 
@@ -158,7 +158,7 @@ A Cardano network split required independent operators to coordinate a response.
 
 As Cardano moved towards community-run governance, it needed an organisation through which members could coordinate the network’s development. Ben worked with teams across Cardano to stand up Intersect, the member-based organisation established for that purpose, and joined its Ecosystem Working Group as a founding member.
 
-[Ben’s résumé](https://my.visualcv.com/growth/)
+[Ben’s résumé](https://benohanlon.md/resume/)
 
 ## Building technical community and early distribution
 
@@ -168,7 +168,7 @@ Komodo’s cross-chain wallet and decentralised exchange needed a technical comm
 
 Email grew from 2.4K to 12K subscribers and Discord from 2.6K to 6.6K members.
 
-[Ben’s résumé](https://my.visualcv.com/growth/) · [Technical digest](https://medium.com/komodoplatform/a-stack-of-technical-community-notes-b787da1218c0) · [AMA recap](https://medium.com/komodoplatform/ama-on-blockchain-with-komodo-platform-75ff536c5f1e)
+[Ben’s résumé](https://benohanlon.md/resume/) · [Technical digest](https://medium.com/komodoplatform/a-stack-of-technical-community-notes-b787da1218c0) · [AMA recap](https://medium.com/komodoplatform/ama-on-blockchain-with-komodo-platform-75ff536c5f1e)
 
 ## Launching a business community
 
@@ -176,4 +176,4 @@ Email grew from 2.4K to 12K subscribers and Discord from 2.6K to 6.6K members.
 
 Ben launched BizCrowd, an online B2B community owned by the Royal Bank of Scotland, while at VisionsLive. He hired and trained its moderation team. Membership grew from 15K to 35K in two years.
 
-[Ben’s résumé](https://my.visualcv.com/growth/)
+[Ben’s résumé](https://benohanlon.md/resume/)

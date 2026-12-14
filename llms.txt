@@ -28,5 +28,5 @@ For the full OODA guide, downloadable routes and feedback instructions, use the 
 - [Packages and delivery models](https://benohanlon.md/eos-playbook/packages.md): Services combined around valued outcomes, with practice distinguished from working offers.
 - [Writing](https://benohanlon.md/writing/README.md): Numbers Come Before Strategy and Survival of the Sovereign.
 - [Projects](https://benohanlon.md/projects/README.md): Sovereign Harness, HiddenJobs.ai and Survival of the Sovereign.
-- [Résumé](https://my.visualcv.com/growth/): Career history.
+- [Résumé](https://benohanlon.md/resume/): Career history.
 - [Reading and resources](https://benohanlon.md/lists/README.md): Influences and frameworks for further exploration.

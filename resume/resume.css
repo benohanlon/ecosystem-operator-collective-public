@@ -1,0 +1,106 @@
+@font-face {
+  font-family: Source;
+  src: url("fonts/source-sans-pro-latin-400-normal.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: Source;
+  font-weight: 600;
+  src: url("fonts/source-sans-pro-latin-600-normal.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: Source;
+  font-style: italic;
+  src: url("fonts/source-sans-pro-latin-400-italic.woff2") format("woff2");
+  font-display: swap;
+}
+* { box-sizing: border-box }
+body,h1,h2,h3,p,ul { margin: 0 }
+body {
+  background: #062725;
+  color: #182825;
+  font: 1.1125rem/1.48 Source, "Segoe UI", sans-serif;
+  padding: 0 1rem 3rem;
+}
+a { color: #12659c; text-decoration-thickness: 1px; text-underline-offset: .17em }
+a:hover { text-decoration-thickness: 2px }
+a:focus-visible { outline: 3px solid #c78225; outline-offset: 4px }
+nav,main { margin-inline: auto; max-width: 59rem }
+nav { display: flex; align-items: center; gap: 1.6rem; min-height: 4.6rem; font-size: 1rem }
+nav a { color: #fff; text-decoration: none; padding-block: .6rem }
+nav a:hover { text-decoration: underline }
+.home { margin-right: auto; font-weight: 600; display: flex; align-items: center; gap: .5rem }
+.download {
+  background: #f2e7cf;
+  color: #062725;
+  font-weight: 600;
+  display: inline-flex;
+  gap: .5rem;
+  align-items: center;
+  padding-inline: 1.05rem;
+  border-radius: .3rem;
+}
+.download:hover { background: white; text-decoration: none }
+main { background: #fff; padding: clamp(1.5rem,6vw,4rem); box-shadow: 0 1rem 2.75rem #00181555 }
+h1,h2,h3 { color: #0d211e; line-height: 1.15 }
+h1 { font-size: clamp(2.5rem,5vw,3rem) }
+.headline { font-size: 1.36rem; font-weight: 600; margin-top: .32rem; line-height: 1.28 }
+.headline span:first-child { color: #75928c; margin-inline: .1em }
+address { display: flex; flex-wrap: wrap; gap: .15rem 1.25rem; font-size: .97rem; font-style: normal; margin-top: .85rem }
+h2 { font-weight: 400; font-size: 1.68rem; margin: 1.8rem 0 .85rem; padding-bottom: .35rem; border-bottom: 1px solid }
+h3 { font-size: 1.22rem }
+strong,h1,h3 { font-weight: 600 }
+p+p,ul { margin-top: .66em }
+ul { padding-left: 1.35em }
+li+li { margin-top: .36em }
+li::marker { color: #385f56 }
+article { display: grid; grid-template-columns: 22% 1fr; align-items: start; gap: .3rem }
+article+article { border-top: 1px solid #d8e2e0; padding-top: 1.3rem; margin-top: 1.4rem }
+.period { color: #41605a; font-size: 1rem; font-variant-numeric: tabular-nums; font-weight: 600 }
+.employer { margin-top: .2rem }
+footer { margin-top: 1.8rem; color: #41605a }
+@media screen and (max-width: 46rem) {
+  body { padding: 0; font-size: 1.0625rem }
+  main { padding: 2rem clamp(1.2rem,5.4vw,2.5rem) }
+  nav { min-height: 4rem; gap: 1rem; padding: 0 1.2rem }
+  article { display: block }
+  .period { margin-bottom: .32rem }
+  .headline { font-size: 1.16rem }
+  .headline span:first-child { display: none }
+  .headline span:last-child { display: block }
+  address { gap: .16rem 1rem }
+}
+@media screen and (max-width: 31rem) {
+  nav { font-size: .97rem; gap: .4rem; padding: 0 .9rem }
+  .download { padding-inline: .75rem }
+  .brief { display: none }
+  address { display: grid }
+}
+@media screen and (max-width: 22rem) {
+  nav svg,.home span { display: none }
+}
+@page { size: A4; margin: 30pt 38pt 18pt }
+@media print {
+  body,main { color: #000; background: white; box-shadow: none; padding: 0; max-width: none }
+  body { font-size: 8.19pt; line-height: 10.53pt; print-color-adjust: exact }
+  nav { display: none }
+  a { color: #2278bb; text-decoration: none }
+  h1,h2,h3,.period,footer,li::marker,.headline span:first-child { color: black }
+  h1 { font-size: 20.47pt; line-height: 24pt }
+  .headline { font-size: 10.24pt; margin-top: 3pt }
+  .headline span:first-child { margin: 0 }
+  address { display: grid; grid-template-columns: max-content max-content; font-size: 7.78pt; line-height: 11pt; gap: 0 10pt; margin-top: 3pt }
+  h2 { font-size: 12.28pt; margin: 9pt 0 4pt; padding-bottom: 2pt; border-bottom-width: .65pt; break-after: avoid }
+  h3,.period { font-size: inherit; line-height: inherit }
+  p+p,ul { margin-top: 4.1pt }
+  ul { padding-left: 12pt }
+  li+li { margin-top: 0 }
+  article { grid-template-columns: 145pt 1fr; gap: 0; break-inside: avoid }
+  article+article { border: 0; margin-top: 5pt; padding: 0 }
+  li { text-wrap: pretty }
+  .employer { margin-top: 2pt }
+  .employer+p { margin-top: 2pt }
+  .new-page { break-before: page; margin-top: 0 }
+  footer { margin-top: 5pt }
+}
