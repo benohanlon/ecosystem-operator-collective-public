@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "revision": "08-retro-painted-bridge",
+  "master_sha256": "04ca3e4527879e481614f731b9c7713fcaa9c513b8b47e99566ce719ee8f0191",
+  "image": "profile-pack-cover-navy.png",
+  "image_sha256": "c3c3f6c34d4fc06eb87099a7ed762f26c6ed49c9e628489319f1ed0cadb74a73",
+  "dimensions": [
+    1773,
+    887
+  ],
+  "pixel_identical_protected_region": [
+    615,
+    0,
+    1773,
+    887
+  ],
+  "scope": "Wrapper field only. Existing cards, sleeves, copy and book-based social preview preserved."
+}
