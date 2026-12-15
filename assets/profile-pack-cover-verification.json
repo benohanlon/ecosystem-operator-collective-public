@@ -1,9 +1,9 @@
 {
   "date": "2026-12-15",
-  "revision": "08-retro-painted-bridge",
-  "master_sha256": "04ca3e4527879e481614f731b9c7713fcaa9c513b8b47e99566ce719ee8f0191",
+  "revision": "09-colour-integrated-bridge",
+  "master_sha256": "88e4069c28593b4d96baf19cd850073a42b9f19dfda9ca1541e767a501e2c347",
   "image": "profile-pack-cover-navy.png",
-  "image_sha256": "c3c3f6c34d4fc06eb87099a7ed762f26c6ed49c9e628489319f1ed0cadb74a73",
+  "image_sha256": "b7f9fa137811cde3bd7c6cd4f7924fc994ca7220a9f57bdc13a6a069e74a5d88",
   "dimensions": [
     1773,
     887
