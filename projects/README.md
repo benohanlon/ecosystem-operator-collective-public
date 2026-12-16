@@ -8,7 +8,7 @@ The first problem I’m tackling is how long it takes to get useful work out of 
 
 I’m testing paired roles where both agents keep a complete OODA. One takes the lead on the work while the other actively observes and challenges it. They can swap at a handoff. I’m developing evaluations that combine qualitative review with numbers tied to what each role is meant to achieve. I want to see where pairing improves the work enough to justify the extra coordination.
 
-Sovereign Harness is in private alpha, with a [public OODA foundation](https://github.com/benohanlon/ooda-harness). You can [preview the five profile packs](https://sovereignharness.io/#profile-packs), [see the public Blake scaffold](https://github.com/benohanlon/ooda-role-blake) for an example of business development work, or [follow updates and alpha invitations](https://sovereignharness.io/#updates). I explore the argument for owning the means of cognition in [Survival of the Sovereign](../writing/README.md#survival-of-the-sovereign).
+Sovereign Harness is in private alpha, with a [public OODA foundation](https://github.com/benohanlon/ooda-harness). I demonstrated the harness at AI Builders Liverpool. You can [preview the five profile packs](https://sovereignharness.io/#profile-packs), [see the public Blake scaffold](https://github.com/benohanlon/ooda-role-blake) for an example of business development work, or [follow updates and alpha invitations](https://sovereignharness.io/#updates). I explore the argument for owning the means of cognition in [Survival of the Sovereign](../writing/README.md#survival-of-the-sovereign).
 
 ## HiddenJobs.ai
 
