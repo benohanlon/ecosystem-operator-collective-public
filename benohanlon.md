@@ -12,7 +12,7 @@ As Input Output evolved into a venture studio, I hired and managed an ecosystem 
 
 I then built stablecoin infrastructure and RWAs backed by private credit on the open financial operating system we’d created. At RealFi, I lead community and partner activation for that infrastructure. I designed and launched the Stake Pool Operator Accelerator, reaching early users through validator communities they already trusted. I led activation from testnet through the 1 October Cardano mainnet launch. The protocol reached $5M+ in total value locked after launch.
 
-Last updated: 14 December 2026 · [Web profile](https://benohanlon.md/) · [Résumé](https://benohanlon.md/resume/)
+Last updated: 16 December 2026 · [Web profile](https://benohanlon.md/) · [Résumé](https://benohanlon.md/resume/)
 
 ## Choose your own adventure
 
@@ -111,7 +111,7 @@ You’re standing at the start of an intelligence revolution. Who will own the s
 
 Ben has spent ten years building in that world. He built and led Input Output’s ecosystem team from IC to 10 that took Cardano from testnet to #3 by market cap, bringing together the operators, developers and governance community the network needed. His team built arguably one of the world’s largest DAOs by population, participation and treasury size. After the community took stewardship of a treasury later valued at $1.3B, Ben led the campaign that won approval for approximately $190M across five proposals, including $119M for research and core engineering, valued in August 2025. As he puts it, “We built our customer, who then chose to pay us.”
 
-He went on to launch stablecoin infrastructure and real-world assets backed by private credit on the open financial operating system they’d built.
+He then built stablecoin infrastructure and RWAs backed by private credit on the open financial operating system they’d created.
 
 ### Where would you like to begin?
 
