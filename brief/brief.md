@@ -34,7 +34,7 @@ I’m AI-native and building several projects of my own.
 
 - [hiddenjobs.ai](https://hiddenjobs.ai/): Tools in development to help a broader audience earn a living wage and own their intelligence in the AI age, starting with finding work and winning clients.
 
-- [Sovereign Harness](https://sovereignharness.io/): A personal AI operating system in development so people can own their intelligence stack and direct teams of agents, keeping their knowledge and workflows in private sleeves they control and switching models without starting over.
+- [Sovereign Harness](https://sovereignharness.io/): A personal AI operating system in public alpha. I’m building it to help people run teams of AI agents, switch models and keep their knowledge and workflows private.
 
 - [Survival of the Sovereign](https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series): An essay series arguing that open technology will win out in the intelligence counter-revolution because sovereignty is a selection pressure for individuals, institutions and states.
 
