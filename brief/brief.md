@@ -2,7 +2,7 @@
 
 Growth, adoption and developer marketing
 
-At RealFi, I led community and partner activation from testnet through the Cardano mainnet launch. I’m now launching stablecoin infrastructure and real-world assets (RWAs) backed by private credit on Ethereum.
+At RealFi, we built stablecoin infrastructure and real-world assets (RWAs) backed by private credit on Cardano. I led community and partner activation from testnet through the Cardano mainnet launch on 1 October 2026. We launched on Ethereum on 10 December 2026.
 
 ## Scope
 
@@ -16,17 +16,17 @@ I’m based near Manchester and looking to remain UK-based. I’m open to global
 
 ## Results
 
-- I built and led Input Output’s ecosystem team from IC to 10 that took a cryptocurrency from testnet to #3 by market cap. The function brought together the network, developer and governance communities needed to operate, build on and govern it.
+- I built Input Output’s ecosystem function from scratch, growing it from just me to a team of ten. We took a cryptocurrency from testnet to #3 by market cap as we built Cardano into an open financial operating system.
 
-- We proved the commercial value of open source by building our customer, who then chose to pay us. That customer was the network’s own community. I led the campaign and lobbying that won approval for five funding proposals then worth approximately $190M.
+- We proved the commercial value of open source by building our customer, who then chose to pay us. That customer was the network’s own community. I led the continuity campaign that won approval for five proposals. At August 2025 prices, they were worth approximately $190M, including $119M for research and core engineering.
 
-- To make that possible, I built the governance community and led consensus and coalition work on the onchain constitution. My team built arguably one of the world’s largest decentralised autonomous organisations (DAOs) by population, participation and treasury size, and handed it stewardship of a treasury later valued at $1.3B.
+- My team built the governance community. I led consensus and coalition work on the onchain constitution. I established the DRep Forum, whose participants represented over 70% of voting power. The community took stewardship of a treasury later valued at $1.3B.
 
 - Before governance came the network and builder layers. I built the validator community as the network grew from 175 testnet validators to 3K+ operational stake pools. I brought application developers together with the infrastructure engineers building capacity for them.
 
 - I hired and led the team as the company evolved from a research and engineering firm into a venture studio, working across independently led business units. I connected those businesses with the developers, communities, partners and specialist capabilities they needed.
 
-- I then built stablecoin infrastructure and RWAs backed by private credit on the open financial operating system we’d created.
+- At RealFi, I turned the validator network we’d built into a distribution channel. I designed and launched the Stake Pool Operator Accelerator. By July 2026, 102 operators had registered and we’d onboarded 91. Operators brought their delegators into the testnet. RealFi reached $5M+ in TVL after the Cardano launch.
 
 ## Projects
 

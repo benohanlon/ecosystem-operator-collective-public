@@ -6,13 +6,13 @@ I solve growth, adoption and distribution problems in deep tech. I get hands-on 
 
 We proved the commercial value of open source by building our customer, who then chose to pay us. After the community took stewardship of a treasury later valued at $1.3B, I led the continuity campaign that won approval for approximately $190M across five proposals, including $119M for research and core engineering, valued in August 2025.
 
-That took building an ecosystem capable of running, developing and governing the network. I built and led Input Output’s ecosystem team from IC to 10 that took Cardano from testnet to #3 by market cap. My team built arguably one of the world’s largest DAOs by population, participation and treasury size. I grew the network from 175 testnet validators to 3K+ operational stake pools, brought infrastructure engineers and application developers together, and built the DRep Forum as governance moved onchain. I led ecosystem work on the constitution and convened workshops.
+I built Input Output’s ecosystem function from scratch, growing it from just me to a team of ten. We took a cryptocurrency from testnet to #3 by market cap as we built Cardano into an open financial operating system. My team built Cardano’s governance community, which grew to over 1K active voters. I built the validator community as the network grew from 175 testnet validators to 3K+ operational stake pools. I brought infrastructure engineers and application developers together and built the DRep Forum as governance moved onchain. I led ecosystem work on the constitution and convened workshops.
 
 As Input Output evolved into a venture studio, I hired and managed an ecosystem team of 5–10 across community marketing, social media, developer marketing and partnerships, alongside agencies and contractors. I built product marketing capabilities within and across teams, working with independently led business units to understand their customers and activate ecosystem relationships for positioning, partnerships, product launches and adoption.
 
-I then built stablecoin infrastructure and RWAs backed by private credit on the open financial operating system we’d created. At RealFi, I lead community and partner activation for that infrastructure. I designed and launched the Stake Pool Operator Accelerator, reaching early users through validator communities they already trusted. I led activation from testnet through the 1 October Cardano mainnet launch. The protocol reached $5M+ in total value locked after launch.
+At RealFi, we built stablecoin infrastructure and RWAs backed by private credit on Cardano, the open financial operating system we’d created at Input Output. I led community and partner activation from testnet through the Cardano mainnet launch on 1 October 2026. I designed and launched the Stake Pool Operator Accelerator so validators could bring their delegators into the testnet. The protocol reached $5M+ in total value locked after launch. We launched on Ethereum on 10 December 2026.
 
-Last updated: 16 December 2026 · [Web profile](https://benohanlon.md/) · [Résumé](https://benohanlon.md/resume/)
+Last updated: 17 December 2026 · [Web profile](https://benohanlon.md/) · [Résumé](https://benohanlon.md/resume/)
 
 ## Choose your own adventure
 
@@ -109,9 +109,9 @@ Value depends on what I’m trying to achieve, what I care about and what I can 
 
 You’re standing at the start of an intelligence revolution. Who will own the systems you come to depend on? Ben O’Hanlon believes an intelligence counter-revolution is already under way, and that open, decentralised and distributed technology will win out.
 
-Ben has spent ten years building in that world. He built and led Input Output’s ecosystem team from IC to 10 that took Cardano from testnet to #3 by market cap, bringing together the operators, developers and governance community the network needed. His team built arguably one of the world’s largest DAOs by population, participation and treasury size. After the community took stewardship of a treasury later valued at $1.3B, Ben led the campaign that won approval for approximately $190M across five proposals, including $119M for research and core engineering, valued in August 2025. As he puts it, “We built our customer, who then chose to pay us.”
+Ben has spent ten years building in that world. He built Input Output’s ecosystem function from scratch, growing it from one person to a team of ten. He and his colleagues took a cryptocurrency from testnet to #3 by market cap as they built Cardano into an open financial operating system. He built the DRep Forum, whose participants represented over 70% of voting power. After the community took stewardship of a treasury later valued at $1.3B, Ben led the campaign that won approval for approximately $190M across five proposals, including $119M for research and core engineering, valued in August 2025. As he puts it, “We built our customer, who then chose to pay us.”
 
-He then built stablecoin infrastructure and RWAs backed by private credit on the open financial operating system they’d created.
+At RealFi, Ben and the team built stablecoin infrastructure and RWAs backed by private credit on Cardano, the open financial operating system Ben and his colleagues built at Input Output. He led community and partner activation from testnet to Cardano mainnet. RealFi launched on Ethereum on 10 December 2026.
 
 ### Where would you like to begin?
 
